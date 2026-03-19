@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>gem5 Garnet NoC Visualizer — 4×4 Mesh with Hardware Trojan</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --surface: #111827;
+    --surface2: #1a2235;
+    --border: #1e2d45;
+    --accent: #3b82f6;
+    --accent2: #6366f1;
+    --green: #10b981;
+    --red: #ef4444;
+    --yellow: #f59e0b;
+    --orange: #f97316;
+    --purple: #a855f7;
+    --text: #e2e8f0;
+    --muted: #64748b;
+    --trojan: #dc2626;
+    --trojan-glow: rgba(220,38,38,0.4);
+    --flit-color: #3b82f6;
+    --path-color: rgba(59,130,246,0.7);
+    --trojan-path: rgba(239,68,68,0.8);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── Header ── */
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+    position: sticky; top: 0; z-index: 100;
+    backdrop-filter: blur(8px);
+  }
+  .logo { display: flex; align-items: center; gap: 12px; }
+  .logo-icon {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+  h1 { font-size: 1.25rem; font-weight: 700; }
+  h1 span { color: var(--accent); }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 12px; border-radius: 999px;
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em;
+  }
+  .badge-red { background: rgba(220,38,38,0.15); color: #fca5a5; border: 1px solid rgba(220,38,38,0.3); }
+  .badge-blue { background: rgba(59,130,246,0.15); color: #93c5fd; border: 1px solid rgba(59,130,246,0.3); }
+  .badge-green { background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.3); }
+
+  /* ── Layout ── */
+  .main { display: grid; grid-template-columns: 1fr 340px; gap: 0; min-height: calc(100vh - 81px); }
+
+  /* ── Left Panel ── */
+  .left-panel { padding: 28px; display: flex; flex-direction: column; gap: 24px; border-right: 1px solid var(--border); }
+
+  /* ── Mesh Canvas Area ── */
+  .canvas-container {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .canvas-title { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 20px; }
+  #meshCanvas {
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+  }
+
+  /* ── Controls ── */
+  .controls {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 24px;
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .control-group { display: flex; align-items: center; gap: 10px; }
+  .ctrl-label { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+  button {
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface2);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex; align-items: center; gap: 6px;
+  }
+  button:hover { background: var(--accent); border-color: var(--accent); }
+  button.active { background: var(--accent); border-color: var(--accent); }
+  button.danger { background: rgba(220,38,38,0.15); border-color: rgba(220,38,38,0.4); color: #fca5a5; }
+  button.danger:hover { background: var(--red); border-color: var(--red); color: white; }
+  select {
+    background: var(--surface2); border: 1px solid var(--border);
+    color: var(--text); border-radius: 8px; padding: 7px 12px;
+    font-family: inherit; font-size: 0.82rem; cursor: pointer; outline: none;
+  }
+  input[type=range] { accent-color: var(--accent); width: 100px; }
+
+  /* ── Right Panel ── */
+  .right-panel {
+    padding: 24px 20px;
+    display: flex; flex-direction: column; gap: 20px;
+    overflow-y: auto; max-height: calc(100vh - 81px);
+  }
+
+  /* ── Info Cards ── */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .card-header {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.75rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .card-body { padding: 14px 16px; }
+
+  /* ── Stats Grid ── */
+  .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat-item {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+  }
+  .stat-val { font-size: 1.5rem; font-weight: 700; line-height: 1; }
+  .stat-lbl { font-size: 0.68rem; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .stat-val.red { color: var(--red); }
+  .stat-val.green { color: var(--green); }
+  .stat-val.blue { color: var(--accent); }
+  .stat-val.yellow { color: var(--yellow); }
+
+  /* ── Flit List ── */
+  .flit-list { display: flex; flex-direction: column; gap: 6px; max-height: 280px; overflow-y: auto; }
+  .flit-item {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .flit-item:hover { border-color: var(--accent); background: rgba(59,130,246,0.05); }
+  .flit-item.selected { border-color: var(--accent); background: rgba(59,130,246,0.1); }
+  .flit-item.trojan-flit { border-color: rgba(220,38,38,0.5); background: rgba(220,38,38,0.05); }
+  .flit-item.trojan-flit:hover { border-color: var(--red); background: rgba(220,38,38,0.1); }
+  .flit-item.trojan-flit.selected { border-color: var(--red); background: rgba(220,38,38,0.15); }
+  .flit-id { font-size: 0.72rem; font-weight: 600; font-family: 'JetBrains Mono', monospace; }
+  .flit-route { font-size: 0.68rem; color: var(--muted); }
+  .flit-path { font-size: 0.63rem; color: var(--accent); font-family: 'JetBrains Mono', monospace; word-break: break-all; }
+  .flit-path.trojan-path { color: var(--red); }
+  .trojan-tag {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 0.6rem; font-weight: 700; color: #fca5a5;
+    background: rgba(220,38,38,0.2); border-radius: 4px; padding: 1px 6px;
+    letter-spacing: 0.06em;
+  }
+
+  /* ── Trojan Events ── */
+  .event-list { display: flex; flex-direction: column; gap: 8px; }
+  .event-item {
+    background: rgba(220,38,38,0.07);
+    border: 1px solid rgba(220,38,38,0.25);
+    border-radius: 8px; padding: 10px 12px;
+  }
+  .event-tick { font-size: 0.68rem; color: #fca5a5; font-family: 'JetBrains Mono', monospace; font-weight: 600; }
+  .event-desc { font-size: 0.72rem; color: var(--text); margin-top: 3px; }
+
+  /* ── Legend ── */
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 0.72rem; color: var(--muted); }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .legend-line { width: 20px; height: 3px; border-radius: 2px; }
+
+  /* ── Scrollbar ── */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+  /* ── Tooltip ── */
+  #tooltip {
+    position: fixed; z-index: 999;
+    background: #1e2d45; border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 14px;
+    font-size: 0.76rem; pointer-events: none;
+    opacity: 0; transition: opacity 0.15s;
+    max-width: 220px; box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  }
+  #tooltip.visible { opacity: 1; }
+  #tooltip .tt-title { font-weight: 700; margin-bottom: 6px; }
+  #tooltip .tt-row { display: flex; justify-content: space-between; gap: 16px; margin-top: 3px; }
+  #tooltip .tt-lbl { color: var(--muted); }
+  #tooltip .tt-val { font-family: 'JetBrains Mono', monospace; font-weight: 500; }
+
+  /* ── Pulse animation on trojan ── */
+  @keyframes trojanPulse {
+    0%, 100% { box-shadow: 0 0 0 0 var(--trojan-glow); }
+    50% { box-shadow: 0 0 0 8px transparent; }
+  }
+  .pulse { animation: trojanPulse 1.5s ease-in-out infinite; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🔗</div>
+    <div>
+      <h1>gem5 Garnet <span>NoC</span> Visualizer</h1>
+      <div style="font-size:0.7rem;color:var(--muted);margin-top:2px">4×4 Mesh · XY Routing · Garnet_standalone · v23.1.0.0</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center">
+    <span class="badge badge-red">⚠ TROJAN ACTIVE @ Router 6</span>
+    <span class="badge badge-blue">17 Flits Traced</span>
+    <span class="badge badge-green">XY Routing ✓</span>
+  </div>
+</header>
+
+<div class="main">
+  <!-- Left -->
+  <div class="left-panel">
+    <div class="canvas-container">
+      <div class="canvas-title">4×4 Router Mesh Topology · Click a router to inspect · Select flit to trace path</div>
+      <canvas id="meshCanvas" width="620" height="580"></canvas>
+    </div>
+
+    <div class="controls">
+      <div class="control-group">
+        <span class="ctrl-label">Flit:</span>
+        <select id="flitSelect">
+          <option value="">— Select flit to highlight —</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <button id="btnAnimate" class="active">▶ Animate</button>
+        <button id="btnReset">↺ Reset</button>
+        <button id="btnShowAll">Show All</button>
+        <button id="btnTrojanOnly" class="danger">🔴 Trojan Only</button>
+      </div>
+      <div class="control-group">
+        <span class="ctrl-label">Speed:</span>
+        <input type="range" id="speedSlider" min="100" max="1200" value="600" step="100">
+      </div>
+    </div>
+  </div>
+
+  <!-- Right -->
+  <div class="right-panel">
+    <!-- Stats -->
+    <div class="card">
+      <div class="card-header">📊 Simulation Statistics</div>
+      <div class="card-body">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-val blue">17</div>
+            <div class="stat-lbl">Flits Delivered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val red">3</div>
+            <div class="stat-lbl">Trojan Triggers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val yellow">17000</div>
+            <div class="stat-lbl">Crash Tick</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-val green">1</div>
+            <div class="stat-lbl">Trojan Router</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trojan Events -->
+    <div class="card">
+      <div class="card-header">🔴 Trojan Activation Events</div>
+      <div class="card-body">
+        <div class="event-list">
+          <div class="event-item">
+            <div class="event-tick">Tick 8500 · Router 6</div>
+            <div class="event-desc">Misrouted port 3 → port 5 (Flit 33 affected: loop via 6→10→9→5)</div>
+          </div>
+          <div class="event-item">
+            <div class="event-tick">Tick 13500 · Router 6</div>
+            <div class="event-desc">Misrouted port 2 → port 3 (Flit 61: loop 14→10→6→5→6)</div>
+          </div>
+          <div class="event-item">
+            <div class="event-tick">Tick 15500 · Router 6</div>
+            <div class="event-desc">Misrouted port 2 → port 1 (triggered coherence violation → crash)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flit List -->
+    <div class="card">
+      <div class="card-header">📦 Flit Path Log <span style="color:var(--red);font-size:0.65rem;margin-left:4px">[RED = trojan-affected]</span></div>
+      <div class="card-body" style="padding:10px 12px">
+        <div class="flit-list" id="flitList"></div>
+      </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="card">
+      <div class="card-header">🗺 Legend</div>
+      <div class="card-body">
+        <div class="legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3b82f6"></div>Normal Router</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#dc2626"></div>Trojan Router (R6)</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#10b981"></div>Source Router</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#f59e0b"></div>Destination Router</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#a855f7"></div>Intermediate Hop</div>
+          <div class="legend-item"><div class="legend-line" style="background:#3b82f6;opacity:0.8"></div>Normal Path</div>
+          <div class="legend-item"><div class="legend-line" style="background:#ef4444"></div>Trojan Path</div>
+          <div class="legend-item"><div class="legend-line" style="background:#f59e0b;border:2px dashed #f59e0b;height:0"></div>Routing Loop</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="tooltip">
+  <div class="tt-title" id="ttTitle"></div>
+  <div id="ttBody"></div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════
+// SIMULATION DATA (parsed from gem5 output)
+// ═══════════════════════════════════════════════════════
+const GRID = 4; // 4x4
+
+// Flit paths from /tmp/gem5_paths.txt and output.txt
+const FLITS = [
+  { id:0,  src:11, dest:6,  path:[11,10,6],           trojan:false },
+  { id:1,  src:10, dest:8,  path:[10,9,8],             trojan:false },
+  { id:4,  src:9,  dest:7,  path:[9,10,11,7],          trojan:false },
+  { id:8,  src:14, dest:8,  path:[14,13,12,8],         trojan:false },
+  { id:9,  src:13, dest:14, path:[13,14],               trojan:false },
+  { id:15, src:0,  dest:7,  path:[0,1,2,3,7],          trojan:false },
+  { id:16, src:4,  dest:4,  path:[4],                   trojan:false },
+  { id:24, src:14, dest:5,  path:[14,13,9,5],           trojan:false },
+  { id:25, src:11, dest:14, path:[11,10,14],             trojan:false },
+  { id:33, src:7,  dest:1,  path:[7,6,10,9,5,1],        trojan:true,  note:"Trojan @ R6 (tick 8500): misrouted via 10→9→5" },
+  { id:40, src:0,  dest:4,  path:[0,4],                 trojan:false },
+  { id:47, src:0,  dest:1,  path:[0,1],                 trojan:false },
+  { id:54, src:14, dest:4,  path:[14,13,12,8,4],        trojan:false },
+  { id:61, src:14, dest:2,  path:[14,10,6,5,6],         trojan:true,  note:"Trojan @ R6 (tick 13500): routing LOOP 6→5→6!" },
+  { id:69, src:10, dest:1,  path:[10,9,5,1],            trojan:false },
+  { id:70, src:13, dest:15, path:[13,14,15],             trojan:false },
+  { id:77, src:2,  dest:5,  path:[2,1,5],               trojan:false },
+  { id:86, src:2,  dest:2,  path:[2],                   trojan:false },
+];
+
+const TROJAN_ROUTER = 6;
+const TROJAN_EVENTS = [
+  { tick:8500,  misroute:"port 3 → port 5" },
+  { tick:13500, misroute:"port 2 → port 3" },
+  { tick:15500, misroute:"port 2 → port 1" },
+];
+
+// ═══════════════════════════════════════════════════════
+// CANVAS SETUP
+// ═══════════════════════════════════════════════════════
+const canvas = document.getElementById('meshCanvas');
+const ctx = canvas.getContext('2d');
+const W = canvas.width, H = canvas.height;
+const PAD = 60;
+const CELL = (Math.min(W,H) - PAD*2) / (GRID-1);
+const R_OUTER = 28, R_INNER = 20;
+
+function routerXY(id) {
+  const col = id % GRID;
+  const row = Math.floor(id / GRID);
+  return {
+    x: PAD + col * CELL,
+    y: H - PAD - row * CELL
+  };
+}
+
+// ═══════════════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════════════
+let selectedFlit = null;
+let highlightedRouter = null;
+let animProgress = 0; // 0..1 per edge
+let animEdge = 0;
+let animating = false;
+let animTimer = null;
+let showOnlyTrojan = false;
+let showAll = false;
+
+// ═══════════════════════════════════════════════════════
+// DRAW
+// ═══════════════════════════════════════════════════════
+function drawMesh() {
+  ctx.clearRect(0, 0, W, H);
+
+  // Background grid dots
+  ctx.fillStyle = 'rgba(255,255,255,0.02)';
+  for (let x = 0; x < W; x += 30)
+    for (let y = 0; y < H; y += 30)
+      ctx.fillRect(x, y, 1, 1);
+
+  // Draw mesh links
+  for (let r = 0; r < GRID; r++) {
+    for (let c = 0; c < GRID; c++) {
+      const id = r * GRID + c;
+      const p = routerXY(id);
+      // East
+      if (c < GRID-1) {
+        const p2 = routerXY(id+1);
+        drawLink(p.x, p.y, p2.x, p2.y, false);
+      }
+      // North
+      if (r < GRID-1) {
+        const p2 = routerXY(id+GRID);
+        drawLink(p.x, p.y, p2.x, p2.y, false);
+      }
+    }
+  }
+
+  // Draw selected flit path
+  const visFlits = getVisibleFlits();
+  for (const flit of visFlits) {
+    if (flit !== selectedFlit || showAll) {
+      drawFlitPath(flit, 0.18, false);
+    }
+  }
+  if (selectedFlit) {
+    drawFlitPath(selectedFlit, 1.0, true, animEdge, animProgress);
+  }
+
+  // Draw routers on top
+  for (let id = 0; id < GRID*GRID; id++) {
+    drawRouter(id);
+  }
+}
+
+function drawLink(x1,y1,x2,y2, highlight) {
+  ctx.beginPath();
+  ctx.moveTo(x1,y1); ctx.lineTo(x2,y2);
+  ctx.strokeStyle = highlight ? 'rgba(99,102,241,0.6)' : 'rgba(30,45,69,0.9)';
+  ctx.lineWidth = highlight ? 2 : 1.5;
+  ctx.stroke();
+}
+
+function drawFlitPath(flit, alpha, active, upToEdge, edgeProgress) {
+  if (!flit || flit.path.length < 2) return;
+  const color = flit.trojan ? `rgba(239,68,68,${alpha})` : `rgba(59,130,246,${alpha})`;
+  const isLoop = flit.trojan && detectLoop(flit.path);
+
+  const edges = flit.path.length - 1;
+  const maxEdge = (upToEdge !== undefined) ? upToEdge : edges;
+
+  for (let i = 0; i < Math.min(edges, maxEdge + 1); i++) {
+    const from = routerXY(flit.path[i]);
+    const to = routerXY(flit.path[i+1]);
+    const isLast = (i === maxEdge);
+    const prog = isLast ? (edgeProgress !== undefined ? edgeProgress : 1) : 1;
+
+    // Offset path slightly for visibility
+    const dx = to.x - from.x, dy = to.y - from.y;
+    const len = Math.sqrt(dx*dx+dy*dy);
+    const nx = -dy/len*4, ny = dx/len*4;
+
+    ctx.beginPath();
+    ctx.moveTo(from.x+nx, from.y+ny);
+    ctx.lineTo(from.x+nx + dx*prog, from.y+ny + dy*prog);
+
+    // Dashed for loop paths
+    if (isLoop && i >= flit.path.indexOf(TROJAN_ROUTER)) {
+      ctx.setLineDash([6,4]);
+    } else {
+      ctx.setLineDash([]);
+    }
+
+    ctx.strokeStyle = color;
+    ctx.lineWidth = active ? 3.5 : 1.8;
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    // Arrow head at full edges
+    if (prog === 1 && active) {
+      drawArrow(
+        from.x+nx + dx*0.6, from.y+ny + dy*0.6,
+        to.x+nx, to.y+ny,
+        color, 10
+      );
+    }
+  }
+
+  // Animated flit dot
+  if (active && upToEdge !== undefined && flit.path.length > 1 && upToEdge < edges) {
+    const from = routerXY(flit.path[upToEdge]);
+    const to = routerXY(flit.path[upToEdge+1]);
+    const dx = to.x - from.x, dy = to.y - from.y;
+    const p = edgeProgress;
+    const fx = from.x + dx*p, fy = from.y + dy*p;
+    ctx.beginPath();
+    ctx.arc(fx, fy, 7, 0, Math.PI*2);
+    ctx.fillStyle = flit.trojan ? '#ef4444' : '#60a5fa';
+    ctx.fill();
+    ctx.strokeStyle = '#fff';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Glow
+    const grad = ctx.createRadialGradient(fx, fy, 0, fx, fy, 18);
+    grad.addColorStop(0, flit.trojan ? 'rgba(239,68,68,0.3)' : 'rgba(59,130,246,0.3)');
+    grad.addColorStop(1, 'transparent');
+    ctx.beginPath();
+    ctx.arc(fx, fy, 18, 0, Math.PI*2);
+    ctx.fillStyle = grad;
+    ctx.fill();
+  }
+}
+
+function drawArrow(x1,y1,x2,y2,color,size) {
+  const angle = Math.atan2(y2-y1, x2-x1);
+  ctx.beginPath();
+  ctx.moveTo(x2,y2);
+  ctx.lineTo(x2-size*Math.cos(angle-0.4), y2-size*Math.sin(angle-0.4));
+  ctx.moveTo(x2,y2);
+  ctx.lineTo(x2-size*Math.cos(angle+0.4), y2-size*Math.sin(angle+0.4));
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+}
+
+function drawRouter(id) {
+  const {x,y} = routerXY(id);
+  const isTrojan = (id === TROJAN_ROUTER);
+  const isSelected = (id === highlightedRouter);
+
+  let fillColor, strokeColor, glowColor;
+
+  if (selectedFlit) {
+    const p = selectedFlit.path;
+    if (p[0] === id) {
+      fillColor = '#10b981'; strokeColor = '#34d399'; glowColor = 'rgba(16,185,129,0.4)';
+    } else if (p[p.length-1] === id) {
+      fillColor = '#f59e0b'; strokeColor = '#fbbf24'; glowColor = 'rgba(245,158,11,0.4)';
+    } else if (p.includes(id)) {
+      fillColor = '#7c3aed'; strokeColor = '#a855f7'; glowColor = 'rgba(168,85,247,0.4)';
+    } else if (isTrojan) {
+      fillColor = '#7f1d1d'; strokeColor = '#dc2626'; glowColor = 'rgba(220,38,38,0.3)';
+    } else {
+      fillColor = '#1a2235'; strokeColor = '#1e2d45'; glowColor = null;
+    }
+  } else {
+    if (isTrojan) {
+      fillColor = '#7f1d1d'; strokeColor = '#ef4444'; glowColor = 'rgba(220,38,38,0.5)';
+    } else {
+      fillColor = '#1e2d45'; strokeColor = '#3b4f6e'; glowColor = null;
+    }
+  }
+
+  if (isSelected && !selectedFlit) {
+    glowColor = 'rgba(59,130,246,0.5)';
+    strokeColor = '#3b82f6';
+    fillColor = '#1e3a5f';
+  }
+
+  // Glow
+  if (glowColor) {
+    const grad = ctx.createRadialGradient(x,y,0,x,y,R_OUTER+8);
+    grad.addColorStop(0, glowColor);
+    grad.addColorStop(1, 'transparent');
+    ctx.beginPath();
+    ctx.arc(x, y, R_OUTER+8, 0, Math.PI*2);
+    ctx.fillStyle = grad;
+    ctx.fill();
+  }
+
+  // Router circle
+  ctx.beginPath();
+  ctx.arc(x, y, R_OUTER, 0, Math.PI*2);
+  ctx.fillStyle = fillColor;
+  ctx.fill();
+  ctx.strokeStyle = strokeColor;
+  ctx.lineWidth = isTrojan ? 2.5 : 1.5;
+  ctx.stroke();
+
+  // Inner ring on trojan
+  if (isTrojan) {
+    ctx.beginPath();
+    ctx.arc(x, y, R_OUTER-5, 0, Math.PI*2);
+    ctx.strokeStyle = 'rgba(239,68,68,0.4)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+
+    // Trojan symbol ☠
+    ctx.font = '13px Inter';
+    ctx.fillStyle = '#fca5a5';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('☠', x, y+1);
+  }
+
+  // Router ID
+  ctx.font = isTrojan ? 'bold 10px JetBrains Mono' : '10px JetBrains Mono';
+  ctx.fillStyle = isTrojan ? '#fca5a5' : '#94a3b8';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'top';
+  ctx.fillText(`R${id}`, x, y + R_OUTER + 4);
+
+  // Coords
+  const col = id%GRID, row = Math.floor(id/GRID);
+  ctx.font = '8px Inter';
+  ctx.fillStyle = 'rgba(100,116,139,0.7)';
+  ctx.textBaseline = 'top';
+  ctx.fillText(`(${col},${row})`, x, y + R_OUTER + 16);
+}
+
+function detectLoop(path) {
+  return path.length !== new Set(path).size;
+}
+
+function getVisibleFlits() {
+  if (showOnlyTrojan) return FLITS.filter(f => f.trojan);
+  return FLITS;
+}
+
+// ═══════════════════════════════════════════════════════
+// ANIMATION
+// ═══════════════════════════════════════════════════════
+function startAnimation() {
+  if (!selectedFlit) return;
+  stopAnimation();
+  animEdge = 0; animProgress = 0;
+  animating = true;
+  const speed = 1200 - parseInt(document.getElementById('speedSlider').value);
+  const steps = 60;
+  const stepTime = speed / steps;
+
+  function step() {
+    if (!animating) return;
+    animProgress += 1/steps;
+    if (animProgress >= 1) {
+      animProgress = 0;
+      animEdge++;
+      if (animEdge >= selectedFlit.path.length - 1) {
+        animEdge = selectedFlit.path.length - 1;
+        animating = false;
+        drawMesh();
+        return;
+      }
+    }
+    drawMesh();
+    animTimer = setTimeout(step, stepTime);
+  }
+  animTimer = setTimeout(step, 50);
+}
+
+function stopAnimation() {
+  animating = false;
+  if (animTimer) { clearTimeout(animTimer); animTimer = null; }
+}
+
+// ═══════════════════════════════════════════════════════
+// UI POPULATION
+// ═══════════════════════════════════════════════════════
+function populateFlitList() {
+  const select = document.getElementById('flitSelect');
+  const list = document.getElementById('flitList');
+  select.innerHTML = '<option value="">— Select flit to highlight —</option>';
+  list.innerHTML = '';
+
+  const vis = getVisibleFlits();
+  vis.forEach(flit => {
+    // Dropdown
+    const opt = document.createElement('option');
+    opt.value = flit.id;
+    opt.textContent = `Flit ${flit.id}: R${flit.src}→R${flit.dest}${flit.trojan?' ⚠':''}`;
+    select.appendChild(opt);
+
+    // List item
+    const item = document.createElement('div');
+    item.className = `flit-item${flit.trojan?' trojan-flit':''}`;
+    item.innerHTML = `
+      <div class="flit-id" style="display:flex;justify-content:space-between;align-items:center">
+        <span>Flit #${flit.id}</span>
+        ${flit.trojan ? '<span class="trojan-tag">⚠ TROJAN</span>':''}
+      </div>
+      <div class="flit-route">R${flit.src} → R${flit.dest} · ${flit.path.length-1} hop${flit.path.length!==2?'s':''}</div>
+      <div class="flit-path ${flit.trojan?'trojan-path':''}">${flit.path.join(' → ')}</div>
+      ${flit.note?`<div style="font-size:0.63rem;color:#fca5a5;margin-top:2px">${flit.note}</div>`:''}
+    `;
+    item.addEventListener('click', () => selectFlit(flit, item));
+    list.appendChild(item);
+  });
+}
+
+function selectFlit(flit, itemEl) {
+  selectedFlit = flit;
+  animEdge = 0; animProgress = 0;
+  document.querySelectorAll('.flit-item').forEach(el => el.classList.remove('selected'));
+  if (itemEl) itemEl.classList.add('selected');
+  document.getElementById('flitSelect').value = flit.id;
+  startAnimation();
+  drawMesh();
+}
+
+// ═══════════════════════════════════════════════════════
+// CANVAS INTERACTION
+// ═══════════════════════════════════════════════════════
+const tooltip = document.getElementById('tooltip');
+canvas.addEventListener('mousemove', e => {
+  const rect = canvas.getBoundingClientRect();
+  const mx = (e.clientX - rect.left) * (W / rect.width);
+  const my = (e.clientY - rect.top) * (H / rect.height);
+
+  let hovered = null;
+  for (let id = 0; id < GRID*GRID; id++) {
+    const {x,y} = routerXY(id);
+    if (Math.hypot(mx-x, my-y) < R_OUTER + 4) { hovered = id; break; }
+  }
+
+  if (hovered !== null) {
+    const id = hovered;
+    const col = id%GRID, row = Math.floor(id/GRID);
+    const isTrojan = (id === TROJAN_ROUTER);
+    const flitsThrough = FLITS.filter(f => f.path.includes(id));
+
+    document.getElementById('ttTitle').innerHTML =
+      `<span style="color:${isTrojan?'#ef4444':'#60a5fa'}">Router ${id}</span>${isTrojan?' 🔴 TROJAN':''}`;
+    document.getElementById('ttBody').innerHTML = `
+      <div class="tt-row"><span class="tt-lbl">Grid Pos</span><span class="tt-val">(${col},${row})</span></div>
+      <div class="tt-row"><span class="tt-lbl">Flits</span><span class="tt-val">${flitsThrough.length} traverse</span></div>
+      ${isTrojan?`<div class="tt-row"><span class="tt-lbl">Triggers</span><span class="tt-val" style="color:#ef4444">3 activations</span></div>`:''}
+    `;
+    tooltip.className = 'visible';
+    tooltip.style.left = (e.clientX + 14) + 'px';
+    tooltip.style.top  = (e.clientY - 10) + 'px';
+    canvas.style.cursor = 'pointer';
+    highlightedRouter = id;
+    if (!animating) drawMesh();
+  } else {
+    tooltip.className = '';
+    canvas.style.cursor = 'default';
+    highlightedRouter = null;
+    if (!animating) drawMesh();
+  }
+});
+
+canvas.addEventListener('click', e => {
+  const rect = canvas.getBoundingClientRect();
+  const mx = (e.clientX - rect.left) * (W / rect.width);
+  const my = (e.clientY - rect.top) * (H / rect.height);
+
+  for (let id = 0; id < GRID*GRID; id++) {
+    const {x,y} = routerXY(id);
+    if (Math.hypot(mx-x, my-y) < R_OUTER + 4) {
+      // Find first flit that passes through this router
+      const flit = FLITS.find(f => f.path.includes(id));
+      if (flit) selectFlit(flit, null);
+      break;
+    }
+  }
+});
+
+// ═══════════════════════════════════════════════════════
+// BUTTONS
+// ═══════════════════════════════════════════════════════
+document.getElementById('flitSelect').addEventListener('change', e => {
+  const id = parseInt(e.target.value);
+  const flit = FLITS.find(f => f.id === id);
+  if (flit) selectFlit(flit, null);
+  else { selectedFlit = null; stopAnimation(); drawMesh(); }
+});
+
+document.getElementById('btnAnimate').addEventListener('click', () => {
+  if (selectedFlit) startAnimation();
+});
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  stopAnimation();
+  selectedFlit = null;
+  animEdge = 0; animProgress = 0;
+  showAll = false; showOnlyTrojan = false;
+  document.getElementById('flitSelect').value = '';
+  document.querySelectorAll('.flit-item').forEach(el=>el.classList.remove('selected'));
+  populateFlitList();
+  drawMesh();
+});
+
+document.getElementById('btnShowAll').addEventListener('click', () => {
+  showAll = !showAll;
+  showOnlyTrojan = false;
+  document.getElementById('btnShowAll').classList.toggle('active', showAll);
+  document.getElementById('btnTrojanOnly').classList.remove('active');
+  populateFlitList();
+  drawMesh();
+});
+
+document.getElementById('btnTrojanOnly').addEventListener('click', () => {
+  showOnlyTrojan = !showOnlyTrojan;
+  showAll = false;
+  document.getElementById('btnTrojanOnly').classList.toggle('active', showOnlyTrojan);
+  document.getElementById('btnShowAll').classList.remove('active');
+  populateFlitList();
+  drawMesh();
+});
+
+document.getElementById('speedSlider').addEventListener('input', () => {
+  if (animating && selectedFlit) startAnimation();
+});
+
+// ═══════════════════════════════════════════════════════
+// INIT
+// ═══════════════════════════════════════════════════════
+populateFlitList();
+drawMesh();
+
+// Auto-select first trojan flit for demo
+setTimeout(() => {
+  const trojanFlit = FLITS.find(f=>f.trojan);
+  if (trojanFlit) {
+    const items = document.querySelectorAll('.flit-item');
+    const idx = getVisibleFlits().indexOf(trojanFlit);
+    selectFlit(trojanFlit, items[idx] || null);
+  }
+}, 600);
+</script>
+</body>
+</html>

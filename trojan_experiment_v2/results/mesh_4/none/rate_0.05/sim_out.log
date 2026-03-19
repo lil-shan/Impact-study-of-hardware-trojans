@@ -1,0 +1,1740 @@
+Global frequency set at 1000000000000 ticks per second
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+src/mem/dram_interface.cc:690: warn: DRAM device capacity (8192 Mbytes) does not match the address range assigned (32 Mbytes)
+[GarnetSyntheticTraffic] test_variable = 0
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/mem/ruby/network/garnet/GarnetNetwork.cc:107: info: Garnet version 3.0
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 23.1.0.0
+gem5 compiled Mar 17 2026 01:52:50
+gem5 started Mar 17 2026 14:18:01
+gem5 executing on shan, pid 73396
+command line: build/Garnet_standalone/gem5.opt --outdir=trojan_experiment_v2/results/mesh_4/none/rate_0.05 configs/example/garnet_synth_traffic.py --network=garnet --num-cpus=16 --num-dirs=16 --topology=Mesh_XY --mesh-rows=4 --sim-cycles=500000 --synthetic=uniform_random --injectionrate=0.05 --vcs-per-vnet=4 --inj-vnet=0
+
+src/sim/simulate.cc:199: info: Entering event queue @ 0.  Starting simulation...
+src/mem/ruby/system/Sequencer.cc:668: warn: Replacement policy updates recently became the responsibility of SLICC state machines. Make sure to setMRU() near callbacks in .sm files!
+[flit:: Flit_ID=0 PacketId=0 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=22 Dest Router=6 Set Time=1500 Width=16 ][flit:: Flit_ID=1 PacketId=1 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=24 Dest Router=8 Set Time=1500 Width=16 ]*** FLIT_ID=0 AT ROUTER 11 ***
+*** FLIT_ID=1 AT ROUTER 9 ***
+*** FLIT_ID=0 AT ROUTER 10 ***
+*** FLIT_ID=1 AT ROUTER 8 ***
+[flit:: Flit_ID=6 PacketId=2 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=24 Dest Router=8 Set Time=3500 Width=16 ][flit:: Flit_ID=7 PacketId=3 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=18 Dest Router=2 Set Time=3500 Width=16 ]Flit_ID=1 ; Src=9 ; Dest=8 ; Path=9 --> 8
+*** FLIT_ID=6 AT ROUTER 10 ***
+*** FLIT_ID=7 AT ROUTER 6 ***
+*** FLIT_ID=0 AT ROUTER 6 ***
+*** FLIT_ID=6 AT ROUTER 9 ***
+*** FLIT_ID=7 AT ROUTER 2 ***
+Flit_ID=0 ; Src=11 ; Dest=6 ; Path=11 --> 10 --> 6
+[flit:: Flit_ID=15 PacketId=4 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=21 Dest Router=5 Set Time=5500 Width=16 ][flit:: Flit_ID=16 PacketId=5 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=0 Src Router=0 Dest NI=30 Dest Router=14 Set Time=5500 Width=16 ]*** FLIT_ID=6 AT ROUTER 8 ***
+Flit_ID=7 ; Src=6 ; Dest=2 ; Path=6 --> 2
+*** FLIT_ID=15 AT ROUTER 4 ***
+*** FLIT_ID=16 AT ROUTER 0 ***
+Flit_ID=6 ; Src=10 ; Dest=8 ; Path=10 --> 9 --> 8
+*** FLIT_ID=15 AT ROUTER 5 ***
+*** FLIT_ID=16 AT ROUTER 1 ***
+[flit:: Flit_ID=24 PacketId=6 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=17 Dest Router=1 Set Time=7500 Width=16 ]Flit_ID=15 ; Src=4 ; Dest=5 ; Path=4 --> 5
+*** FLIT_ID=16 AT ROUTER 2 ***
+*** FLIT_ID=24 AT ROUTER 12 ***
+*** FLIT_ID=16 AT ROUTER 6 ***
+*** FLIT_ID=24 AT ROUTER 13 ***
+*** FLIT_ID=16 AT ROUTER 10 ***
+*** FLIT_ID=24 AT ROUTER 9 ***
+[flit:: Flit_ID=32 PacketId=7 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=20 Dest Router=4 Set Time=10500 Width=16 ]*** FLIT_ID=16 AT ROUTER 14 ***
+*** FLIT_ID=24 AT ROUTER 5 ***
+*** FLIT_ID=32 AT ROUTER 4 ***
+Flit_ID=16 ; Src=0 ; Dest=14 ; Path=0 --> 1 --> 2 --> 6 --> 10 --> 14
+*** FLIT_ID=24 AT ROUTER 1 ***
+Flit_ID=32 ; Src=4 ; Dest=4 ; Path=4
+[flit:: Flit_ID=39 PacketId=8 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=18 Dest Router=2 Set Time=12500 Width=16 ]Flit_ID=24 ; Src=12 ; Dest=1 ; Path=12 --> 13 --> 9 --> 5 --> 1
+*** FLIT_ID=39 AT ROUTER 2 ***
+[flit:: Flit_ID=42 PacketId=9 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=0 Src Router=0 Dest NI=17 Dest Router=1 Set Time=13500 Width=16 ]Flit_ID=39 ; Src=2 ; Dest=2 ; Path=2
+*** FLIT_ID=42 AT ROUTER 0 ***
+[flit:: Flit_ID=45 PacketId=10 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=17 Dest Router=1 Set Time=14500 Width=16 ]*** FLIT_ID=42 AT ROUTER 1 ***
+*** FLIT_ID=45 AT ROUTER 9 ***
+Flit_ID=42 ; Src=0 ; Dest=1 ; Path=0 --> 1
+*** FLIT_ID=45 AT ROUTER 5 ***
+[flit:: Flit_ID=50 PacketId=11 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=22 Dest Router=6 Set Time=16500 Width=16 ]*** FLIT_ID=45 AT ROUTER 1 ***
+*** FLIT_ID=50 AT ROUTER 11 ***
+[flit:: Flit_ID=53 PacketId=12 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=28 Dest Router=12 Set Time=17500 Width=16 ]Flit_ID=45 ; Src=9 ; Dest=1 ; Path=9 --> 5 --> 1
+*** FLIT_ID=50 AT ROUTER 10 ***
+*** FLIT_ID=53 AT ROUTER 11 ***
+[flit:: Flit_ID=57 PacketId=13 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=5 Src Router=5 Dest NI=17 Dest Router=1 Set Time=18500 Width=16 ]*** FLIT_ID=50 AT ROUTER 6 ***
+*** FLIT_ID=53 AT ROUTER 10 ***
+*** FLIT_ID=57 AT ROUTER 5 ***
+[flit:: Flit_ID=61 PacketId=14 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=0 Src Router=0 Dest NI=24 Dest Router=8 Set Time=19500 Width=16 ]Flit_ID=50 ; Src=11 ; Dest=6 ; Path=11 --> 10 --> 6
+*** FLIT_ID=53 AT ROUTER 9 ***
+*** FLIT_ID=57 AT ROUTER 1 ***
+*** FLIT_ID=61 AT ROUTER 0 ***
+*** FLIT_ID=53 AT ROUTER 8 ***
+Flit_ID=57 ; Src=5 ; Dest=1 ; Path=5 --> 1
+*** FLIT_ID=61 AT ROUTER 4 ***
+*** FLIT_ID=53 AT ROUTER 12 ***
+*** FLIT_ID=61 AT ROUTER 8 ***
+Flit_ID=53 ; Src=11 ; Dest=12 ; Path=11 --> 10 --> 9 --> 8 --> 12
+Flit_ID=61 ; Src=0 ; Dest=8 ; Path=0 --> 4 --> 8
+[flit:: Flit_ID=73 PacketId=15 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=4 Src Router=4 Dest NI=30 Dest Router=14 Set Time=23500 Width=16 ][flit:: Flit_ID=74 PacketId=16 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=21 Dest Router=5 Set Time=23500 Width=16 ]*** FLIT_ID=73 AT ROUTER 4 ***
+*** FLIT_ID=74 AT ROUTER 2 ***
+[flit:: Flit_ID=77 PacketId=17 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=4 Src Router=4 Dest NI=27 Dest Router=11 Set Time=24500 Width=16 ]*** FLIT_ID=73 AT ROUTER 5 ***
+*** FLIT_ID=74 AT ROUTER 1 ***
+*** FLIT_ID=77 AT ROUTER 4 ***
+*** FLIT_ID=73 AT ROUTER 6 ***
+*** FLIT_ID=74 AT ROUTER 5 ***
+*** FLIT_ID=77 AT ROUTER 5 ***
+[flit:: Flit_ID=84 PacketId=18 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=21 Dest Router=5 Set Time=26500 Width=16 ]*** FLIT_ID=73 AT ROUTER 10 ***
+Flit_ID=74 ; Src=2 ; Dest=5 ; Path=2 --> 1 --> 5
+*** FLIT_ID=77 AT ROUTER 6 ***
+*** FLIT_ID=84 AT ROUTER 14 ***
+*** FLIT_ID=73 AT ROUTER 14 ***
+*** FLIT_ID=77 AT ROUTER 7 ***
+*** FLIT_ID=84 AT ROUTER 13 ***
+[flit:: Flit_ID=92 PacketId=19 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=1 Src Router=1 Dest NI=29 Dest Router=13 Set Time=28500 Width=16 ]Flit_ID=73 ; Src=4 ; Dest=14 ; Path=4 --> 5 --> 6 --> 10 --> 14
+*** FLIT_ID=77 AT ROUTER 11 ***
+*** FLIT_ID=84 AT ROUTER 9 ***
+*** FLIT_ID=92 AT ROUTER 1 ***
+[flit:: Flit_ID=97 PacketId=20 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=9 Src Router=9 Dest NI=29 Dest Router=13 Set Time=29500 Width=16 ]Flit_ID=77 ; Src=4 ; Dest=11 ; Path=4 --> 5 --> 6 --> 7 --> 11
+*** FLIT_ID=92 AT ROUTER 5 ***
+*** FLIT_ID=84 AT ROUTER 5 ***
+*** FLIT_ID=97 AT ROUTER 9 ***
+[flit:: Flit_ID=102 PacketId=21 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=0 Src Router=0 Dest NI=18 Dest Router=2 Set Time=30500 Width=16 ][flit:: Flit_ID=103 PacketId=22 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=8 Src Router=8 Dest NI=24 Dest Router=8 Set Time=30500 Width=16 ][flit:: Flit_ID=104 PacketId=23 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=26 Dest Router=10 Set Time=30500 Width=16 ]*** FLIT_ID=92 AT ROUTER 9 ***
+Flit_ID=84 ; Src=14 ; Dest=5 ; Path=14 --> 13 --> 9 --> 5
+*** FLIT_ID=97 AT ROUTER 13 ***
+*** FLIT_ID=102 AT ROUTER 0 ***
+*** FLIT_ID=103 AT ROUTER 8 ***
+*** FLIT_ID=104 AT ROUTER 10 ***
+[flit:: Flit_ID=111 PacketId=24 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=17 Dest Router=1 Set Time=31500 Width=16 ]*** FLIT_ID=92 AT ROUTER 13 ***
+Flit_ID=97 ; Src=9 ; Dest=13 ; Path=9 --> 13
+*** FLIT_ID=102 AT ROUTER 1 ***
+Flit_ID=103 ; Src=8 ; Dest=8 ; Path=8
+Flit_ID=104 ; Src=10 ; Dest=10 ; Path=10
+*** FLIT_ID=111 AT ROUTER 2 ***
+[flit:: Flit_ID=118 PacketId=25 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=23 Dest Router=7 Set Time=32500 Width=16 ]Flit_ID=92 ; Src=1 ; Dest=13 ; Path=1 --> 5 --> 9 --> 13
+*** FLIT_ID=102 AT ROUTER 2 ***
+*** FLIT_ID=111 AT ROUTER 1 ***
+*** FLIT_ID=118 AT ROUTER 6 ***
+[flit:: Flit_ID=123 PacketId=26 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=1 Src Router=1 Dest NI=23 Dest Router=7 Set Time=33500 Width=16 ]Flit_ID=102 ; Src=0 ; Dest=2 ; Path=0 --> 1 --> 2
+Flit_ID=111 ; Src=2 ; Dest=1 ; Path=2 --> 1
+*** FLIT_ID=118 AT ROUTER 7 ***
+*** FLIT_ID=123 AT ROUTER 1 ***
+Flit_ID=118 ; Src=6 ; Dest=7 ; Path=6 --> 7
+*** FLIT_ID=123 AT ROUTER 2 ***
+[flit:: Flit_ID=130 PacketId=27 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=29 Dest Router=13 Set Time=35500 Width=16 ]*** FLIT_ID=123 AT ROUTER 3 ***
+*** FLIT_ID=130 AT ROUTER 13 ***
+*** FLIT_ID=123 AT ROUTER 7 ***
+Flit_ID=130 ; Src=13 ; Dest=13 ; Path=13
+Flit_ID=123 ; Src=1 ; Dest=7 ; Path=1 --> 2 --> 3 --> 7
+[flit:: Flit_ID=136 PacketId=28 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=20 Dest Router=4 Set Time=38500 Width=16 ][flit:: Flit_ID=137 PacketId=29 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=30 Dest Router=14 Set Time=38500 Width=16 ]*** FLIT_ID=136 AT ROUTER 10 ***
+*** FLIT_ID=137 AT ROUTER 12 ***
+*** FLIT_ID=136 AT ROUTER 9 ***
+*** FLIT_ID=137 AT ROUTER 13 ***
+*** FLIT_ID=136 AT ROUTER 8 ***
+*** FLIT_ID=137 AT ROUTER 14 ***
+*** FLIT_ID=136 AT ROUTER 4 ***
+Flit_ID=137 ; Src=12 ; Dest=14 ; Path=12 --> 13 --> 14
+[flit:: Flit_ID=146 PacketId=30 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=1 Src Router=1 Dest NI=22 Dest Router=6 Set Time=42500 Width=16 ]Flit_ID=136 ; Src=10 ; Dest=4 ; Path=10 --> 9 --> 8 --> 4
+*** FLIT_ID=146 AT ROUTER 1 ***
+*** FLIT_ID=146 AT ROUTER 2 ***
+[flit:: Flit_ID=150 PacketId=31 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=1 Src Router=1 Dest NI=17 Dest Router=1 Set Time=44500 Width=16 ][flit:: Flit_ID=151 PacketId=32 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=29 Dest Router=13 Set Time=44500 Width=16 ][flit:: Flit_ID=152 PacketId=33 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=18 Dest Router=2 Set Time=44500 Width=16 ][flit:: Flit_ID=153 PacketId=34 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=27 Dest Router=11 Set Time=44500 Width=16 ]*** FLIT_ID=150 AT ROUTER 1 ***
+*** FLIT_ID=151 AT ROUTER 3 ***
+*** FLIT_ID=152 AT ROUTER 6 ***
+*** FLIT_ID=146 AT ROUTER 6 ***
+*** FLIT_ID=153 AT ROUTER 11 ***
+[flit:: Flit_ID=159 PacketId=35 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=31 Dest Router=15 Set Time=45500 Width=16 ][flit:: Flit_ID=160 PacketId=36 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=15 Src Router=15 Dest NI=16 Dest Router=0 Set Time=45500 Width=16 ]Flit_ID=150 ; Src=1 ; Dest=1 ; Path=1
+*** FLIT_ID=151 AT ROUTER 2 ***
+*** FLIT_ID=152 AT ROUTER 2 ***
+Flit_ID=146 ; Src=1 ; Dest=6 ; Path=1 --> 2 --> 6
+Flit_ID=153 ; Src=11 ; Dest=11 ; Path=11
+*** FLIT_ID=159 AT ROUTER 3 ***
+*** FLIT_ID=160 AT ROUTER 15 ***
+*** FLIT_ID=151 AT ROUTER 1 ***
+Flit_ID=152 ; Src=6 ; Dest=2 ; Path=6 --> 2
+*** FLIT_ID=159 AT ROUTER 7 ***
+*** FLIT_ID=160 AT ROUTER 14 ***
+*** FLIT_ID=151 AT ROUTER 5 ***
+*** FLIT_ID=159 AT ROUTER 11 ***
+*** FLIT_ID=160 AT ROUTER 13 ***
+*** FLIT_ID=151 AT ROUTER 9 ***
+*** FLIT_ID=159 AT ROUTER 15 ***
+*** FLIT_ID=160 AT ROUTER 12 ***
+[flit:: Flit_ID=178 PacketId=37 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=9 Src Router=9 Dest NI=23 Dest Router=7 Set Time=49500 Width=16 ][flit:: Flit_ID=179 PacketId=38 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=7 Src Router=7 Dest NI=22 Dest Router=6 Set Time=49500 Width=16 ]Flit_ID=159 ; Src=3 ; Dest=15 ; Path=3 --> 7 --> 11 --> 15
+*** FLIT_ID=151 AT ROUTER 13 ***
+*** FLIT_ID=160 AT ROUTER 8 ***
+*** FLIT_ID=178 AT ROUTER 9 ***
+*** FLIT_ID=179 AT ROUTER 7 ***
+Flit_ID=151 ; Src=3 ; Dest=13 ; Path=3 --> 2 --> 1 --> 5 --> 9 --> 13
+*** FLIT_ID=160 AT ROUTER 4 ***
+*** FLIT_ID=178 AT ROUTER 10 ***
+*** FLIT_ID=179 AT ROUTER 6 ***
+[flit:: Flit_ID=189 PacketId=39 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=5 Src Router=5 Dest NI=30 Dest Router=14 Set Time=51500 Width=16 ]*** FLIT_ID=160 AT ROUTER 0 ***
+*** FLIT_ID=178 AT ROUTER 11 ***
+Flit_ID=179 ; Src=7 ; Dest=6 ; Path=7 --> 6
+*** FLIT_ID=189 AT ROUTER 5 ***
+Flit_ID=160 ; Src=15 ; Dest=0 ; Path=15 --> 14 --> 13 --> 12 --> 8 --> 4 --> 0
+*** FLIT_ID=178 AT ROUTER 7 ***
+*** FLIT_ID=189 AT ROUTER 6 ***
+[flit:: Flit_ID=197 PacketId=40 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=0 Src Router=0 Dest NI=20 Dest Router=4 Set Time=53500 Width=16 ]Flit_ID=178 ; Src=9 ; Dest=7 ; Path=9 --> 10 --> 11 --> 7
+*** FLIT_ID=189 AT ROUTER 10 ***
+*** FLIT_ID=197 AT ROUTER 0 ***
+*** FLIT_ID=189 AT ROUTER 14 ***
+*** FLIT_ID=197 AT ROUTER 4 ***
+Flit_ID=189 ; Src=5 ; Dest=14 ; Path=5 --> 6 --> 10 --> 14
+Flit_ID=197 ; Src=0 ; Dest=4 ; Path=0 --> 4
+[flit:: Flit_ID=205 PacketId=41 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=19 Dest Router=3 Set Time=57500 Width=16 ]*** FLIT_ID=205 AT ROUTER 4 ***
+[flit:: Flit_ID=207 PacketId=42 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=2 Src Router=2 Dest NI=25 Dest Router=9 Set Time=58500 Width=16 ][flit:: Flit_ID=208 PacketId=43 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=21 Dest Router=5 Set Time=58500 Width=16 ]*** FLIT_ID=205 AT ROUTER 5 ***
+*** FLIT_ID=207 AT ROUTER 2 ***
+*** FLIT_ID=208 AT ROUTER 11 ***
+[flit:: Flit_ID=212 PacketId=44 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=0 Src Router=0 Dest NI=26 Dest Router=10 Set Time=59500 Width=16 ]*** FLIT_ID=205 AT ROUTER 6 ***
+*** FLIT_ID=207 AT ROUTER 1 ***
+*** FLIT_ID=208 AT ROUTER 10 ***
+*** FLIT_ID=212 AT ROUTER 0 ***
+[flit:: Flit_ID=217 PacketId=45 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=24 Dest Router=8 Set Time=60500 Width=16 ]*** FLIT_ID=205 AT ROUTER 7 ***
+*** FLIT_ID=207 AT ROUTER 5 ***
+*** FLIT_ID=212 AT ROUTER 1 ***
+*** FLIT_ID=217 AT ROUTER 9 ***
+*** FLIT_ID=208 AT ROUTER 9 ***
+*** FLIT_ID=205 AT ROUTER 3 ***
+*** FLIT_ID=207 AT ROUTER 9 ***
+*** FLIT_ID=212 AT ROUTER 2 ***
+*** FLIT_ID=217 AT ROUTER 8 ***
+*** FLIT_ID=208 AT ROUTER 5 ***
+Flit_ID=205 ; Src=4 ; Dest=3 ; Path=4 --> 5 --> 6 --> 7 --> 3
+Flit_ID=207 ; Src=2 ; Dest=9 ; Path=2 --> 1 --> 5 --> 9
+*** FLIT_ID=212 AT ROUTER 6 ***
+Flit_ID=217 ; Src=9 ; Dest=8 ; Path=9 --> 8
+Flit_ID=208 ; Src=11 ; Dest=5 ; Path=11 --> 10 --> 9 --> 5
+*** FLIT_ID=212 AT ROUTER 10 ***
+[flit:: Flit_ID=234 PacketId=46 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=18 Dest Router=2 Set Time=64500 Width=16 ][flit:: Flit_ID=235 PacketId=47 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=29 Dest Router=13 Set Time=64500 Width=16 ]Flit_ID=212 ; Src=0 ; Dest=10 ; Path=0 --> 1 --> 2 --> 6 --> 10
+*** FLIT_ID=234 AT ROUTER 4 ***
+*** FLIT_ID=235 AT ROUTER 14 ***
+[flit:: Flit_ID=239 PacketId=48 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=14 Src Router=14 Dest NI=31 Dest Router=15 Set Time=65500 Width=16 ]*** FLIT_ID=234 AT ROUTER 5 ***
+*** FLIT_ID=235 AT ROUTER 13 ***
+*** FLIT_ID=239 AT ROUTER 14 ***
+[flit:: Flit_ID=243 PacketId=49 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=16 Dest Router=0 Set Time=66500 Width=16 ]*** FLIT_ID=234 AT ROUTER 6 ***
+Flit_ID=235 ; Src=14 ; Dest=13 ; Path=14 --> 13
+*** FLIT_ID=239 AT ROUTER 15 ***
+*** FLIT_ID=243 AT ROUTER 12 ***
+[flit:: Flit_ID=248 PacketId=50 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=27 Dest Router=11 Set Time=67500 Width=16 ]*** FLIT_ID=234 AT ROUTER 2 ***
+Flit_ID=239 ; Src=14 ; Dest=15 ; Path=14 --> 15
+*** FLIT_ID=243 AT ROUTER 8 ***
+*** FLIT_ID=248 AT ROUTER 12 ***
+[flit:: Flit_ID=253 PacketId=51 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=20 Dest Router=4 Set Time=68500 Width=16 ][flit:: Flit_ID=254 PacketId=52 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=18 Dest Router=2 Set Time=68500 Width=16 ]Flit_ID=234 ; Src=4 ; Dest=2 ; Path=4 --> 5 --> 6 --> 2
+*** FLIT_ID=243 AT ROUTER 4 ***
+*** FLIT_ID=248 AT ROUTER 13 ***
+*** FLIT_ID=253 AT ROUTER 9 ***
+*** FLIT_ID=254 AT ROUTER 10 ***
+*** FLIT_ID=243 AT ROUTER 0 ***
+*** FLIT_ID=248 AT ROUTER 14 ***
+*** FLIT_ID=253 AT ROUTER 8 ***
+*** FLIT_ID=254 AT ROUTER 6 ***
+Flit_ID=243 ; Src=12 ; Dest=0 ; Path=12 --> 8 --> 4 --> 0
+*** FLIT_ID=248 AT ROUTER 15 ***
+*** FLIT_ID=253 AT ROUTER 4 ***
+*** FLIT_ID=254 AT ROUTER 2 ***
+*** FLIT_ID=248 AT ROUTER 11 ***
+Flit_ID=253 ; Src=9 ; Dest=4 ; Path=9 --> 8 --> 4
+Flit_ID=254 ; Src=10 ; Dest=2 ; Path=10 --> 6 --> 2
+Flit_ID=248 ; Src=12 ; Dest=11 ; Path=12 --> 13 --> 14 --> 15 --> 11
+[flit:: Flit_ID=272 PacketId=53 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=4 Src Router=4 Dest NI=21 Dest Router=5 Set Time=73500 Width=16 ]*** FLIT_ID=272 AT ROUTER 4 ***
+*** FLIT_ID=272 AT ROUTER 5 ***
+Flit_ID=272 ; Src=4 ; Dest=5 ; Path=4 --> 5
+[flit:: Flit_ID=276 PacketId=54 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=0 Src Router=0 Dest NI=17 Dest Router=1 Set Time=76500 Width=16 ][flit:: Flit_ID=277 PacketId=55 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=25 Dest Router=9 Set Time=76500 Width=16 ]*** FLIT_ID=276 AT ROUTER 0 ***
+*** FLIT_ID=277 AT ROUTER 13 ***
+[flit:: Flit_ID=280 PacketId=56 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=18 Dest Router=2 Set Time=77500 Width=16 ][flit:: Flit_ID=281 PacketId=57 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=22 Dest Router=6 Set Time=77500 Width=16 ][flit:: Flit_ID=282 PacketId=58 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=1 Src Router=1 Dest NI=24 Dest Router=8 Set Time=77500 Width=16 ]*** FLIT_ID=277 AT ROUTER 9 ***
+*** FLIT_ID=280 AT ROUTER 13 ***
+*** FLIT_ID=281 AT ROUTER 2 ***
+*** FLIT_ID=282 AT ROUTER 1 ***
+*** FLIT_ID=276 AT ROUTER 1 ***
+Flit_ID=277 ; Src=13 ; Dest=9 ; Path=13 --> 9
+*** FLIT_ID=280 AT ROUTER 14 ***
+*** FLIT_ID=281 AT ROUTER 6 ***
+*** FLIT_ID=282 AT ROUTER 0 ***
+Flit_ID=276 ; Src=0 ; Dest=1 ; Path=0 --> 1
+*** FLIT_ID=280 AT ROUTER 10 ***
+Flit_ID=281 ; Src=2 ; Dest=6 ; Path=2 --> 6
+*** FLIT_ID=282 AT ROUTER 4 ***
+[flit:: Flit_ID=296 PacketId=59 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=8 Src Router=8 Dest NI=25 Dest Router=9 Set Time=80500 Width=16 ][flit:: Flit_ID=297 PacketId=60 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=14 Src Router=14 Dest NI=23 Dest Router=7 Set Time=80500 Width=16 ]*** FLIT_ID=280 AT ROUTER 6 ***
+*** FLIT_ID=296 AT ROUTER 8 ***
+*** FLIT_ID=282 AT ROUTER 8 ***
+*** FLIT_ID=297 AT ROUTER 14 ***
+[flit:: Flit_ID=302 PacketId=61 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=17 Dest Router=1 Set Time=81500 Width=16 ]*** FLIT_ID=280 AT ROUTER 2 ***
+*** FLIT_ID=296 AT ROUTER 9 ***
+Flit_ID=282 ; Src=1 ; Dest=8 ; Path=1 --> 0 --> 4 --> 8
+*** FLIT_ID=297 AT ROUTER 15 ***
+*** FLIT_ID=302 AT ROUTER 12 ***
+Flit_ID=280 ; Src=13 ; Dest=2 ; Path=13 --> 14 --> 10 --> 6 --> 2
+Flit_ID=296 ; Src=8 ; Dest=9 ; Path=8 --> 9
+*** FLIT_ID=297 AT ROUTER 11 ***
+*** FLIT_ID=302 AT ROUTER 13 ***
+[flit:: Flit_ID=312 PacketId=62 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=7 Src Router=7 Dest NI=28 Dest Router=12 Set Time=83500 Width=16 ]*** FLIT_ID=302 AT ROUTER 9 ***
+*** FLIT_ID=312 AT ROUTER 7 ***
+*** FLIT_ID=297 AT ROUTER 7 ***
+[flit:: Flit_ID=316 PacketId=63 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=4 Src Router=4 Dest NI=20 Dest Router=4 Set Time=84500 Width=16 ][flit:: Flit_ID=317 PacketId=64 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=27 Dest Router=11 Set Time=84500 Width=16 ]*** FLIT_ID=302 AT ROUTER 5 ***
+*** FLIT_ID=312 AT ROUTER 6 ***
+Flit_ID=297 ; Src=14 ; Dest=7 ; Path=14 --> 15 --> 11 --> 7
+*** FLIT_ID=316 AT ROUTER 4 ***
+*** FLIT_ID=317 AT ROUTER 14 ***
+*** FLIT_ID=302 AT ROUTER 1 ***
+*** FLIT_ID=312 AT ROUTER 5 ***
+Flit_ID=316 ; Src=4 ; Dest=4 ; Path=4
+*** FLIT_ID=317 AT ROUTER 15 ***
+Flit_ID=302 ; Src=12 ; Dest=1 ; Path=12 --> 13 --> 9 --> 5 --> 1
+*** FLIT_ID=312 AT ROUTER 4 ***
+*** FLIT_ID=317 AT ROUTER 11 ***
+*** FLIT_ID=312 AT ROUTER 8 ***
+Flit_ID=317 ; Src=14 ; Dest=11 ; Path=14 --> 15 --> 11
+[flit:: Flit_ID=332 PacketId=65 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=3 Src Router=3 Dest NI=19 Dest Router=3 Set Time=88500 Width=16 ]*** FLIT_ID=312 AT ROUTER 12 ***
+*** FLIT_ID=332 AT ROUTER 3 ***
+[flit:: Flit_ID=335 PacketId=66 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=7 Src Router=7 Dest NI=25 Dest Router=9 Set Time=89500 Width=16 ]Flit_ID=312 ; Src=7 ; Dest=12 ; Path=7 --> 6 --> 5 --> 4 --> 8 --> 12
+Flit_ID=332 ; Src=3 ; Dest=3 ; Path=3
+*** FLIT_ID=335 AT ROUTER 7 ***
+[flit:: Flit_ID=339 PacketId=67 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=20 Dest Router=4 Set Time=90500 Width=16 ]*** FLIT_ID=335 AT ROUTER 6 ***
+*** FLIT_ID=339 AT ROUTER 12 ***
+[flit:: Flit_ID=342 PacketId=68 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=20 Dest Router=4 Set Time=91500 Width=16 ][flit:: Flit_ID=343 PacketId=69 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=24 Dest Router=8 Set Time=91500 Width=16 ]*** FLIT_ID=335 AT ROUTER 5 ***
+*** FLIT_ID=339 AT ROUTER 8 ***
+*** FLIT_ID=342 AT ROUTER 14 ***
+*** FLIT_ID=343 AT ROUTER 6 ***
+[flit:: Flit_ID=348 PacketId=70 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=14 Src Router=14 Dest NI=24 Dest Router=8 Set Time=92500 Width=16 ][flit:: Flit_ID=349 PacketId=71 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=1 Src Router=1 Dest NI=16 Dest Router=0 Set Time=92500 Width=16 ]*** FLIT_ID=335 AT ROUTER 9 ***
+*** FLIT_ID=339 AT ROUTER 4 ***
+*** FLIT_ID=342 AT ROUTER 13 ***
+*** FLIT_ID=343 AT ROUTER 5 ***
+*** FLIT_ID=348 AT ROUTER 14 ***
+*** FLIT_ID=349 AT ROUTER 1 ***
+Flit_ID=335 ; Src=7 ; Dest=9 ; Path=7 --> 6 --> 5 --> 9
+Flit_ID=339 ; Src=12 ; Dest=4 ; Path=12 --> 8 --> 4
+*** FLIT_ID=342 AT ROUTER 12 ***
+*** FLIT_ID=343 AT ROUTER 4 ***
+*** FLIT_ID=348 AT ROUTER 13 ***
+*** FLIT_ID=349 AT ROUTER 0 ***
+*** FLIT_ID=343 AT ROUTER 8 ***
+*** FLIT_ID=342 AT ROUTER 8 ***
+*** FLIT_ID=348 AT ROUTER 12 ***
+Flit_ID=349 ; Src=1 ; Dest=0 ; Path=1 --> 0
+Flit_ID=343 ; Src=6 ; Dest=8 ; Path=6 --> 5 --> 4 --> 8
+*** FLIT_ID=342 AT ROUTER 4 ***
+*** FLIT_ID=348 AT ROUTER 8 ***
+Flit_ID=342 ; Src=14 ; Dest=4 ; Path=14 --> 13 --> 12 --> 8 --> 4
+Flit_ID=348 ; Src=14 ; Dest=8 ; Path=14 --> 13 --> 12 --> 8
+[flit:: Flit_ID=371 PacketId=72 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=14 Src Router=14 Dest NI=22 Dest Router=6 Set Time=97500 Width=16 ][flit:: Flit_ID=372 PacketId=73 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=29 Dest Router=13 Set Time=97500 Width=16 ][flit:: Flit_ID=373 PacketId=74 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=30 Dest Router=14 Set Time=97500 Width=16 ]*** FLIT_ID=371 AT ROUTER 14 ***
+*** FLIT_ID=372 AT ROUTER 12 ***
+*** FLIT_ID=373 AT ROUTER 11 ***
+[flit:: Flit_ID=377 PacketId=75 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=31 Dest Router=15 Set Time=98500 Width=16 ]*** FLIT_ID=372 AT ROUTER 13 ***
+*** FLIT_ID=373 AT ROUTER 10 ***
+*** FLIT_ID=371 AT ROUTER 10 ***
+*** FLIT_ID=377 AT ROUTER 2 ***
+[flit:: Flit_ID=382 PacketId=76 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=9 Src Router=9 Dest NI=31 Dest Router=15 Set Time=99500 Width=16 ]Flit_ID=372 ; Src=12 ; Dest=13 ; Path=12 --> 13
+*** FLIT_ID=373 AT ROUTER 14 ***
+*** FLIT_ID=371 AT ROUTER 6 ***
+*** FLIT_ID=377 AT ROUTER 3 ***
+*** FLIT_ID=382 AT ROUTER 9 ***
+Flit_ID=373 ; Src=11 ; Dest=14 ; Path=11 --> 10 --> 14
+Flit_ID=371 ; Src=14 ; Dest=6 ; Path=14 --> 10 --> 6
+*** FLIT_ID=377 AT ROUTER 7 ***
+*** FLIT_ID=382 AT ROUTER 10 ***
+*** FLIT_ID=377 AT ROUTER 11 ***
+*** FLIT_ID=382 AT ROUTER 11 ***
+*** FLIT_ID=382 AT ROUTER 15 ***
+[flit:: Flit_ID=395 PacketId=77 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=20 Dest Router=4 Set Time=103500 Width=16 ]*** FLIT_ID=377 AT ROUTER 15 ***
+Flit_ID=382 ; Src=9 ; Dest=15 ; Path=9 --> 10 --> 11 --> 15
+*** FLIT_ID=395 AT ROUTER 14 ***
+Flit_ID=377 ; Src=2 ; Dest=15 ; Path=2 --> 3 --> 7 --> 11 --> 15
+*** FLIT_ID=395 AT ROUTER 13 ***
+[flit:: Flit_ID=401 PacketId=78 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=7 Src Router=7 Dest NI=19 Dest Router=3 Set Time=105500 Width=16 ]*** FLIT_ID=395 AT ROUTER 12 ***
+*** FLIT_ID=401 AT ROUTER 7 ***
+[flit:: Flit_ID=404 PacketId=79 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=30 Dest Router=14 Set Time=106500 Width=16 ]*** FLIT_ID=395 AT ROUTER 8 ***
+*** FLIT_ID=401 AT ROUTER 3 ***
+*** FLIT_ID=404 AT ROUTER 2 ***
+[flit:: Flit_ID=408 PacketId=80 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=15 Src Router=15 Dest NI=22 Dest Router=6 Set Time=107500 Width=16 ]*** FLIT_ID=395 AT ROUTER 4 ***
+Flit_ID=401 ; Src=7 ; Dest=3 ; Path=7 --> 3
+*** FLIT_ID=404 AT ROUTER 6 ***
+*** FLIT_ID=408 AT ROUTER 15 ***
+[flit:: Flit_ID=413 PacketId=81 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=21 Dest Router=5 Set Time=108500 Width=16 ]Flit_ID=395 ; Src=14 ; Dest=4 ; Path=14 --> 13 --> 12 --> 8 --> 4
+*** FLIT_ID=404 AT ROUTER 10 ***
+*** FLIT_ID=408 AT ROUTER 14 ***
+*** FLIT_ID=413 AT ROUTER 11 ***
+[flit:: Flit_ID=418 PacketId=82 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=23 Dest Router=7 Set Time=109500 Width=16 ]*** FLIT_ID=404 AT ROUTER 14 ***
+*** FLIT_ID=418 AT ROUTER 10 ***
+*** FLIT_ID=413 AT ROUTER 10 ***
+*** FLIT_ID=408 AT ROUTER 10 ***
+[flit:: Flit_ID=423 PacketId=83 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=17 Dest Router=1 Set Time=110500 Width=16 ]Flit_ID=404 ; Src=2 ; Dest=14 ; Path=2 --> 6 --> 10 --> 14
+*** FLIT_ID=418 AT ROUTER 11 ***
+*** FLIT_ID=413 AT ROUTER 9 ***
+*** FLIT_ID=423 AT ROUTER 6 ***
+*** FLIT_ID=408 AT ROUTER 6 ***
+[flit:: Flit_ID=429 PacketId=84 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=0 Src Router=0 Dest NI=25 Dest Router=9 Set Time=111500 Width=16 ]*** FLIT_ID=418 AT ROUTER 7 ***
+*** FLIT_ID=423 AT ROUTER 5 ***
+*** FLIT_ID=413 AT ROUTER 5 ***
+Flit_ID=408 ; Src=15 ; Dest=6 ; Path=15 --> 14 --> 10 --> 6
+*** FLIT_ID=429 AT ROUTER 0 ***
+[flit:: Flit_ID=435 PacketId=85 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=29 Dest Router=13 Set Time=112500 Width=16 ]Flit_ID=418 ; Src=10 ; Dest=7 ; Path=10 --> 11 --> 7
+Flit_ID=413 ; Src=11 ; Dest=5 ; Path=11 --> 10 --> 9 --> 5
+*** FLIT_ID=429 AT ROUTER 1 ***
+*** FLIT_ID=423 AT ROUTER 1 ***
+*** FLIT_ID=435 AT ROUTER 11 ***
+[flit:: Flit_ID=441 PacketId=86 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=26 Dest Router=10 Set Time=113500 Width=16 ]*** FLIT_ID=429 AT ROUTER 5 ***
+Flit_ID=423 ; Src=6 ; Dest=1 ; Path=6 --> 5 --> 1
+*** FLIT_ID=435 AT ROUTER 10 ***
+*** FLIT_ID=441 AT ROUTER 6 ***
+[flit:: Flit_ID=446 PacketId=87 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=3 Src Router=3 Dest NI=18 Dest Router=2 Set Time=114500 Width=16 ]*** FLIT_ID=429 AT ROUTER 9 ***
+*** FLIT_ID=435 AT ROUTER 9 ***
+*** FLIT_ID=441 AT ROUTER 10 ***
+*** FLIT_ID=446 AT ROUTER 3 ***
+[flit:: Flit_ID=451 PacketId=88 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=17 Dest Router=1 Set Time=115500 Width=16 ][flit:: Flit_ID=452 PacketId=89 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=26 Dest Router=10 Set Time=115500 Width=16 ]Flit_ID=429 ; Src=0 ; Dest=9 ; Path=0 --> 1 --> 5 --> 9
+*** FLIT_ID=435 AT ROUTER 13 ***
+Flit_ID=441 ; Src=6 ; Dest=10 ; Path=6 --> 10
+*** FLIT_ID=446 AT ROUTER 2 ***
+*** FLIT_ID=451 AT ROUTER 14 ***
+*** FLIT_ID=452 AT ROUTER 10 ***
+Flit_ID=435 ; Src=11 ; Dest=13 ; Path=11 --> 10 --> 9 --> 13
+Flit_ID=446 ; Src=3 ; Dest=2 ; Path=3 --> 2
+*** FLIT_ID=451 AT ROUTER 13 ***
+Flit_ID=452 ; Src=10 ; Dest=10 ; Path=10
+[flit:: Flit_ID=463 PacketId=90 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=0 Src Router=0 Dest NI=19 Dest Router=3 Set Time=117500 Width=16 ]*** FLIT_ID=451 AT ROUTER 9 ***
+*** FLIT_ID=463 AT ROUTER 0 ***
+*** FLIT_ID=451 AT ROUTER 5 ***
+*** FLIT_ID=463 AT ROUTER 1 ***
+[flit:: Flit_ID=468 PacketId=91 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=8 Src Router=8 Dest NI=31 Dest Router=15 Set Time=119500 Width=16 ][flit:: Flit_ID=469 PacketId=92 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=0 Src Router=0 Dest NI=21 Dest Router=5 Set Time=119500 Width=16 ]*** FLIT_ID=451 AT ROUTER 1 ***
+*** FLIT_ID=463 AT ROUTER 2 ***
+*** FLIT_ID=468 AT ROUTER 8 ***
+*** FLIT_ID=469 AT ROUTER 0 ***
+Flit_ID=451 ; Src=14 ; Dest=1 ; Path=14 --> 13 --> 9 --> 5 --> 1
+*** FLIT_ID=463 AT ROUTER 3 ***
+*** FLIT_ID=468 AT ROUTER 9 ***
+*** FLIT_ID=469 AT ROUTER 1 ***
+[flit:: Flit_ID=478 PacketId=93 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=16 Dest Router=0 Set Time=121500 Width=16 ]Flit_ID=463 ; Src=0 ; Dest=3 ; Path=0 --> 1 --> 2 --> 3
+*** FLIT_ID=468 AT ROUTER 10 ***
+*** FLIT_ID=469 AT ROUTER 5 ***
+*** FLIT_ID=478 AT ROUTER 4 ***
+[flit:: Flit_ID=483 PacketId=94 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=8 Src Router=8 Dest NI=19 Dest Router=3 Set Time=122500 Width=16 ][flit:: Flit_ID=484 PacketId=95 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=7 Src Router=7 Dest NI=29 Dest Router=13 Set Time=122500 Width=16 ][flit:: Flit_ID=485 PacketId=96 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=14 Src Router=14 Dest NI=23 Dest Router=7 Set Time=122500 Width=16 ]*** FLIT_ID=468 AT ROUTER 11 ***
+Flit_ID=469 ; Src=0 ; Dest=5 ; Path=0 --> 1 --> 5
+*** FLIT_ID=478 AT ROUTER 0 ***
+*** FLIT_ID=483 AT ROUTER 8 ***
+*** FLIT_ID=484 AT ROUTER 7 ***
+*** FLIT_ID=485 AT ROUTER 14 ***
+[flit:: Flit_ID=492 PacketId=97 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=7 Src Router=7 Dest NI=20 Dest Router=4 Set Time=123500 Width=16 ][flit:: Flit_ID=493 PacketId=98 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=31 Dest Router=15 Set Time=123500 Width=16 ][flit:: Flit_ID=494 PacketId=99 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=9 Src Router=9 Dest NI=16 Dest Router=0 Set Time=123500 Width=16 ]Flit_ID=478 ; Src=4 ; Dest=0 ; Path=4 --> 0
+*** FLIT_ID=484 AT ROUTER 6 ***
+*** FLIT_ID=468 AT ROUTER 15 ***
+*** FLIT_ID=485 AT ROUTER 15 ***
+*** FLIT_ID=492 AT ROUTER 7 ***
+*** FLIT_ID=493 AT ROUTER 13 ***
+*** FLIT_ID=494 AT ROUTER 9 ***
+*** FLIT_ID=483 AT ROUTER 9 ***
+*** FLIT_ID=484 AT ROUTER 5 ***
+Flit_ID=468 ; Src=8 ; Dest=15 ; Path=8 --> 9 --> 10 --> 11 --> 15
+*** FLIT_ID=485 AT ROUTER 11 ***
+*** FLIT_ID=492 AT ROUTER 6 ***
+*** FLIT_ID=493 AT ROUTER 14 ***
+*** FLIT_ID=494 AT ROUTER 8 ***
+*** FLIT_ID=483 AT ROUTER 10 ***
+[flit:: Flit_ID=510 PacketId=100 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=30 Dest Router=14 Set Time=125500 Width=16 ][flit:: Flit_ID=511 PacketId=101 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=28 Dest Router=12 Set Time=125500 Width=16 ]*** FLIT_ID=485 AT ROUTER 7 ***
+*** FLIT_ID=492 AT ROUTER 5 ***
+*** FLIT_ID=493 AT ROUTER 15 ***
+*** FLIT_ID=494 AT ROUTER 4 ***
+*** FLIT_ID=483 AT ROUTER 11 ***
+*** FLIT_ID=510 AT ROUTER 13 ***
+*** FLIT_ID=511 AT ROUTER 9 ***
+*** FLIT_ID=484 AT ROUTER 9 ***
+[flit:: Flit_ID=520 PacketId=102 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=31 Dest Router=15 Set Time=126500 Width=16 ][flit:: Flit_ID=521 PacketId=103 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=14 Src Router=14 Dest NI=30 Dest Router=14 Set Time=126500 Width=16 ]Flit_ID=485 ; Src=14 ; Dest=7 ; Path=14 --> 15 --> 11 --> 7
+*** FLIT_ID=492 AT ROUTER 4 ***
+Flit_ID=493 ; Src=13 ; Dest=15 ; Path=13 --> 14 --> 15
+*** FLIT_ID=494 AT ROUTER 0 ***
+*** FLIT_ID=483 AT ROUTER 7 ***
+*** FLIT_ID=511 AT ROUTER 8 ***
+*** FLIT_ID=484 AT ROUTER 13 ***
+*** FLIT_ID=520 AT ROUTER 3 ***
+*** FLIT_ID=521 AT ROUTER 14 ***
+*** FLIT_ID=510 AT ROUTER 14 ***
+[flit:: Flit_ID=531 PacketId=104 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=24 Dest Router=8 Set Time=127500 Width=16 ][flit:: Flit_ID=532 PacketId=105 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=5 Src Router=5 Dest NI=28 Dest Router=12 Set Time=127500 Width=16 ][flit:: Flit_ID=533 PacketId=106 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=2 Src Router=2 Dest NI=22 Dest Router=6 Set Time=127500 Width=16 ]Flit_ID=492 ; Src=7 ; Dest=4 ; Path=7 --> 6 --> 5 --> 4
+Flit_ID=494 ; Src=9 ; Dest=0 ; Path=9 --> 8 --> 4 --> 0
+*** FLIT_ID=483 AT ROUTER 3 ***
+*** FLIT_ID=511 AT ROUTER 12 ***
+Flit_ID=484 ; Src=7 ; Dest=13 ; Path=7 --> 6 --> 5 --> 9 --> 13
+*** FLIT_ID=520 AT ROUTER 7 ***
+Flit_ID=510 ; Src=13 ; Dest=14 ; Path=13 --> 14
+*** FLIT_ID=531 AT ROUTER 6 ***
+*** FLIT_ID=532 AT ROUTER 5 ***
+*** FLIT_ID=533 AT ROUTER 2 ***
+Flit_ID=521 ; Src=14 ; Dest=14 ; Path=14
+Flit_ID=483 ; Src=8 ; Dest=3 ; Path=8 --> 9 --> 10 --> 11 --> 7 --> 3
+Flit_ID=511 ; Src=9 ; Dest=12 ; Path=9 --> 8 --> 12
+*** FLIT_ID=520 AT ROUTER 11 ***
+*** FLIT_ID=531 AT ROUTER 5 ***
+*** FLIT_ID=532 AT ROUTER 4 ***
+*** FLIT_ID=533 AT ROUTER 6 ***
+[flit:: Flit_ID=552 PacketId=107 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=7 Src Router=7 Dest NI=31 Dest Router=15 Set Time=129500 Width=16 ]*** FLIT_ID=520 AT ROUTER 15 ***
+*** FLIT_ID=531 AT ROUTER 4 ***
+*** FLIT_ID=532 AT ROUTER 8 ***
+Flit_ID=533 ; Src=2 ; Dest=6 ; Path=2 --> 6
+*** FLIT_ID=552 AT ROUTER 7 ***
+Flit_ID=520 ; Src=3 ; Dest=15 ; Path=3 --> 7 --> 11 --> 15
+*** FLIT_ID=531 AT ROUTER 8 ***
+*** FLIT_ID=532 AT ROUTER 12 ***
+*** FLIT_ID=552 AT ROUTER 11 ***
+Flit_ID=531 ; Src=6 ; Dest=8 ; Path=6 --> 5 --> 4 --> 8
+Flit_ID=532 ; Src=5 ; Dest=12 ; Path=5 --> 4 --> 8 --> 12
+*** FLIT_ID=552 AT ROUTER 15 ***
+[flit:: Flit_ID=565 PacketId=108 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=27 Dest Router=11 Set Time=132500 Width=16 ]Flit_ID=552 ; Src=7 ; Dest=15 ; Path=7 --> 11 --> 15
+*** FLIT_ID=565 AT ROUTER 11 ***
+Flit_ID=565 ; Src=11 ; Dest=11 ; Path=11
+[flit:: Flit_ID=569 PacketId=109 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=26 Dest Router=10 Set Time=134500 Width=16 ][flit:: Flit_ID=570 PacketId=110 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=27 Dest Router=11 Set Time=134500 Width=16 ]*** FLIT_ID=569 AT ROUTER 6 ***
+*** FLIT_ID=570 AT ROUTER 11 ***
+[flit:: Flit_ID=573 PacketId=111 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=8 Src Router=8 Dest NI=20 Dest Router=4 Set Time=135500 Width=16 ]*** FLIT_ID=569 AT ROUTER 10 ***
+Flit_ID=570 ; Src=11 ; Dest=11 ; Path=11
+*** FLIT_ID=573 AT ROUTER 8 ***
+[flit:: Flit_ID=577 PacketId=112 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=15 Src Router=15 Dest NI=22 Dest Router=6 Set Time=136500 Width=16 ]Flit_ID=569 ; Src=6 ; Dest=10 ; Path=6 --> 10
+*** FLIT_ID=573 AT ROUTER 4 ***
+*** FLIT_ID=577 AT ROUTER 15 ***
+Flit_ID=573 ; Src=8 ; Dest=4 ; Path=8 --> 4
+*** FLIT_ID=577 AT ROUTER 14 ***
+*** FLIT_ID=577 AT ROUTER 10 ***
+[flit:: Flit_ID=584 PacketId=113 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=25 Dest Router=9 Set Time=139500 Width=16 ]*** FLIT_ID=577 AT ROUTER 6 ***
+*** FLIT_ID=584 AT ROUTER 13 ***
+Flit_ID=577 ; Src=15 ; Dest=6 ; Path=15 --> 14 --> 10 --> 6
+*** FLIT_ID=584 AT ROUTER 9 ***
+Flit_ID=584 ; Src=13 ; Dest=9 ; Path=13 --> 9
+[flit:: Flit_ID=590 PacketId=114 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=5 Src Router=5 Dest NI=19 Dest Router=3 Set Time=142500 Width=16 ][flit:: Flit_ID=591 PacketId=115 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=31 Dest Router=15 Set Time=142500 Width=16 ]*** FLIT_ID=590 AT ROUTER 5 ***
+*** FLIT_ID=591 AT ROUTER 10 ***
+*** FLIT_ID=590 AT ROUTER 6 ***
+*** FLIT_ID=591 AT ROUTER 11 ***
+*** FLIT_ID=590 AT ROUTER 7 ***
+*** FLIT_ID=591 AT ROUTER 15 ***
+[flit:: Flit_ID=598 PacketId=116 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=15 Src Router=15 Dest NI=22 Dest Router=6 Set Time=145500 Width=16 ]*** FLIT_ID=590 AT ROUTER 3 ***
+Flit_ID=591 ; Src=10 ; Dest=15 ; Path=10 --> 11 --> 15
+*** FLIT_ID=598 AT ROUTER 15 ***
+[flit:: Flit_ID=602 PacketId=117 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=31 Dest Router=15 Set Time=146500 Width=16 ]Flit_ID=590 ; Src=5 ; Dest=3 ; Path=5 --> 6 --> 7 --> 3
+*** FLIT_ID=598 AT ROUTER 14 ***
+*** FLIT_ID=602 AT ROUTER 11 ***
+[flit:: Flit_ID=606 PacketId=118 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=1 Src Router=1 Dest NI=27 Dest Router=11 Set Time=147500 Width=16 ]*** FLIT_ID=598 AT ROUTER 10 ***
+*** FLIT_ID=602 AT ROUTER 15 ***
+*** FLIT_ID=606 AT ROUTER 1 ***
+[flit:: Flit_ID=610 PacketId=119 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=5 Src Router=5 Dest NI=31 Dest Router=15 Set Time=148500 Width=16 ]*** FLIT_ID=598 AT ROUTER 6 ***
+Flit_ID=602 ; Src=11 ; Dest=15 ; Path=11 --> 15
+*** FLIT_ID=606 AT ROUTER 2 ***
+*** FLIT_ID=610 AT ROUTER 5 ***
+Flit_ID=598 ; Src=15 ; Dest=6 ; Path=15 --> 14 --> 10 --> 6
+*** FLIT_ID=606 AT ROUTER 3 ***
+*** FLIT_ID=610 AT ROUTER 6 ***
+*** FLIT_ID=606 AT ROUTER 7 ***
+*** FLIT_ID=610 AT ROUTER 7 ***
+*** FLIT_ID=606 AT ROUTER 11 ***
+[flit:: Flit_ID=621 PacketId=120 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=28 Dest Router=12 Set Time=152500 Width=16 ]*** FLIT_ID=610 AT ROUTER 11 ***
+Flit_ID=606 ; Src=1 ; Dest=11 ; Path=1 --> 2 --> 3 --> 7 --> 11
+*** FLIT_ID=621 AT ROUTER 13 ***
+[flit:: Flit_ID=625 PacketId=121 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=26 Dest Router=10 Set Time=153500 Width=16 ]*** FLIT_ID=610 AT ROUTER 15 ***
+*** FLIT_ID=621 AT ROUTER 12 ***
+*** FLIT_ID=625 AT ROUTER 4 ***
+[flit:: Flit_ID=629 PacketId=122 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=22 Dest Router=6 Set Time=154500 Width=16 ][flit:: Flit_ID=630 PacketId=123 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=21 Dest Router=5 Set Time=154500 Width=16 ]Flit_ID=610 ; Src=5 ; Dest=15 ; Path=5 --> 6 --> 7 --> 11 --> 15
+*** FLIT_ID=630 AT ROUTER 11 ***
+Flit_ID=621 ; Src=13 ; Dest=12 ; Path=13 --> 12
+*** FLIT_ID=625 AT ROUTER 5 ***
+*** FLIT_ID=629 AT ROUTER 3 ***
+[flit:: Flit_ID=636 PacketId=124 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=22 Dest Router=6 Set Time=155500 Width=16 ][flit:: Flit_ID=637 PacketId=125 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=24 Dest Router=8 Set Time=155500 Width=16 ]*** FLIT_ID=630 AT ROUTER 10 ***
+*** FLIT_ID=629 AT ROUTER 2 ***
+*** FLIT_ID=636 AT ROUTER 14 ***
+*** FLIT_ID=637 AT ROUTER 6 ***
+*** FLIT_ID=625 AT ROUTER 6 ***
+[flit:: Flit_ID=643 PacketId=126 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=3 Src Router=3 Dest NI=30 Dest Router=14 Set Time=156500 Width=16 ]*** FLIT_ID=630 AT ROUTER 9 ***
+*** FLIT_ID=629 AT ROUTER 6 ***
+*** FLIT_ID=637 AT ROUTER 5 ***
+*** FLIT_ID=625 AT ROUTER 10 ***
+*** FLIT_ID=636 AT ROUTER 10 ***
+*** FLIT_ID=643 AT ROUTER 3 ***
+[flit:: Flit_ID=650 PacketId=127 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=3 Src Router=3 Dest NI=20 Dest Router=4 Set Time=157500 Width=16 ]*** FLIT_ID=630 AT ROUTER 5 ***
+Flit_ID=629 ; Src=3 ; Dest=6 ; Path=3 --> 2 --> 6
+*** FLIT_ID=637 AT ROUTER 4 ***
+Flit_ID=625 ; Src=4 ; Dest=10 ; Path=4 --> 5 --> 6 --> 10
+*** FLIT_ID=636 AT ROUTER 6 ***
+*** FLIT_ID=643 AT ROUTER 2 ***
+*** FLIT_ID=650 AT ROUTER 3 ***
+[flit:: Flit_ID=658 PacketId=128 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=19 Dest Router=3 Set Time=158500 Width=16 ]Flit_ID=630 ; Src=11 ; Dest=5 ; Path=11 --> 10 --> 9 --> 5
+*** FLIT_ID=637 AT ROUTER 8 ***
+Flit_ID=636 ; Src=14 ; Dest=6 ; Path=14 --> 10 --> 6
+*** FLIT_ID=643 AT ROUTER 6 ***
+*** FLIT_ID=650 AT ROUTER 2 ***
+*** FLIT_ID=658 AT ROUTER 3 ***
+Flit_ID=637 ; Src=6 ; Dest=8 ; Path=6 --> 5 --> 4 --> 8
+*** FLIT_ID=643 AT ROUTER 10 ***
+*** FLIT_ID=650 AT ROUTER 1 ***
+Flit_ID=658 ; Src=3 ; Dest=3 ; Path=3
+[flit:: Flit_ID=669 PacketId=129 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=4 Src Router=4 Dest NI=28 Dest Router=12 Set Time=160500 Width=16 ]*** FLIT_ID=643 AT ROUTER 14 ***
+*** FLIT_ID=650 AT ROUTER 0 ***
+*** FLIT_ID=669 AT ROUTER 4 ***
+[flit:: Flit_ID=673 PacketId=130 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=20 Dest Router=4 Set Time=161500 Width=16 ]Flit_ID=643 ; Src=3 ; Dest=14 ; Path=3 --> 2 --> 6 --> 10 --> 14
+*** FLIT_ID=650 AT ROUTER 4 ***
+*** FLIT_ID=669 AT ROUTER 8 ***
+*** FLIT_ID=673 AT ROUTER 11 ***
+Flit_ID=650 ; Src=3 ; Dest=4 ; Path=3 --> 2 --> 1 --> 0 --> 4
+*** FLIT_ID=669 AT ROUTER 12 ***
+*** FLIT_ID=673 AT ROUTER 10 ***
+Flit_ID=669 ; Src=4 ; Dest=12 ; Path=4 --> 8 --> 12
+*** FLIT_ID=673 AT ROUTER 9 ***
+*** FLIT_ID=673 AT ROUTER 8 ***
+*** FLIT_ID=673 AT ROUTER 4 ***
+[flit:: Flit_ID=685 PacketId=131 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=29 Dest Router=13 Set Time=166500 Width=16 ][flit:: Flit_ID=686 PacketId=132 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=24 Dest Router=8 Set Time=166500 Width=16 ]Flit_ID=673 ; Src=11 ; Dest=4 ; Path=11 --> 10 --> 9 --> 8 --> 4
+*** FLIT_ID=685 AT ROUTER 6 ***
+*** FLIT_ID=686 AT ROUTER 12 ***
+[flit:: Flit_ID=690 PacketId=133 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=7 Src Router=7 Dest NI=24 Dest Router=8 Set Time=167500 Width=16 ][flit:: Flit_ID=691 PacketId=134 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=1 Src Router=1 Dest NI=26 Dest Router=10 Set Time=167500 Width=16 ]*** FLIT_ID=685 AT ROUTER 5 ***
+*** FLIT_ID=686 AT ROUTER 8 ***
+*** FLIT_ID=690 AT ROUTER 7 ***
+*** FLIT_ID=691 AT ROUTER 1 ***
+*** FLIT_ID=685 AT ROUTER 9 ***
+Flit_ID=686 ; Src=12 ; Dest=8 ; Path=12 --> 8
+*** FLIT_ID=690 AT ROUTER 6 ***
+*** FLIT_ID=691 AT ROUTER 2 ***
+[flit:: Flit_ID=700 PacketId=135 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=25 Dest Router=9 Set Time=169500 Width=16 ]*** FLIT_ID=685 AT ROUTER 13 ***
+*** FLIT_ID=690 AT ROUTER 5 ***
+*** FLIT_ID=691 AT ROUTER 6 ***
+*** FLIT_ID=700 AT ROUTER 3 ***
+[flit:: Flit_ID=705 PacketId=136 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=3 Src Router=3 Dest NI=22 Dest Router=6 Set Time=170500 Width=16 ]Flit_ID=685 ; Src=6 ; Dest=13 ; Path=6 --> 5 --> 9 --> 13
+*** FLIT_ID=690 AT ROUTER 4 ***
+*** FLIT_ID=691 AT ROUTER 10 ***
+*** FLIT_ID=700 AT ROUTER 2 ***
+*** FLIT_ID=705 AT ROUTER 3 ***
+*** FLIT_ID=690 AT ROUTER 8 ***
+Flit_ID=691 ; Src=1 ; Dest=10 ; Path=1 --> 2 --> 6 --> 10
+*** FLIT_ID=700 AT ROUTER 1 ***
+*** FLIT_ID=705 AT ROUTER 2 ***
+[flit:: Flit_ID=715 PacketId=137 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=20 Dest Router=4 Set Time=172500 Width=16 ]Flit_ID=690 ; Src=7 ; Dest=8 ; Path=7 --> 6 --> 5 --> 4 --> 8
+*** FLIT_ID=700 AT ROUTER 5 ***
+*** FLIT_ID=705 AT ROUTER 6 ***
+*** FLIT_ID=715 AT ROUTER 11 ***
+[flit:: Flit_ID=720 PacketId=138 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=16 Dest Router=0 Set Time=173500 Width=16 ][flit:: Flit_ID=721 PacketId=139 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=5 Src Router=5 Dest NI=29 Dest Router=13 Set Time=173500 Width=16 ]*** FLIT_ID=700 AT ROUTER 9 ***
+Flit_ID=705 ; Src=3 ; Dest=6 ; Path=3 --> 2 --> 6
+*** FLIT_ID=715 AT ROUTER 10 ***
+*** FLIT_ID=720 AT ROUTER 6 ***
+*** FLIT_ID=721 AT ROUTER 5 ***
+[flit:: Flit_ID=727 PacketId=140 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=19 Dest Router=3 Set Time=174500 Width=16 ]Flit_ID=700 ; Src=3 ; Dest=9 ; Path=3 --> 2 --> 1 --> 5 --> 9
+*** FLIT_ID=720 AT ROUTER 5 ***
+*** FLIT_ID=721 AT ROUTER 9 ***
+*** FLIT_ID=715 AT ROUTER 9 ***
+*** FLIT_ID=727 AT ROUTER 11 ***
+*** FLIT_ID=720 AT ROUTER 4 ***
+*** FLIT_ID=721 AT ROUTER 13 ***
+*** FLIT_ID=715 AT ROUTER 8 ***
+*** FLIT_ID=727 AT ROUTER 7 ***
+[flit:: Flit_ID=737 PacketId=141 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=17 Dest Router=1 Set Time=176500 Width=16 ]*** FLIT_ID=720 AT ROUTER 0 ***
+Flit_ID=721 ; Src=5 ; Dest=13 ; Path=5 --> 9 --> 13
+*** FLIT_ID=715 AT ROUTER 4 ***
+*** FLIT_ID=727 AT ROUTER 3 ***
+*** FLIT_ID=737 AT ROUTER 6 ***
+Flit_ID=720 ; Src=6 ; Dest=0 ; Path=6 --> 5 --> 4 --> 0
+Flit_ID=715 ; Src=11 ; Dest=4 ; Path=11 --> 10 --> 9 --> 8 --> 4
+Flit_ID=727 ; Src=11 ; Dest=3 ; Path=11 --> 7 --> 3
+*** FLIT_ID=737 AT ROUTER 5 ***
+*** FLIT_ID=737 AT ROUTER 1 ***
+Flit_ID=737 ; Src=6 ; Dest=1 ; Path=6 --> 5 --> 1
+[flit:: Flit_ID=749 PacketId=142 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=16 Dest Router=0 Set Time=182500 Width=16 ]*** FLIT_ID=749 AT ROUTER 12 ***
+[flit:: Flit_ID=751 PacketId=143 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=25 Dest Router=9 Set Time=183500 Width=16 ][flit:: Flit_ID=752 PacketId=144 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=16 Dest Router=0 Set Time=183500 Width=16 ][flit:: Flit_ID=753 PacketId=145 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=16 Dest Router=0 Set Time=183500 Width=16 ]*** FLIT_ID=749 AT ROUTER 8 ***
+*** FLIT_ID=751 AT ROUTER 13 ***
+*** FLIT_ID=752 AT ROUTER 10 ***
+*** FLIT_ID=753 AT ROUTER 2 ***
+[flit:: Flit_ID=758 PacketId=146 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=31 Dest Router=15 Set Time=184500 Width=16 ]*** FLIT_ID=749 AT ROUTER 4 ***
+*** FLIT_ID=752 AT ROUTER 9 ***
+*** FLIT_ID=751 AT ROUTER 9 ***
+*** FLIT_ID=753 AT ROUTER 1 ***
+*** FLIT_ID=758 AT ROUTER 11 ***
+[flit:: Flit_ID=764 PacketId=147 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=8 Src Router=8 Dest NI=19 Dest Router=3 Set Time=185500 Width=16 ]Flit_ID=751 ; Src=13 ; Dest=9 ; Path=13 --> 9
+*** FLIT_ID=753 AT ROUTER 0 ***
+*** FLIT_ID=749 AT ROUTER 0 ***
+*** FLIT_ID=758 AT ROUTER 15 ***
+*** FLIT_ID=764 AT ROUTER 8 ***
+*** FLIT_ID=752 AT ROUTER 8 ***
+[flit:: Flit_ID=770 PacketId=148 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=23 Dest Router=7 Set Time=186500 Width=16 ][flit:: Flit_ID=771 PacketId=149 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=3 Src Router=3 Dest NI=27 Dest Router=11 Set Time=186500 Width=16 ][flit:: Flit_ID=772 PacketId=150 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=30 Dest Router=14 Set Time=186500 Width=16 ][flit:: Flit_ID=773 PacketId=151 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=15 Src Router=15 Dest NI=30 Dest Router=14 Set Time=186500 Width=16 ]Flit_ID=753 ; Src=2 ; Dest=0 ; Path=2 --> 1 --> 0
+Flit_ID=758 ; Src=11 ; Dest=15 ; Path=11 --> 15
+*** FLIT_ID=764 AT ROUTER 9 ***
+*** FLIT_ID=752 AT ROUTER 4 ***
+*** FLIT_ID=770 AT ROUTER 13 ***
+*** FLIT_ID=771 AT ROUTER 3 ***
+*** FLIT_ID=772 AT ROUTER 14 ***
+*** FLIT_ID=773 AT ROUTER 15 ***
+[flit:: Flit_ID=783 PacketId=152 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=15 Src Router=15 Dest NI=27 Dest Router=11 Set Time=187500 Width=16 ][flit:: Flit_ID=784 PacketId=153 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=22 Dest Router=6 Set Time=187500 Width=16 ][flit:: Flit_ID=785 PacketId=154 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=30 Dest Router=14 Set Time=187500 Width=16 ][flit:: Flit_ID=786 PacketId=155 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=7 Src Router=7 Dest NI=21 Dest Router=5 Set Time=187500 Width=16 ]Flit_ID=749 ; Src=12 ; Dest=0 ; Path=12 --> 8 --> 4 --> 0
+*** FLIT_ID=764 AT ROUTER 10 ***
+*** FLIT_ID=752 AT ROUTER 0 ***
+Flit_ID=772 ; Src=14 ; Dest=14 ; Path=14
+*** FLIT_ID=770 AT ROUTER 14 ***
+*** FLIT_ID=773 AT ROUTER 14 ***
+*** FLIT_ID=783 AT ROUTER 15 ***
+*** FLIT_ID=784 AT ROUTER 12 ***
+*** FLIT_ID=785 AT ROUTER 9 ***
+*** FLIT_ID=786 AT ROUTER 7 ***
+*** FLIT_ID=771 AT ROUTER 7 ***
+[flit:: Flit_ID=798 PacketId=156 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=7 Src Router=7 Dest NI=31 Dest Router=15 Set Time=188500 Width=16 ]Flit_ID=752 ; Src=10 ; Dest=0 ; Path=10 --> 9 --> 8 --> 4 --> 0
+*** FLIT_ID=770 AT ROUTER 15 ***
+Flit_ID=773 ; Src=15 ; Dest=14 ; Path=15 --> 14
+*** FLIT_ID=784 AT ROUTER 13 ***
+*** FLIT_ID=785 AT ROUTER 10 ***
+*** FLIT_ID=786 AT ROUTER 6 ***
+*** FLIT_ID=771 AT ROUTER 11 ***
+*** FLIT_ID=764 AT ROUTER 11 ***
+*** FLIT_ID=783 AT ROUTER 11 ***
+*** FLIT_ID=798 AT ROUTER 7 ***
+[flit:: Flit_ID=808 PacketId=157 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=28 Dest Router=12 Set Time=189500 Width=16 ][flit:: Flit_ID=809 PacketId=158 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=29 Dest Router=13 Set Time=189500 Width=16 ]*** FLIT_ID=785 AT ROUTER 14 ***
+*** FLIT_ID=784 AT ROUTER 14 ***
+*** FLIT_ID=786 AT ROUTER 5 ***
+*** FLIT_ID=798 AT ROUTER 11 ***
+*** FLIT_ID=770 AT ROUTER 11 ***
+*** FLIT_ID=764 AT ROUTER 7 ***
+Flit_ID=783 ; Src=15 ; Dest=11 ; Path=15 --> 11
+*** FLIT_ID=808 AT ROUTER 12 ***
+*** FLIT_ID=809 AT ROUTER 2 ***
+[flit:: Flit_ID=820 PacketId=159 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=8 Src Router=8 Dest NI=17 Dest Router=1 Set Time=190500 Width=16 ]Flit_ID=771 ; Src=3 ; Dest=11 ; Path=3 --> 7 --> 11
+Flit_ID=785 ; Src=9 ; Dest=14 ; Path=9 --> 10 --> 14
+*** FLIT_ID=784 AT ROUTER 10 ***
+Flit_ID=786 ; Src=7 ; Dest=5 ; Path=7 --> 6 --> 5
+*** FLIT_ID=798 AT ROUTER 15 ***
+*** FLIT_ID=770 AT ROUTER 7 ***
+*** FLIT_ID=764 AT ROUTER 3 ***
+Flit_ID=808 ; Src=12 ; Dest=12 ; Path=12
+*** FLIT_ID=809 AT ROUTER 1 ***
+*** FLIT_ID=820 AT ROUTER 8 ***
+*** FLIT_ID=784 AT ROUTER 6 ***
+Flit_ID=798 ; Src=7 ; Dest=15 ; Path=7 --> 11 --> 15
+Flit_ID=770 ; Src=13 ; Dest=7 ; Path=13 --> 14 --> 15 --> 11 --> 7
+Flit_ID=764 ; Src=8 ; Dest=3 ; Path=8 --> 9 --> 10 --> 11 --> 7 --> 3
+*** FLIT_ID=809 AT ROUTER 5 ***
+*** FLIT_ID=820 AT ROUTER 9 ***
+Flit_ID=784 ; Src=12 ; Dest=6 ; Path=12 --> 13 --> 14 --> 10 --> 6
+*** FLIT_ID=809 AT ROUTER 9 ***
+*** FLIT_ID=820 AT ROUTER 5 ***
+[flit:: Flit_ID=840 PacketId=160 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=27 Dest Router=11 Set Time=193500 Width=16 ]*** FLIT_ID=820 AT ROUTER 1 ***
+*** FLIT_ID=840 AT ROUTER 13 ***
+*** FLIT_ID=809 AT ROUTER 13 ***
+[flit:: Flit_ID=844 PacketId=161 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=5 Src Router=5 Dest NI=24 Dest Router=8 Set Time=194500 Width=16 ][flit:: Flit_ID=845 PacketId=162 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=29 Dest Router=13 Set Time=194500 Width=16 ]Flit_ID=820 ; Src=8 ; Dest=1 ; Path=8 --> 9 --> 5 --> 1
+*** FLIT_ID=840 AT ROUTER 14 ***
+Flit_ID=809 ; Src=2 ; Dest=13 ; Path=2 --> 1 --> 5 --> 9 --> 13
+*** FLIT_ID=844 AT ROUTER 5 ***
+*** FLIT_ID=845 AT ROUTER 6 ***
+[flit:: Flit_ID=851 PacketId=163 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=1 Src Router=1 Dest NI=31 Dest Router=15 Set Time=195500 Width=16 ]*** FLIT_ID=840 AT ROUTER 15 ***
+*** FLIT_ID=844 AT ROUTER 4 ***
+*** FLIT_ID=845 AT ROUTER 5 ***
+*** FLIT_ID=851 AT ROUTER 1 ***
+*** FLIT_ID=840 AT ROUTER 11 ***
+*** FLIT_ID=844 AT ROUTER 8 ***
+*** FLIT_ID=845 AT ROUTER 9 ***
+*** FLIT_ID=851 AT ROUTER 2 ***
+Flit_ID=840 ; Src=13 ; Dest=11 ; Path=13 --> 14 --> 15 --> 11
+Flit_ID=844 ; Src=5 ; Dest=8 ; Path=5 --> 4 --> 8
+*** FLIT_ID=845 AT ROUTER 13 ***
+*** FLIT_ID=851 AT ROUTER 3 ***
+Flit_ID=845 ; Src=6 ; Dest=13 ; Path=6 --> 5 --> 9 --> 13
+*** FLIT_ID=851 AT ROUTER 7 ***
+[flit:: Flit_ID=866 PacketId=164 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=7 Src Router=7 Dest NI=22 Dest Router=6 Set Time=199500 Width=16 ]*** FLIT_ID=851 AT ROUTER 11 ***
+*** FLIT_ID=866 AT ROUTER 7 ***
+[flit:: Flit_ID=869 PacketId=165 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=9 Src Router=9 Dest NI=21 Dest Router=5 Set Time=200500 Width=16 ]*** FLIT_ID=851 AT ROUTER 15 ***
+*** FLIT_ID=866 AT ROUTER 6 ***
+*** FLIT_ID=869 AT ROUTER 9 ***
+Flit_ID=851 ; Src=1 ; Dest=15 ; Path=1 --> 2 --> 3 --> 7 --> 11 --> 15
+Flit_ID=866 ; Src=7 ; Dest=6 ; Path=7 --> 6
+*** FLIT_ID=869 AT ROUTER 5 ***
+[flit:: Flit_ID=876 PacketId=166 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=1 Src Router=1 Dest NI=25 Dest Router=9 Set Time=202500 Width=16 ][flit:: Flit_ID=877 PacketId=167 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=26 Dest Router=10 Set Time=202500 Width=16 ]Flit_ID=869 ; Src=9 ; Dest=5 ; Path=9 --> 5
+*** FLIT_ID=876 AT ROUTER 1 ***
+*** FLIT_ID=877 AT ROUTER 10 ***
+*** FLIT_ID=876 AT ROUTER 5 ***
+Flit_ID=877 ; Src=10 ; Dest=10 ; Path=10
+*** FLIT_ID=876 AT ROUTER 9 ***
+[flit:: Flit_ID=884 PacketId=168 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=16 Dest Router=0 Set Time=205500 Width=16 ][flit:: Flit_ID=885 PacketId=169 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=28 Dest Router=12 Set Time=205500 Width=16 ]Flit_ID=876 ; Src=1 ; Dest=9 ; Path=1 --> 5 --> 9
+*** FLIT_ID=884 AT ROUTER 10 ***
+*** FLIT_ID=885 AT ROUTER 6 ***
+*** FLIT_ID=884 AT ROUTER 9 ***
+*** FLIT_ID=885 AT ROUTER 5 ***
+[flit:: Flit_ID=891 PacketId=170 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=30 Dest Router=14 Set Time=207500 Width=16 ]*** FLIT_ID=884 AT ROUTER 8 ***
+*** FLIT_ID=885 AT ROUTER 4 ***
+*** FLIT_ID=891 AT ROUTER 13 ***
+[flit:: Flit_ID=895 PacketId=171 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=0 Src Router=0 Dest NI=26 Dest Router=10 Set Time=208500 Width=16 ][flit:: Flit_ID=896 PacketId=172 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=16 Dest Router=0 Set Time=208500 Width=16 ]*** FLIT_ID=884 AT ROUTER 4 ***
+*** FLIT_ID=885 AT ROUTER 8 ***
+*** FLIT_ID=891 AT ROUTER 14 ***
+*** FLIT_ID=895 AT ROUTER 0 ***
+*** FLIT_ID=896 AT ROUTER 12 ***
+[flit:: Flit_ID=902 PacketId=173 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=15 Src Router=15 Dest NI=27 Dest Router=11 Set Time=209500 Width=16 ][flit:: Flit_ID=903 PacketId=174 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=5 Src Router=5 Dest NI=19 Dest Router=3 Set Time=209500 Width=16 ]*** FLIT_ID=884 AT ROUTER 0 ***
+*** FLIT_ID=885 AT ROUTER 12 ***
+Flit_ID=891 ; Src=13 ; Dest=14 ; Path=13 --> 14
+*** FLIT_ID=895 AT ROUTER 1 ***
+*** FLIT_ID=896 AT ROUTER 8 ***
+*** FLIT_ID=902 AT ROUTER 15 ***
+*** FLIT_ID=903 AT ROUTER 5 ***
+[flit:: Flit_ID=911 PacketId=175 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=1 Src Router=1 Dest NI=23 Dest Router=7 Set Time=210500 Width=16 ]Flit_ID=884 ; Src=10 ; Dest=0 ; Path=10 --> 9 --> 8 --> 4 --> 0
+Flit_ID=885 ; Src=6 ; Dest=12 ; Path=6 --> 5 --> 4 --> 8 --> 12
+*** FLIT_ID=895 AT ROUTER 2 ***
+*** FLIT_ID=896 AT ROUTER 4 ***
+*** FLIT_ID=902 AT ROUTER 11 ***
+*** FLIT_ID=903 AT ROUTER 6 ***
+*** FLIT_ID=911 AT ROUTER 1 ***
+[flit:: Flit_ID=919 PacketId=176 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=1 Src Router=1 Dest NI=31 Dest Router=15 Set Time=211500 Width=16 ][flit:: Flit_ID=920 PacketId=177 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=9 Src Router=9 Dest NI=29 Dest Router=13 Set Time=211500 Width=16 ][flit:: Flit_ID=921 PacketId=178 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=19 Dest Router=3 Set Time=211500 Width=16 ]*** FLIT_ID=895 AT ROUTER 6 ***
+*** FLIT_ID=896 AT ROUTER 0 ***
+Flit_ID=902 ; Src=15 ; Dest=11 ; Path=15 --> 11
+*** FLIT_ID=903 AT ROUTER 7 ***
+*** FLIT_ID=919 AT ROUTER 1 ***
+*** FLIT_ID=920 AT ROUTER 9 ***
+*** FLIT_ID=921 AT ROUTER 2 ***
+*** FLIT_ID=911 AT ROUTER 2 ***
+[flit:: Flit_ID=929 PacketId=179 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=20 Dest Router=4 Set Time=212500 Width=16 ]Flit_ID=896 ; Src=12 ; Dest=0 ; Path=12 --> 8 --> 4 --> 0
+*** FLIT_ID=919 AT ROUTER 2 ***
+*** FLIT_ID=920 AT ROUTER 13 ***
+*** FLIT_ID=921 AT ROUTER 3 ***
+*** FLIT_ID=903 AT ROUTER 3 ***
+*** FLIT_ID=929 AT ROUTER 10 ***
+*** FLIT_ID=895 AT ROUTER 10 ***
+[flit:: Flit_ID=937 PacketId=180 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=24 Dest Router=8 Set Time=213500 Width=16 ][flit:: Flit_ID=938 PacketId=181 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=7 Src Router=7 Dest NI=17 Dest Router=1 Set Time=213500 Width=16 ]*** FLIT_ID=911 AT ROUTER 3 ***
+Flit_ID=920 ; Src=9 ; Dest=13 ; Path=9 --> 13
+*** FLIT_ID=919 AT ROUTER 3 ***
+Flit_ID=921 ; Src=2 ; Dest=3 ; Path=2 --> 3
+*** FLIT_ID=929 AT ROUTER 9 ***
+Flit_ID=895 ; Src=0 ; Dest=10 ; Path=0 --> 1 --> 2 --> 6 --> 10
+*** FLIT_ID=937 AT ROUTER 10 ***
+*** FLIT_ID=938 AT ROUTER 7 ***
+*** FLIT_ID=911 AT ROUTER 7 ***
+Flit_ID=903 ; Src=5 ; Dest=3 ; Path=5 --> 6 --> 7 --> 3
+*** FLIT_ID=919 AT ROUTER 7 ***
+*** FLIT_ID=929 AT ROUTER 8 ***
+*** FLIT_ID=937 AT ROUTER 9 ***
+*** FLIT_ID=938 AT ROUTER 6 ***
+Flit_ID=911 ; Src=1 ; Dest=7 ; Path=1 --> 2 --> 3 --> 7
+*** FLIT_ID=919 AT ROUTER 11 ***
+*** FLIT_ID=929 AT ROUTER 4 ***
+*** FLIT_ID=937 AT ROUTER 8 ***
+*** FLIT_ID=938 AT ROUTER 5 ***
+*** FLIT_ID=919 AT ROUTER 15 ***
+Flit_ID=929 ; Src=10 ; Dest=4 ; Path=10 --> 9 --> 8 --> 4
+Flit_ID=937 ; Src=10 ; Dest=8 ; Path=10 --> 9 --> 8
+*** FLIT_ID=938 AT ROUTER 1 ***
+Flit_ID=919 ; Src=1 ; Dest=15 ; Path=1 --> 2 --> 3 --> 7 --> 11 --> 15
+Flit_ID=938 ; Src=7 ; Dest=1 ; Path=7 --> 6 --> 5 --> 1
+[flit:: Flit_ID=965 PacketId=182 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=17 Dest Router=1 Set Time=218500 Width=16 ][flit:: Flit_ID=966 PacketId=183 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=23 Dest Router=7 Set Time=218500 Width=16 ]*** FLIT_ID=965 AT ROUTER 12 ***
+*** FLIT_ID=966 AT ROUTER 13 ***
+[flit:: Flit_ID=969 PacketId=184 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=24 Dest Router=8 Set Time=219500 Width=16 ]*** FLIT_ID=965 AT ROUTER 13 ***
+*** FLIT_ID=966 AT ROUTER 14 ***
+*** FLIT_ID=969 AT ROUTER 9 ***
+*** FLIT_ID=965 AT ROUTER 9 ***
+*** FLIT_ID=966 AT ROUTER 15 ***
+*** FLIT_ID=969 AT ROUTER 8 ***
+[flit:: Flit_ID=976 PacketId=185 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=17 Dest Router=1 Set Time=221500 Width=16 ]*** FLIT_ID=965 AT ROUTER 5 ***
+*** FLIT_ID=966 AT ROUTER 11 ***
+Flit_ID=969 ; Src=9 ; Dest=8 ; Path=9 --> 8
+*** FLIT_ID=976 AT ROUTER 9 ***
+[flit:: Flit_ID=981 PacketId=186 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=5 Src Router=5 Dest NI=20 Dest Router=4 Set Time=222500 Width=16 ][flit:: Flit_ID=982 PacketId=187 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=31 Dest Router=15 Set Time=222500 Width=16 ]*** FLIT_ID=965 AT ROUTER 1 ***
+*** FLIT_ID=966 AT ROUTER 7 ***
+*** FLIT_ID=981 AT ROUTER 5 ***
+*** FLIT_ID=976 AT ROUTER 5 ***
+*** FLIT_ID=982 AT ROUTER 10 ***
+Flit_ID=965 ; Src=12 ; Dest=1 ; Path=12 --> 13 --> 9 --> 5 --> 1
+Flit_ID=966 ; Src=13 ; Dest=7 ; Path=13 --> 14 --> 15 --> 11 --> 7
+*** FLIT_ID=981 AT ROUTER 4 ***
+*** FLIT_ID=976 AT ROUTER 1 ***
+*** FLIT_ID=982 AT ROUTER 11 ***
+[flit:: Flit_ID=993 PacketId=188 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=15 Src Router=15 Dest NI=27 Dest Router=11 Set Time=224500 Width=16 ]Flit_ID=981 ; Src=5 ; Dest=4 ; Path=5 --> 4
+Flit_ID=976 ; Src=9 ; Dest=1 ; Path=9 --> 5 --> 1
+*** FLIT_ID=993 AT ROUTER 15 ***
+*** FLIT_ID=982 AT ROUTER 15 ***
+*** FLIT_ID=993 AT ROUTER 11 ***
+Flit_ID=982 ; Src=10 ; Dest=15 ; Path=10 --> 11 --> 15
+Flit_ID=993 ; Src=15 ; Dest=11 ; Path=15 --> 11
+[flit:: Flit_ID=1001 PacketId=189 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=28 Dest Router=12 Set Time=228500 Width=16 ]*** FLIT_ID=1001 AT ROUTER 12 ***
+[flit:: Flit_ID=1003 PacketId=190 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=17 Dest Router=1 Set Time=229500 Width=16 ]Flit_ID=1001 ; Src=12 ; Dest=12 ; Path=12
+*** FLIT_ID=1003 AT ROUTER 13 ***
+[flit:: Flit_ID=1006 PacketId=191 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=23 Dest Router=7 Set Time=230500 Width=16 ]*** FLIT_ID=1003 AT ROUTER 9 ***
+*** FLIT_ID=1006 AT ROUTER 3 ***
+[flit:: Flit_ID=1009 PacketId=192 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=5 Src Router=5 Dest NI=26 Dest Router=10 Set Time=231500 Width=16 ]*** FLIT_ID=1006 AT ROUTER 7 ***
+*** FLIT_ID=1009 AT ROUTER 5 ***
+*** FLIT_ID=1003 AT ROUTER 5 ***
+[flit:: Flit_ID=1013 PacketId=193 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=26 Dest Router=10 Set Time=232500 Width=16 ][flit:: Flit_ID=1014 PacketId=194 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=31 Dest Router=15 Set Time=232500 Width=16 ]Flit_ID=1006 ; Src=3 ; Dest=7 ; Path=3 --> 7
+*** FLIT_ID=1003 AT ROUTER 1 ***
+*** FLIT_ID=1013 AT ROUTER 6 ***
+*** FLIT_ID=1009 AT ROUTER 6 ***
+*** FLIT_ID=1014 AT ROUTER 12 ***
+[flit:: Flit_ID=1019 PacketId=195 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=22 Dest Router=6 Set Time=233500 Width=16 ]Flit_ID=1003 ; Src=13 ; Dest=1 ; Path=13 --> 9 --> 5 --> 1
+*** FLIT_ID=1009 AT ROUTER 10 ***
+*** FLIT_ID=1014 AT ROUTER 13 ***
+*** FLIT_ID=1019 AT ROUTER 11 ***
+[flit:: Flit_ID=1025 PacketId=196 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=4 Src Router=4 Dest NI=16 Dest Router=0 Set Time=234500 Width=16 ]*** FLIT_ID=1013 AT ROUTER 10 ***
+Flit_ID=1009 ; Src=5 ; Dest=10 ; Path=5 --> 6 --> 10
+*** FLIT_ID=1019 AT ROUTER 10 ***
+*** FLIT_ID=1014 AT ROUTER 14 ***
+*** FLIT_ID=1025 AT ROUTER 4 ***
+[flit:: Flit_ID=1031 PacketId=197 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=0 Src Router=0 Dest NI=17 Dest Router=1 Set Time=235500 Width=16 ]Flit_ID=1013 ; Src=6 ; Dest=10 ; Path=6 --> 10
+*** FLIT_ID=1019 AT ROUTER 6 ***
+*** FLIT_ID=1014 AT ROUTER 15 ***
+*** FLIT_ID=1031 AT ROUTER 0 ***
+*** FLIT_ID=1025 AT ROUTER 0 ***
+[flit:: Flit_ID=1037 PacketId=198 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=2 Src Router=2 Dest NI=24 Dest Router=8 Set Time=236500 Width=16 ][flit:: Flit_ID=1038 PacketId=199 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=31 Dest Router=15 Set Time=236500 Width=16 ][flit:: Flit_ID=1039 PacketId=200 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=19 Dest Router=3 Set Time=236500 Width=16 ][flit:: Flit_ID=1040 PacketId=201 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=22 Dest Router=6 Set Time=236500 Width=16 ]Flit_ID=1019 ; Src=11 ; Dest=6 ; Path=11 --> 10 --> 6
+Flit_ID=1014 ; Src=12 ; Dest=15 ; Path=12 --> 13 --> 14 --> 15
+*** FLIT_ID=1031 AT ROUTER 1 ***
+Flit_ID=1025 ; Src=4 ; Dest=0 ; Path=4 --> 0
+*** FLIT_ID=1037 AT ROUTER 2 ***
+*** FLIT_ID=1038 AT ROUTER 3 ***
+*** FLIT_ID=1039 AT ROUTER 6 ***
+*** FLIT_ID=1040 AT ROUTER 12 ***
+[flit:: Flit_ID=1049 PacketId=202 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=1 Src Router=1 Dest NI=28 Dest Router=12 Set Time=237500 Width=16 ]Flit_ID=1031 ; Src=0 ; Dest=1 ; Path=0 --> 1
+*** FLIT_ID=1038 AT ROUTER 7 ***
+*** FLIT_ID=1039 AT ROUTER 7 ***
+*** FLIT_ID=1040 AT ROUTER 13 ***
+*** FLIT_ID=1049 AT ROUTER 1 ***
+*** FLIT_ID=1037 AT ROUTER 1 ***
+[flit:: Flit_ID=1055 PacketId=203 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=3 Src Router=3 Dest NI=20 Dest Router=4 Set Time=238500 Width=16 ]*** FLIT_ID=1038 AT ROUTER 11 ***
+*** FLIT_ID=1040 AT ROUTER 14 ***
+*** FLIT_ID=1049 AT ROUTER 0 ***
+*** FLIT_ID=1055 AT ROUTER 3 ***
+*** FLIT_ID=1039 AT ROUTER 3 ***
+*** FLIT_ID=1037 AT ROUTER 0 ***
+*** FLIT_ID=1038 AT ROUTER 15 ***
+*** FLIT_ID=1040 AT ROUTER 10 ***
+*** FLIT_ID=1055 AT ROUTER 2 ***
+*** FLIT_ID=1049 AT ROUTER 4 ***
+Flit_ID=1039 ; Src=6 ; Dest=3 ; Path=6 --> 7 --> 3
+*** FLIT_ID=1037 AT ROUTER 4 ***
+Flit_ID=1038 ; Src=3 ; Dest=15 ; Path=3 --> 7 --> 11 --> 15
+*** FLIT_ID=1040 AT ROUTER 6 ***
+*** FLIT_ID=1055 AT ROUTER 1 ***
+*** FLIT_ID=1049 AT ROUTER 8 ***
+*** FLIT_ID=1037 AT ROUTER 8 ***
+Flit_ID=1040 ; Src=12 ; Dest=6 ; Path=12 --> 13 --> 14 --> 10 --> 6
+*** FLIT_ID=1055 AT ROUTER 0 ***
+*** FLIT_ID=1049 AT ROUTER 12 ***
+[flit:: Flit_ID=1077 PacketId=204 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=20 Dest Router=4 Set Time=242500 Width=16 ][flit:: Flit_ID=1078 PacketId=205 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=5 Src Router=5 Dest NI=29 Dest Router=13 Set Time=242500 Width=16 ][flit:: Flit_ID=1079 PacketId=206 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=18 Dest Router=2 Set Time=242500 Width=16 ][flit:: Flit_ID=1080 PacketId=207 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=25 Dest Router=9 Set Time=242500 Width=16 ]Flit_ID=1037 ; Src=2 ; Dest=8 ; Path=2 --> 1 --> 0 --> 4 --> 8
+*** FLIT_ID=1077 AT ROUTER 4 ***
+*** FLIT_ID=1055 AT ROUTER 4 ***
+Flit_ID=1049 ; Src=1 ; Dest=12 ; Path=1 --> 0 --> 4 --> 8 --> 12
+*** FLIT_ID=1078 AT ROUTER 5 ***
+*** FLIT_ID=1079 AT ROUTER 6 ***
+*** FLIT_ID=1080 AT ROUTER 13 ***
+Flit_ID=1077 ; Src=4 ; Dest=4 ; Path=4
+*** FLIT_ID=1079 AT ROUTER 2 ***
+*** FLIT_ID=1078 AT ROUTER 9 ***
+*** FLIT_ID=1080 AT ROUTER 9 ***
+[flit:: Flit_ID=1092 PacketId=208 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=14 Src Router=14 Dest NI=18 Dest Router=2 Set Time=244500 Width=16 ]Flit_ID=1055 ; Src=3 ; Dest=4 ; Path=3 --> 2 --> 1 --> 0 --> 4
+Flit_ID=1079 ; Src=6 ; Dest=2 ; Path=6 --> 2
+*** FLIT_ID=1078 AT ROUTER 13 ***
+Flit_ID=1080 ; Src=13 ; Dest=9 ; Path=13 --> 9
+*** FLIT_ID=1092 AT ROUTER 14 ***
+Flit_ID=1078 ; Src=5 ; Dest=13 ; Path=5 --> 9 --> 13
+*** FLIT_ID=1092 AT ROUTER 10 ***
+*** FLIT_ID=1092 AT ROUTER 6 ***
+*** FLIT_ID=1092 AT ROUTER 2 ***
+[flit:: Flit_ID=1102 PacketId=209 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=14 Src Router=14 Dest NI=16 Dest Router=0 Set Time=248500 Width=16 ]Flit_ID=1092 ; Src=14 ; Dest=2 ; Path=14 --> 10 --> 6 --> 2
+*** FLIT_ID=1102 AT ROUTER 14 ***
+*** FLIT_ID=1102 AT ROUTER 13 ***
+*** FLIT_ID=1102 AT ROUTER 12 ***
+[flit:: Flit_ID=1107 PacketId=210 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=24 Dest Router=8 Set Time=251500 Width=16 ][flit:: Flit_ID=1108 PacketId=211 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=30 Dest Router=14 Set Time=251500 Width=16 ]*** FLIT_ID=1102 AT ROUTER 8 ***
+*** FLIT_ID=1107 AT ROUTER 13 ***
+*** FLIT_ID=1108 AT ROUTER 11 ***
+[flit:: Flit_ID=1112 PacketId=212 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=0 Src Router=0 Dest NI=21 Dest Router=5 Set Time=252500 Width=16 ][flit:: Flit_ID=1113 PacketId=213 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=25 Dest Router=9 Set Time=252500 Width=16 ]*** FLIT_ID=1102 AT ROUTER 4 ***
+*** FLIT_ID=1107 AT ROUTER 12 ***
+*** FLIT_ID=1108 AT ROUTER 10 ***
+*** FLIT_ID=1112 AT ROUTER 0 ***
+*** FLIT_ID=1113 AT ROUTER 6 ***
+*** FLIT_ID=1102 AT ROUTER 0 ***
+*** FLIT_ID=1107 AT ROUTER 8 ***
+*** FLIT_ID=1108 AT ROUTER 14 ***
+*** FLIT_ID=1112 AT ROUTER 1 ***
+*** FLIT_ID=1113 AT ROUTER 5 ***
+Flit_ID=1102 ; Src=14 ; Dest=0 ; Path=14 --> 13 --> 12 --> 8 --> 4 --> 0
+Flit_ID=1107 ; Src=13 ; Dest=8 ; Path=13 --> 12 --> 8
+Flit_ID=1108 ; Src=11 ; Dest=14 ; Path=11 --> 10 --> 14
+*** FLIT_ID=1112 AT ROUTER 5 ***
+*** FLIT_ID=1113 AT ROUTER 9 ***
+[flit:: Flit_ID=1129 PacketId=214 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=21 Dest Router=5 Set Time=255500 Width=16 ]Flit_ID=1112 ; Src=0 ; Dest=5 ; Path=0 --> 1 --> 5
+Flit_ID=1113 ; Src=6 ; Dest=9 ; Path=6 --> 5 --> 9
+*** FLIT_ID=1129 AT ROUTER 12 ***
+[flit:: Flit_ID=1133 PacketId=215 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=19 Dest Router=3 Set Time=256500 Width=16 ]*** FLIT_ID=1129 AT ROUTER 13 ***
+*** FLIT_ID=1133 AT ROUTER 14 ***
+[flit:: Flit_ID=1136 PacketId=216 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=5 Src Router=5 Dest NI=17 Dest Router=1 Set Time=257500 Width=16 ]*** FLIT_ID=1129 AT ROUTER 9 ***
+*** FLIT_ID=1133 AT ROUTER 15 ***
+*** FLIT_ID=1136 AT ROUTER 5 ***
+*** FLIT_ID=1129 AT ROUTER 5 ***
+*** FLIT_ID=1133 AT ROUTER 11 ***
+*** FLIT_ID=1136 AT ROUTER 1 ***
+Flit_ID=1129 ; Src=12 ; Dest=5 ; Path=12 --> 13 --> 9 --> 5
+*** FLIT_ID=1133 AT ROUTER 7 ***
+Flit_ID=1136 ; Src=5 ; Dest=1 ; Path=5 --> 1
+*** FLIT_ID=1133 AT ROUTER 3 ***
+Flit_ID=1133 ; Src=14 ; Dest=3 ; Path=14 --> 15 --> 11 --> 7 --> 3
+[flit:: Flit_ID=1148 PacketId=217 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=8 Src Router=8 Dest NI=29 Dest Router=13 Set Time=263500 Width=16 ][flit:: Flit_ID=1149 PacketId=218 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=3 Src Router=3 Dest NI=21 Dest Router=5 Set Time=263500 Width=16 ]*** FLIT_ID=1148 AT ROUTER 8 ***
+*** FLIT_ID=1149 AT ROUTER 3 ***
+*** FLIT_ID=1148 AT ROUTER 9 ***
+*** FLIT_ID=1149 AT ROUTER 2 ***
+*** FLIT_ID=1148 AT ROUTER 13 ***
+*** FLIT_ID=1149 AT ROUTER 1 ***
+[flit:: Flit_ID=1156 PacketId=219 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=30 Dest Router=14 Set Time=266500 Width=16 ]Flit_ID=1148 ; Src=8 ; Dest=13 ; Path=8 --> 9 --> 13
+*** FLIT_ID=1149 AT ROUTER 5 ***
+*** FLIT_ID=1156 AT ROUTER 14 ***
+Flit_ID=1149 ; Src=3 ; Dest=5 ; Path=3 --> 2 --> 1 --> 5
+Flit_ID=1156 ; Src=14 ; Dest=14 ; Path=14
+[flit:: Flit_ID=1162 PacketId=220 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=15 Src Router=15 Dest NI=19 Dest Router=3 Set Time=268500 Width=16 ]*** FLIT_ID=1162 AT ROUTER 15 ***
+[flit:: Flit_ID=1164 PacketId=221 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=7 Src Router=7 Dest NI=23 Dest Router=7 Set Time=269500 Width=16 ]*** FLIT_ID=1162 AT ROUTER 11 ***
+*** FLIT_ID=1164 AT ROUTER 7 ***
+[flit:: Flit_ID=1167 PacketId=222 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=24 Dest Router=8 Set Time=270500 Width=16 ]*** FLIT_ID=1162 AT ROUTER 7 ***
+Flit_ID=1164 ; Src=7 ; Dest=7 ; Path=7
+*** FLIT_ID=1167 AT ROUTER 12 ***
+[flit:: Flit_ID=1171 PacketId=223 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=5 Src Router=5 Dest NI=25 Dest Router=9 Set Time=271500 Width=16 ][flit:: Flit_ID=1172 PacketId=224 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=24 Dest Router=8 Set Time=271500 Width=16 ]*** FLIT_ID=1162 AT ROUTER 3 ***
+*** FLIT_ID=1167 AT ROUTER 8 ***
+*** FLIT_ID=1171 AT ROUTER 5 ***
+*** FLIT_ID=1172 AT ROUTER 2 ***
+[flit:: Flit_ID=1177 PacketId=225 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=18 Dest Router=2 Set Time=272500 Width=16 ]Flit_ID=1162 ; Src=15 ; Dest=3 ; Path=15 --> 11 --> 7 --> 3
+Flit_ID=1167 ; Src=12 ; Dest=8 ; Path=12 --> 8
+*** FLIT_ID=1171 AT ROUTER 9 ***
+*** FLIT_ID=1172 AT ROUTER 1 ***
+*** FLIT_ID=1177 AT ROUTER 11 ***
+[flit:: Flit_ID=1183 PacketId=226 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=1 Src Router=1 Dest NI=23 Dest Router=7 Set Time=273500 Width=16 ]Flit_ID=1171 ; Src=5 ; Dest=9 ; Path=5 --> 9
+*** FLIT_ID=1172 AT ROUTER 0 ***
+*** FLIT_ID=1177 AT ROUTER 10 ***
+*** FLIT_ID=1183 AT ROUTER 1 ***
+*** FLIT_ID=1172 AT ROUTER 4 ***
+*** FLIT_ID=1177 AT ROUTER 6 ***
+*** FLIT_ID=1183 AT ROUTER 2 ***
+*** FLIT_ID=1172 AT ROUTER 8 ***
+*** FLIT_ID=1177 AT ROUTER 2 ***
+*** FLIT_ID=1183 AT ROUTER 3 ***
+[flit:: Flit_ID=1194 PacketId=227 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=30 Dest Router=14 Set Time=276500 Width=16 ][flit:: Flit_ID=1195 PacketId=228 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=31 Dest Router=15 Set Time=276500 Width=16 ]Flit_ID=1172 ; Src=2 ; Dest=8 ; Path=2 --> 1 --> 0 --> 4 --> 8
+Flit_ID=1177 ; Src=11 ; Dest=2 ; Path=11 --> 10 --> 6 --> 2
+*** FLIT_ID=1183 AT ROUTER 7 ***
+*** FLIT_ID=1194 AT ROUTER 2 ***
+*** FLIT_ID=1195 AT ROUTER 13 ***
+Flit_ID=1183 ; Src=1 ; Dest=7 ; Path=1 --> 2 --> 3 --> 7
+*** FLIT_ID=1194 AT ROUTER 6 ***
+*** FLIT_ID=1195 AT ROUTER 14 ***
+[flit:: Flit_ID=1204 PacketId=229 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=26 Dest Router=10 Set Time=278500 Width=16 ]*** FLIT_ID=1194 AT ROUTER 10 ***
+*** FLIT_ID=1195 AT ROUTER 15 ***
+*** FLIT_ID=1204 AT ROUTER 6 ***
+[flit:: Flit_ID=1208 PacketId=230 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=27 Dest Router=11 Set Time=279500 Width=16 ][flit:: Flit_ID=1209 PacketId=231 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=30 Dest Router=14 Set Time=279500 Width=16 ][flit:: Flit_ID=1210 PacketId=232 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=24 Dest Router=8 Set Time=279500 Width=16 ]*** FLIT_ID=1194 AT ROUTER 14 ***
+Flit_ID=1195 ; Src=13 ; Dest=15 ; Path=13 --> 14 --> 15
+*** FLIT_ID=1208 AT ROUTER 13 ***
+*** FLIT_ID=1209 AT ROUTER 2 ***
+*** FLIT_ID=1210 AT ROUTER 10 ***
+*** FLIT_ID=1204 AT ROUTER 10 ***
+[flit:: Flit_ID=1217 PacketId=233 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=25 Dest Router=9 Set Time=280500 Width=16 ]Flit_ID=1194 ; Src=2 ; Dest=14 ; Path=2 --> 6 --> 10 --> 14
+*** FLIT_ID=1208 AT ROUTER 14 ***
+*** FLIT_ID=1209 AT ROUTER 6 ***
+*** FLIT_ID=1210 AT ROUTER 9 ***
+Flit_ID=1204 ; Src=6 ; Dest=10 ; Path=6 --> 10
+*** FLIT_ID=1217 AT ROUTER 13 ***
+*** FLIT_ID=1208 AT ROUTER 15 ***
+*** FLIT_ID=1210 AT ROUTER 8 ***
+*** FLIT_ID=1209 AT ROUTER 10 ***
+*** FLIT_ID=1217 AT ROUTER 9 ***
+[flit:: Flit_ID=1228 PacketId=234 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=2 Src Router=2 Dest NI=18 Dest Router=2 Set Time=282500 Width=16 ][flit:: Flit_ID=1229 PacketId=235 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=8 Src Router=8 Dest NI=22 Dest Router=6 Set Time=282500 Width=16 ]*** FLIT_ID=1208 AT ROUTER 11 ***
+Flit_ID=1210 ; Src=10 ; Dest=8 ; Path=10 --> 9 --> 8
+*** FLIT_ID=1209 AT ROUTER 14 ***
+Flit_ID=1217 ; Src=13 ; Dest=9 ; Path=13 --> 9
+*** FLIT_ID=1228 AT ROUTER 2 ***
+*** FLIT_ID=1229 AT ROUTER 8 ***
+[flit:: Flit_ID=1236 PacketId=236 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=8 Src Router=8 Dest NI=24 Dest Router=8 Set Time=283500 Width=16 ]Flit_ID=1208 ; Src=13 ; Dest=11 ; Path=13 --> 14 --> 15 --> 11
+Flit_ID=1209 ; Src=2 ; Dest=14 ; Path=2 --> 6 --> 10 --> 14
+Flit_ID=1228 ; Src=2 ; Dest=2 ; Path=2
+*** FLIT_ID=1229 AT ROUTER 9 ***
+*** FLIT_ID=1236 AT ROUTER 8 ***
+[flit:: Flit_ID=1242 PacketId=237 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=26 Dest Router=10 Set Time=284500 Width=16 ][flit:: Flit_ID=1243 PacketId=238 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=31 Dest Router=15 Set Time=284500 Width=16 ]*** FLIT_ID=1229 AT ROUTER 10 ***
+Flit_ID=1236 ; Src=8 ; Dest=8 ; Path=8
+*** FLIT_ID=1242 AT ROUTER 3 ***
+*** FLIT_ID=1243 AT ROUTER 6 ***
+*** FLIT_ID=1229 AT ROUTER 6 ***
+*** FLIT_ID=1242 AT ROUTER 2 ***
+*** FLIT_ID=1243 AT ROUTER 7 ***
+Flit_ID=1229 ; Src=8 ; Dest=6 ; Path=8 --> 9 --> 10 --> 6
+*** FLIT_ID=1242 AT ROUTER 6 ***
+*** FLIT_ID=1243 AT ROUTER 11 ***
+*** FLIT_ID=1242 AT ROUTER 10 ***
+*** FLIT_ID=1243 AT ROUTER 15 ***
+[flit:: Flit_ID=1256 PacketId=239 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=18 Dest Router=2 Set Time=288500 Width=16 ]Flit_ID=1242 ; Src=3 ; Dest=10 ; Path=3 --> 2 --> 6 --> 10
+Flit_ID=1243 ; Src=6 ; Dest=15 ; Path=6 --> 7 --> 11 --> 15
+*** FLIT_ID=1256 AT ROUTER 11 ***
+*** FLIT_ID=1256 AT ROUTER 10 ***
+[flit:: Flit_ID=1261 PacketId=240 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=0 Src Router=0 Dest NI=28 Dest Router=12 Set Time=290500 Width=16 ][flit:: Flit_ID=1262 PacketId=241 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=17 Dest Router=1 Set Time=290500 Width=16 ][flit:: Flit_ID=1263 PacketId=242 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=15 Src Router=15 Dest NI=23 Dest Router=7 Set Time=290500 Width=16 ]*** FLIT_ID=1256 AT ROUTER 6 ***
+*** FLIT_ID=1261 AT ROUTER 0 ***
+*** FLIT_ID=1262 AT ROUTER 4 ***
+*** FLIT_ID=1263 AT ROUTER 15 ***
+[flit:: Flit_ID=1268 PacketId=243 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=9 Src Router=9 Dest NI=25 Dest Router=9 Set Time=291500 Width=16 ][flit:: Flit_ID=1269 PacketId=244 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=26 Dest Router=10 Set Time=291500 Width=16 ]*** FLIT_ID=1256 AT ROUTER 2 ***
+*** FLIT_ID=1261 AT ROUTER 4 ***
+*** FLIT_ID=1262 AT ROUTER 5 ***
+*** FLIT_ID=1263 AT ROUTER 11 ***
+*** FLIT_ID=1268 AT ROUTER 9 ***
+*** FLIT_ID=1269 AT ROUTER 6 ***
+[flit:: Flit_ID=1276 PacketId=245 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=9 Src Router=9 Dest NI=22 Dest Router=6 Set Time=292500 Width=16 ][flit:: Flit_ID=1277 PacketId=246 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=24 Dest Router=8 Set Time=292500 Width=16 ][flit:: Flit_ID=1278 PacketId=247 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=26 Dest Router=10 Set Time=292500 Width=16 ]Flit_ID=1256 ; Src=11 ; Dest=2 ; Path=11 --> 10 --> 6 --> 2
+*** FLIT_ID=1261 AT ROUTER 8 ***
+*** FLIT_ID=1262 AT ROUTER 1 ***
+*** FLIT_ID=1263 AT ROUTER 7 ***
+Flit_ID=1268 ; Src=9 ; Dest=9 ; Path=9
+*** FLIT_ID=1276 AT ROUTER 9 ***
+*** FLIT_ID=1277 AT ROUTER 10 ***
+*** FLIT_ID=1269 AT ROUTER 10 ***
+*** FLIT_ID=1278 AT ROUTER 13 ***
+*** FLIT_ID=1261 AT ROUTER 12 ***
+Flit_ID=1262 ; Src=4 ; Dest=1 ; Path=4 --> 5 --> 1
+Flit_ID=1263 ; Src=15 ; Dest=7 ; Path=15 --> 11 --> 7
+*** FLIT_ID=1276 AT ROUTER 10 ***
+*** FLIT_ID=1277 AT ROUTER 9 ***
+Flit_ID=1269 ; Src=6 ; Dest=10 ; Path=6 --> 10
+*** FLIT_ID=1278 AT ROUTER 14 ***
+Flit_ID=1261 ; Src=0 ; Dest=12 ; Path=0 --> 4 --> 8 --> 12
+*** FLIT_ID=1276 AT ROUTER 6 ***
+*** FLIT_ID=1277 AT ROUTER 8 ***
+*** FLIT_ID=1278 AT ROUTER 10 ***
+[flit:: Flit_ID=1299 PacketId=248 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=27 Dest Router=11 Set Time=295500 Width=16 ]Flit_ID=1276 ; Src=9 ; Dest=6 ; Path=9 --> 10 --> 6
+Flit_ID=1277 ; Src=10 ; Dest=8 ; Path=10 --> 9 --> 8
+Flit_ID=1278 ; Src=13 ; Dest=10 ; Path=13 --> 14 --> 10
+*** FLIT_ID=1299 AT ROUTER 10 ***
+[flit:: Flit_ID=1304 PacketId=249 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=19 Dest Router=3 Set Time=296500 Width=16 ]*** FLIT_ID=1299 AT ROUTER 11 ***
+*** FLIT_ID=1304 AT ROUTER 12 ***
+Flit_ID=1299 ; Src=10 ; Dest=11 ; Path=10 --> 11
+*** FLIT_ID=1304 AT ROUTER 13 ***
+[flit:: Flit_ID=1309 PacketId=250 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=21 Dest Router=5 Set Time=298500 Width=16 ]*** FLIT_ID=1304 AT ROUTER 14 ***
+*** FLIT_ID=1309 AT ROUTER 12 ***
+*** FLIT_ID=1304 AT ROUTER 15 ***
+*** FLIT_ID=1309 AT ROUTER 13 ***
+*** FLIT_ID=1304 AT ROUTER 11 ***
+*** FLIT_ID=1309 AT ROUTER 9 ***
+[flit:: Flit_ID=1316 PacketId=251 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=20 Dest Router=4 Set Time=301500 Width=16 ]*** FLIT_ID=1304 AT ROUTER 7 ***
+*** FLIT_ID=1309 AT ROUTER 5 ***
+*** FLIT_ID=1316 AT ROUTER 6 ***
+*** FLIT_ID=1304 AT ROUTER 3 ***
+Flit_ID=1309 ; Src=12 ; Dest=5 ; Path=12 --> 13 --> 9 --> 5
+*** FLIT_ID=1316 AT ROUTER 5 ***
+[flit:: Flit_ID=1323 PacketId=252 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=25 Dest Router=9 Set Time=303500 Width=16 ]Flit_ID=1304 ; Src=12 ; Dest=3 ; Path=12 --> 13 --> 14 --> 15 --> 11 --> 7 --> 3
+*** FLIT_ID=1316 AT ROUTER 4 ***
+*** FLIT_ID=1323 AT ROUTER 2 ***
+[flit:: Flit_ID=1327 PacketId=253 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=31 Dest Router=15 Set Time=304500 Width=16 ][flit:: Flit_ID=1328 PacketId=254 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=14 Src Router=14 Dest NI=29 Dest Router=13 Set Time=304500 Width=16 ]Flit_ID=1316 ; Src=6 ; Dest=4 ; Path=6 --> 5 --> 4
+*** FLIT_ID=1323 AT ROUTER 1 ***
+*** FLIT_ID=1327 AT ROUTER 6 ***
+*** FLIT_ID=1328 AT ROUTER 14 ***
+[flit:: Flit_ID=1333 PacketId=255 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=14 Src Router=14 Dest NI=28 Dest Router=12 Set Time=305500 Width=16 ][flit:: Flit_ID=1334 PacketId=256 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=23 Dest Router=7 Set Time=305500 Width=16 ][flit:: Flit_ID=1335 PacketId=257 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=26 Dest Router=10 Set Time=305500 Width=16 ]*** FLIT_ID=1323 AT ROUTER 5 ***
+*** FLIT_ID=1327 AT ROUTER 7 ***
+*** FLIT_ID=1328 AT ROUTER 13 ***
+*** FLIT_ID=1333 AT ROUTER 14 ***
+*** FLIT_ID=1334 AT ROUTER 12 ***
+*** FLIT_ID=1335 AT ROUTER 3 ***
+[flit:: Flit_ID=1342 PacketId=258 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=22 Dest Router=6 Set Time=306500 Width=16 ]*** FLIT_ID=1323 AT ROUTER 9 ***
+*** FLIT_ID=1327 AT ROUTER 11 ***
+Flit_ID=1328 ; Src=14 ; Dest=13 ; Path=14 --> 13
+*** FLIT_ID=1334 AT ROUTER 13 ***
+*** FLIT_ID=1333 AT ROUTER 13 ***
+*** FLIT_ID=1335 AT ROUTER 2 ***
+*** FLIT_ID=1342 AT ROUTER 6 ***
+[flit:: Flit_ID=1350 PacketId=259 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=4 Src Router=4 Dest NI=24 Dest Router=8 Set Time=307500 Width=16 ]Flit_ID=1323 ; Src=2 ; Dest=9 ; Path=2 --> 1 --> 5 --> 9
+*** FLIT_ID=1327 AT ROUTER 15 ***
+*** FLIT_ID=1334 AT ROUTER 14 ***
+*** FLIT_ID=1333 AT ROUTER 12 ***
+*** FLIT_ID=1335 AT ROUTER 6 ***
+Flit_ID=1342 ; Src=6 ; Dest=6 ; Path=6
+*** FLIT_ID=1350 AT ROUTER 4 ***
+Flit_ID=1327 ; Src=6 ; Dest=15 ; Path=6 --> 7 --> 11 --> 15
+*** FLIT_ID=1334 AT ROUTER 15 ***
+Flit_ID=1333 ; Src=14 ; Dest=12 ; Path=14 --> 13 --> 12
+*** FLIT_ID=1335 AT ROUTER 10 ***
+*** FLIT_ID=1350 AT ROUTER 8 ***
+*** FLIT_ID=1334 AT ROUTER 11 ***
+Flit_ID=1335 ; Src=3 ; Dest=10 ; Path=3 --> 2 --> 6 --> 10
+Flit_ID=1350 ; Src=4 ; Dest=8 ; Path=4 --> 8
+[flit:: Flit_ID=1366 PacketId=260 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=18 Dest Router=2 Set Time=310500 Width=16 ]*** FLIT_ID=1334 AT ROUTER 7 ***
+*** FLIT_ID=1366 AT ROUTER 10 ***
+Flit_ID=1334 ; Src=12 ; Dest=7 ; Path=12 --> 13 --> 14 --> 15 --> 11 --> 7
+*** FLIT_ID=1366 AT ROUTER 6 ***
+*** FLIT_ID=1366 AT ROUTER 2 ***
+[flit:: Flit_ID=1372 PacketId=261 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=0 Src Router=0 Dest NI=31 Dest Router=15 Set Time=313500 Width=16 ]Flit_ID=1366 ; Src=10 ; Dest=2 ; Path=10 --> 6 --> 2
+*** FLIT_ID=1372 AT ROUTER 0 ***
+*** FLIT_ID=1372 AT ROUTER 1 ***
+[flit:: Flit_ID=1376 PacketId=262 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=23 Dest Router=7 Set Time=315500 Width=16 ]*** FLIT_ID=1372 AT ROUTER 2 ***
+*** FLIT_ID=1376 AT ROUTER 6 ***
+[flit:: Flit_ID=1379 PacketId=263 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=8 Src Router=8 Dest NI=31 Dest Router=15 Set Time=316500 Width=16 ][flit:: Flit_ID=1380 PacketId=264 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=15 Src Router=15 Dest NI=31 Dest Router=15 Set Time=316500 Width=16 ]*** FLIT_ID=1372 AT ROUTER 3 ***
+*** FLIT_ID=1376 AT ROUTER 7 ***
+*** FLIT_ID=1379 AT ROUTER 8 ***
+*** FLIT_ID=1380 AT ROUTER 15 ***
+[flit:: Flit_ID=1385 PacketId=265 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=16 Dest Router=0 Set Time=317500 Width=16 ]*** FLIT_ID=1372 AT ROUTER 7 ***
+Flit_ID=1376 ; Src=6 ; Dest=7 ; Path=6 --> 7
+*** FLIT_ID=1379 AT ROUTER 9 ***
+Flit_ID=1380 ; Src=15 ; Dest=15 ; Path=15
+*** FLIT_ID=1385 AT ROUTER 10 ***
+*** FLIT_ID=1372 AT ROUTER 11 ***
+*** FLIT_ID=1379 AT ROUTER 10 ***
+*** FLIT_ID=1385 AT ROUTER 9 ***
+[flit:: Flit_ID=1394 PacketId=266 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=31 Dest Router=15 Set Time=319500 Width=16 ]*** FLIT_ID=1372 AT ROUTER 15 ***
+*** FLIT_ID=1379 AT ROUTER 11 ***
+*** FLIT_ID=1385 AT ROUTER 8 ***
+*** FLIT_ID=1394 AT ROUTER 12 ***
+[flit:: Flit_ID=1399 PacketId=267 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=24 Dest Router=8 Set Time=320500 Width=16 ]Flit_ID=1372 ; Src=0 ; Dest=15 ; Path=0 --> 1 --> 2 --> 3 --> 7 --> 11 --> 15
+*** FLIT_ID=1379 AT ROUTER 15 ***
+*** FLIT_ID=1385 AT ROUTER 4 ***
+*** FLIT_ID=1394 AT ROUTER 13 ***
+*** FLIT_ID=1399 AT ROUTER 10 ***
+[flit:: Flit_ID=1405 PacketId=268 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=7 Src Router=7 Dest NI=21 Dest Router=5 Set Time=321500 Width=16 ][flit:: Flit_ID=1406 PacketId=269 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=25 Dest Router=9 Set Time=321500 Width=16 ]Flit_ID=1379 ; Src=8 ; Dest=15 ; Path=8 --> 9 --> 10 --> 11 --> 15
+*** FLIT_ID=1385 AT ROUTER 0 ***
+*** FLIT_ID=1394 AT ROUTER 14 ***
+*** FLIT_ID=1399 AT ROUTER 9 ***
+*** FLIT_ID=1405 AT ROUTER 7 ***
+*** FLIT_ID=1406 AT ROUTER 6 ***
+Flit_ID=1385 ; Src=10 ; Dest=0 ; Path=10 --> 9 --> 8 --> 4 --> 0
+*** FLIT_ID=1394 AT ROUTER 15 ***
+*** FLIT_ID=1399 AT ROUTER 8 ***
+*** FLIT_ID=1405 AT ROUTER 6 ***
+*** FLIT_ID=1406 AT ROUTER 5 ***
+[flit:: Flit_ID=1418 PacketId=270 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=27 Dest Router=11 Set Time=323500 Width=16 ]Flit_ID=1394 ; Src=12 ; Dest=15 ; Path=12 --> 13 --> 14 --> 15
+Flit_ID=1399 ; Src=10 ; Dest=8 ; Path=10 --> 9 --> 8
+*** FLIT_ID=1405 AT ROUTER 5 ***
+*** FLIT_ID=1406 AT ROUTER 9 ***
+*** FLIT_ID=1418 AT ROUTER 14 ***
+[flit:: Flit_ID=1424 PacketId=271 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=0 Src Router=0 Dest NI=19 Dest Router=3 Set Time=324500 Width=16 ]Flit_ID=1405 ; Src=7 ; Dest=5 ; Path=7 --> 6 --> 5
+Flit_ID=1406 ; Src=6 ; Dest=9 ; Path=6 --> 5 --> 9
+*** FLIT_ID=1418 AT ROUTER 15 ***
+*** FLIT_ID=1424 AT ROUTER 0 ***
+[flit:: Flit_ID=1429 PacketId=272 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=0 Src Router=0 Dest NI=28 Dest Router=12 Set Time=325500 Width=16 ]*** FLIT_ID=1418 AT ROUTER 11 ***
+*** FLIT_ID=1424 AT ROUTER 1 ***
+*** FLIT_ID=1429 AT ROUTER 0 ***
+Flit_ID=1418 ; Src=14 ; Dest=11 ; Path=14 --> 15 --> 11
+*** FLIT_ID=1424 AT ROUTER 2 ***
+*** FLIT_ID=1429 AT ROUTER 4 ***
+[flit:: Flit_ID=1436 PacketId=273 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=3 Src Router=3 Dest NI=30 Dest Router=14 Set Time=327500 Width=16 ]*** FLIT_ID=1429 AT ROUTER 8 ***
+*** FLIT_ID=1436 AT ROUTER 3 ***
+*** FLIT_ID=1424 AT ROUTER 3 ***
+[flit:: Flit_ID=1440 PacketId=274 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=3 Src Router=3 Dest NI=28 Dest Router=12 Set Time=328500 Width=16 ]*** FLIT_ID=1429 AT ROUTER 12 ***
+*** FLIT_ID=1436 AT ROUTER 2 ***
+Flit_ID=1424 ; Src=0 ; Dest=3 ; Path=0 --> 1 --> 2 --> 3
+*** FLIT_ID=1440 AT ROUTER 3 ***
+[flit:: Flit_ID=1445 PacketId=275 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=30 Dest Router=14 Set Time=329500 Width=16 ]Flit_ID=1429 ; Src=0 ; Dest=12 ; Path=0 --> 4 --> 8 --> 12
+*** FLIT_ID=1436 AT ROUTER 6 ***
+*** FLIT_ID=1440 AT ROUTER 2 ***
+*** FLIT_ID=1445 AT ROUTER 10 ***
+*** FLIT_ID=1436 AT ROUTER 10 ***
+*** FLIT_ID=1440 AT ROUTER 1 ***
+*** FLIT_ID=1445 AT ROUTER 14 ***
+*** FLIT_ID=1436 AT ROUTER 14 ***
+*** FLIT_ID=1440 AT ROUTER 0 ***
+Flit_ID=1445 ; Src=10 ; Dest=14 ; Path=10 --> 14
+[flit:: Flit_ID=1456 PacketId=276 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=27 Dest Router=11 Set Time=332500 Width=16 ]Flit_ID=1436 ; Src=3 ; Dest=14 ; Path=3 --> 2 --> 6 --> 10 --> 14
+*** FLIT_ID=1440 AT ROUTER 4 ***
+*** FLIT_ID=1456 AT ROUTER 14 ***
+*** FLIT_ID=1440 AT ROUTER 8 ***
+*** FLIT_ID=1456 AT ROUTER 15 ***
+[flit:: Flit_ID=1462 PacketId=277 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=4 Src Router=4 Dest NI=21 Dest Router=5 Set Time=334500 Width=16 ][flit:: Flit_ID=1463 PacketId=278 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=16 Dest Router=0 Set Time=334500 Width=16 ]*** FLIT_ID=1440 AT ROUTER 12 ***
+*** FLIT_ID=1456 AT ROUTER 11 ***
+*** FLIT_ID=1462 AT ROUTER 4 ***
+*** FLIT_ID=1463 AT ROUTER 9 ***
+Flit_ID=1440 ; Src=3 ; Dest=12 ; Path=3 --> 2 --> 1 --> 0 --> 4 --> 8 --> 12
+Flit_ID=1456 ; Src=14 ; Dest=11 ; Path=14 --> 15 --> 11
+*** FLIT_ID=1462 AT ROUTER 5 ***
+*** FLIT_ID=1463 AT ROUTER 8 ***
+[flit:: Flit_ID=1472 PacketId=279 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=8 Src Router=8 Dest NI=23 Dest Router=7 Set Time=336500 Width=16 ]Flit_ID=1462 ; Src=4 ; Dest=5 ; Path=4 --> 5
+*** FLIT_ID=1463 AT ROUTER 4 ***
+*** FLIT_ID=1472 AT ROUTER 8 ***
+[flit:: Flit_ID=1476 PacketId=280 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=22 Dest Router=6 Set Time=337500 Width=16 ]*** FLIT_ID=1463 AT ROUTER 0 ***
+*** FLIT_ID=1472 AT ROUTER 9 ***
+*** FLIT_ID=1476 AT ROUTER 12 ***
+[flit:: Flit_ID=1480 PacketId=281 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=24 Dest Router=8 Set Time=338500 Width=16 ][flit:: Flit_ID=1481 PacketId=282 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=15 Src Router=15 Dest NI=17 Dest Router=1 Set Time=338500 Width=16 ]Flit_ID=1463 ; Src=9 ; Dest=0 ; Path=9 --> 8 --> 4 --> 0
+*** FLIT_ID=1472 AT ROUTER 10 ***
+*** FLIT_ID=1476 AT ROUTER 13 ***
+*** FLIT_ID=1480 AT ROUTER 9 ***
+*** FLIT_ID=1481 AT ROUTER 15 ***
+*** FLIT_ID=1472 AT ROUTER 11 ***
+*** FLIT_ID=1480 AT ROUTER 8 ***
+*** FLIT_ID=1476 AT ROUTER 14 ***
+*** FLIT_ID=1481 AT ROUTER 14 ***
+[flit:: Flit_ID=1491 PacketId=283 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=6 Src Router=6 Dest NI=29 Dest Router=13 Set Time=340500 Width=16 ]*** FLIT_ID=1472 AT ROUTER 7 ***
+Flit_ID=1480 ; Src=9 ; Dest=8 ; Path=9 --> 8
+*** FLIT_ID=1476 AT ROUTER 10 ***
+*** FLIT_ID=1481 AT ROUTER 13 ***
+*** FLIT_ID=1491 AT ROUTER 6 ***
+Flit_ID=1472 ; Src=8 ; Dest=7 ; Path=8 --> 9 --> 10 --> 11 --> 7
+*** FLIT_ID=1476 AT ROUTER 6 ***
+*** FLIT_ID=1481 AT ROUTER 9 ***
+*** FLIT_ID=1491 AT ROUTER 5 ***
+Flit_ID=1476 ; Src=12 ; Dest=6 ; Path=12 --> 13 --> 14 --> 10 --> 6
+*** FLIT_ID=1481 AT ROUTER 5 ***
+*** FLIT_ID=1491 AT ROUTER 9 ***
+*** FLIT_ID=1481 AT ROUTER 1 ***
+*** FLIT_ID=1491 AT ROUTER 13 ***
+Flit_ID=1481 ; Src=15 ; Dest=1 ; Path=15 --> 14 --> 13 --> 9 --> 5 --> 1
+Flit_ID=1491 ; Src=6 ; Dest=13 ; Path=6 --> 5 --> 9 --> 13
+[flit:: Flit_ID=1508 PacketId=284 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=20 Dest Router=4 Set Time=345500 Width=16 ]*** FLIT_ID=1508 AT ROUTER 2 ***
+*** FLIT_ID=1508 AT ROUTER 1 ***
+[flit:: Flit_ID=1511 PacketId=285 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=20 Dest Router=4 Set Time=347500 Width=16 ][flit:: Flit_ID=1512 PacketId=286 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=17 Dest Router=1 Set Time=347500 Width=16 ]*** FLIT_ID=1508 AT ROUTER 0 ***
+*** FLIT_ID=1511 AT ROUTER 3 ***
+*** FLIT_ID=1512 AT ROUTER 2 ***
+*** FLIT_ID=1508 AT ROUTER 4 ***
+*** FLIT_ID=1511 AT ROUTER 2 ***
+*** FLIT_ID=1512 AT ROUTER 1 ***
+[flit:: Flit_ID=1519 PacketId=287 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=7 Src Router=7 Dest NI=26 Dest Router=10 Set Time=349500 Width=16 ][flit:: Flit_ID=1520 PacketId=288 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=1 Src Router=1 Dest NI=16 Dest Router=0 Set Time=349500 Width=16 ]Flit_ID=1508 ; Src=2 ; Dest=4 ; Path=2 --> 1 --> 0 --> 4
+Flit_ID=1512 ; Src=2 ; Dest=1 ; Path=2 --> 1
+*** FLIT_ID=1519 AT ROUTER 7 ***
+*** FLIT_ID=1520 AT ROUTER 1 ***
+*** FLIT_ID=1511 AT ROUTER 1 ***
+[flit:: Flit_ID=1525 PacketId=289 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=27 Dest Router=11 Set Time=350500 Width=16 ]*** FLIT_ID=1519 AT ROUTER 6 ***
+*** FLIT_ID=1520 AT ROUTER 0 ***
+*** FLIT_ID=1525 AT ROUTER 13 ***
+[flit:: Flit_ID=1530 PacketId=290 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=17 Dest Router=1 Set Time=351500 Width=16 ][flit:: Flit_ID=1531 PacketId=291 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=8 Src Router=8 Dest NI=30 Dest Router=14 Set Time=351500 Width=16 ]*** FLIT_ID=1511 AT ROUTER 0 ***
+*** FLIT_ID=1519 AT ROUTER 10 ***
+Flit_ID=1520 ; Src=1 ; Dest=0 ; Path=1 --> 0
+*** FLIT_ID=1525 AT ROUTER 14 ***
+*** FLIT_ID=1530 AT ROUTER 12 ***
+*** FLIT_ID=1531 AT ROUTER 8 ***
+*** FLIT_ID=1511 AT ROUTER 4 ***
+Flit_ID=1519 ; Src=7 ; Dest=10 ; Path=7 --> 6 --> 10
+*** FLIT_ID=1525 AT ROUTER 15 ***
+*** FLIT_ID=1530 AT ROUTER 13 ***
+*** FLIT_ID=1531 AT ROUTER 9 ***
+[flit:: Flit_ID=1543 PacketId=292 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=22 Dest Router=6 Set Time=353500 Width=16 ]Flit_ID=1511 ; Src=3 ; Dest=4 ; Path=3 --> 2 --> 1 --> 0 --> 4
+*** FLIT_ID=1525 AT ROUTER 11 ***
+*** FLIT_ID=1530 AT ROUTER 9 ***
+*** FLIT_ID=1531 AT ROUTER 10 ***
+*** FLIT_ID=1543 AT ROUTER 12 ***
+Flit_ID=1525 ; Src=13 ; Dest=11 ; Path=13 --> 14 --> 15 --> 11
+*** FLIT_ID=1530 AT ROUTER 5 ***
+*** FLIT_ID=1531 AT ROUTER 14 ***
+*** FLIT_ID=1543 AT ROUTER 13 ***
+*** FLIT_ID=1530 AT ROUTER 1 ***
+Flit_ID=1531 ; Src=8 ; Dest=14 ; Path=8 --> 9 --> 10 --> 14
+*** FLIT_ID=1543 AT ROUTER 14 ***
+[flit:: Flit_ID=1556 PacketId=293 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=8 Src Router=8 Dest NI=17 Dest Router=1 Set Time=356500 Width=16 ]Flit_ID=1530 ; Src=12 ; Dest=1 ; Path=12 --> 13 --> 9 --> 5 --> 1
+*** FLIT_ID=1543 AT ROUTER 10 ***
+*** FLIT_ID=1556 AT ROUTER 8 ***
+[flit:: Flit_ID=1560 PacketId=294 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=7 Src Router=7 Dest NI=25 Dest Router=9 Set Time=357500 Width=16 ]*** FLIT_ID=1543 AT ROUTER 6 ***
+*** FLIT_ID=1556 AT ROUTER 9 ***
+*** FLIT_ID=1560 AT ROUTER 7 ***
+Flit_ID=1543 ; Src=12 ; Dest=6 ; Path=12 --> 13 --> 14 --> 10 --> 6
+*** FLIT_ID=1556 AT ROUTER 5 ***
+*** FLIT_ID=1560 AT ROUTER 6 ***
+[flit:: Flit_ID=1567 PacketId=295 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=2 Src Router=2 Dest NI=28 Dest Router=12 Set Time=359500 Width=16 ]*** FLIT_ID=1556 AT ROUTER 1 ***
+*** FLIT_ID=1560 AT ROUTER 5 ***
+*** FLIT_ID=1567 AT ROUTER 2 ***
+[flit:: Flit_ID=1571 PacketId=296 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=15 Src Router=15 Dest NI=21 Dest Router=5 Set Time=360500 Width=16 ]Flit_ID=1556 ; Src=8 ; Dest=1 ; Path=8 --> 9 --> 5 --> 1
+*** FLIT_ID=1560 AT ROUTER 9 ***
+*** FLIT_ID=1567 AT ROUTER 1 ***
+*** FLIT_ID=1571 AT ROUTER 15 ***
+Flit_ID=1560 ; Src=7 ; Dest=9 ; Path=7 --> 6 --> 5 --> 9
+*** FLIT_ID=1567 AT ROUTER 0 ***
+*** FLIT_ID=1571 AT ROUTER 14 ***
+*** FLIT_ID=1567 AT ROUTER 4 ***
+*** FLIT_ID=1571 AT ROUTER 13 ***
+*** FLIT_ID=1567 AT ROUTER 8 ***
+*** FLIT_ID=1571 AT ROUTER 9 ***
+[flit:: Flit_ID=1583 PacketId=297 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=7 Src Router=7 Dest NI=22 Dest Router=6 Set Time=364500 Width=16 ][flit:: Flit_ID=1584 PacketId=298 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=28 Dest Router=12 Set Time=364500 Width=16 ]*** FLIT_ID=1567 AT ROUTER 12 ***
+*** FLIT_ID=1571 AT ROUTER 5 ***
+*** FLIT_ID=1583 AT ROUTER 7 ***
+*** FLIT_ID=1584 AT ROUTER 13 ***
+[flit:: Flit_ID=1589 PacketId=299 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=15 Src Router=15 Dest NI=28 Dest Router=12 Set Time=365500 Width=16 ]Flit_ID=1567 ; Src=2 ; Dest=12 ; Path=2 --> 1 --> 0 --> 4 --> 8 --> 12
+Flit_ID=1571 ; Src=15 ; Dest=5 ; Path=15 --> 14 --> 13 --> 9 --> 5
+*** FLIT_ID=1583 AT ROUTER 6 ***
+*** FLIT_ID=1584 AT ROUTER 12 ***
+*** FLIT_ID=1589 AT ROUTER 15 ***
+Flit_ID=1583 ; Src=7 ; Dest=6 ; Path=7 --> 6
+Flit_ID=1584 ; Src=13 ; Dest=12 ; Path=13 --> 12
+*** FLIT_ID=1589 AT ROUTER 14 ***
+*** FLIT_ID=1589 AT ROUTER 13 ***
+[flit:: Flit_ID=1599 PacketId=300 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=23 Dest Router=7 Set Time=368500 Width=16 ][flit:: Flit_ID=1600 PacketId=301 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=8 Src Router=8 Dest NI=19 Dest Router=3 Set Time=368500 Width=16 ][flit:: Flit_ID=1601 PacketId=302 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=14 Src Router=14 Dest NI=29 Dest Router=13 Set Time=368500 Width=16 ]*** FLIT_ID=1589 AT ROUTER 12 ***
+*** FLIT_ID=1599 AT ROUTER 3 ***
+*** FLIT_ID=1600 AT ROUTER 8 ***
+*** FLIT_ID=1601 AT ROUTER 14 ***
+[flit:: Flit_ID=1606 PacketId=303 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=14 Src Router=14 Dest NI=26 Dest Router=10 Set Time=369500 Width=16 ]Flit_ID=1589 ; Src=15 ; Dest=12 ; Path=15 --> 14 --> 13 --> 12
+*** FLIT_ID=1599 AT ROUTER 7 ***
+*** FLIT_ID=1600 AT ROUTER 9 ***
+*** FLIT_ID=1601 AT ROUTER 13 ***
+*** FLIT_ID=1606 AT ROUTER 14 ***
+Flit_ID=1599 ; Src=3 ; Dest=7 ; Path=3 --> 7
+Flit_ID=1601 ; Src=14 ; Dest=13 ; Path=14 --> 13
+*** FLIT_ID=1600 AT ROUTER 10 ***
+*** FLIT_ID=1606 AT ROUTER 10 ***
+[flit:: Flit_ID=1616 PacketId=304 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=31 Dest Router=15 Set Time=371500 Width=16 ]*** FLIT_ID=1600 AT ROUTER 11 ***
+Flit_ID=1606 ; Src=14 ; Dest=10 ; Path=14 --> 10
+*** FLIT_ID=1616 AT ROUTER 10 ***
+[flit:: Flit_ID=1620 PacketId=305 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=5 Src Router=5 Dest NI=27 Dest Router=11 Set Time=372500 Width=16 ]*** FLIT_ID=1600 AT ROUTER 7 ***
+*** FLIT_ID=1616 AT ROUTER 11 ***
+*** FLIT_ID=1620 AT ROUTER 5 ***
+*** FLIT_ID=1600 AT ROUTER 3 ***
+*** FLIT_ID=1616 AT ROUTER 15 ***
+*** FLIT_ID=1620 AT ROUTER 6 ***
+[flit:: Flit_ID=1627 PacketId=306 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=7 Src Router=7 Dest NI=23 Dest Router=7 Set Time=374500 Width=16 ][flit:: Flit_ID=1628 PacketId=307 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=14 Src Router=14 Dest NI=30 Dest Router=14 Set Time=374500 Width=16 ]Flit_ID=1600 ; Src=8 ; Dest=3 ; Path=8 --> 9 --> 10 --> 11 --> 7 --> 3
+Flit_ID=1616 ; Src=10 ; Dest=15 ; Path=10 --> 11 --> 15
+*** FLIT_ID=1627 AT ROUTER 7 ***
+*** FLIT_ID=1620 AT ROUTER 7 ***
+*** FLIT_ID=1628 AT ROUTER 14 ***
+Flit_ID=1627 ; Src=7 ; Dest=7 ; Path=7
+*** FLIT_ID=1620 AT ROUTER 11 ***
+Flit_ID=1628 ; Src=14 ; Dest=14 ; Path=14
+[flit:: Flit_ID=1637 PacketId=308 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=9 Src Router=9 Dest NI=23 Dest Router=7 Set Time=376500 Width=16 ]Flit_ID=1620 ; Src=5 ; Dest=11 ; Path=5 --> 6 --> 7 --> 11
+*** FLIT_ID=1637 AT ROUTER 9 ***
+[flit:: Flit_ID=1640 PacketId=309 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=12 Src Router=12 Dest NI=28 Dest Router=12 Set Time=377500 Width=16 ][flit:: Flit_ID=1641 PacketId=310 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=20 Dest Router=4 Set Time=377500 Width=16 ]*** FLIT_ID=1637 AT ROUTER 10 ***
+*** FLIT_ID=1640 AT ROUTER 12 ***
+*** FLIT_ID=1641 AT ROUTER 11 ***
+[flit:: Flit_ID=1645 PacketId=311 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=30 Dest Router=14 Set Time=378500 Width=16 ]Flit_ID=1640 ; Src=12 ; Dest=12 ; Path=12
+*** FLIT_ID=1641 AT ROUTER 10 ***
+*** FLIT_ID=1645 AT ROUTER 11 ***
+*** FLIT_ID=1637 AT ROUTER 11 ***
+*** FLIT_ID=1641 AT ROUTER 9 ***
+*** FLIT_ID=1645 AT ROUTER 10 ***
+*** FLIT_ID=1637 AT ROUTER 7 ***
+*** FLIT_ID=1641 AT ROUTER 8 ***
+*** FLIT_ID=1645 AT ROUTER 14 ***
+Flit_ID=1637 ; Src=9 ; Dest=7 ; Path=9 --> 10 --> 11 --> 7
+[flit:: Flit_ID=1656 PacketId=312 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=9 Src Router=9 Dest NI=22 Dest Router=6 Set Time=381500 Width=16 ]*** FLIT_ID=1641 AT ROUTER 4 ***
+Flit_ID=1645 ; Src=11 ; Dest=14 ; Path=11 --> 10 --> 14
+*** FLIT_ID=1656 AT ROUTER 9 ***
+[flit:: Flit_ID=1660 PacketId=313 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=12 Src Router=12 Dest NI=22 Dest Router=6 Set Time=382500 Width=16 ]Flit_ID=1641 ; Src=11 ; Dest=4 ; Path=11 --> 10 --> 9 --> 8 --> 4
+*** FLIT_ID=1656 AT ROUTER 10 ***
+*** FLIT_ID=1660 AT ROUTER 12 ***
+*** FLIT_ID=1656 AT ROUTER 6 ***
+*** FLIT_ID=1660 AT ROUTER 13 ***
+[flit:: Flit_ID=1666 PacketId=314 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=23 Dest Router=7 Set Time=384500 Width=16 ]Flit_ID=1656 ; Src=9 ; Dest=6 ; Path=9 --> 10 --> 6
+*** FLIT_ID=1660 AT ROUTER 14 ***
+*** FLIT_ID=1666 AT ROUTER 10 ***
+*** FLIT_ID=1660 AT ROUTER 10 ***
+*** FLIT_ID=1666 AT ROUTER 11 ***
+[flit:: Flit_ID=1672 PacketId=315 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=1 Src Router=1 Dest NI=21 Dest Router=5 Set Time=386500 Width=16 ][flit:: Flit_ID=1673 PacketId=316 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=25 Dest Router=9 Set Time=386500 Width=16 ][flit:: Flit_ID=1674 PacketId=317 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=15 Src Router=15 Dest NI=19 Dest Router=3 Set Time=386500 Width=16 ]*** FLIT_ID=1660 AT ROUTER 6 ***
+*** FLIT_ID=1666 AT ROUTER 7 ***
+*** FLIT_ID=1672 AT ROUTER 1 ***
+*** FLIT_ID=1673 AT ROUTER 9 ***
+*** FLIT_ID=1674 AT ROUTER 15 ***
+Flit_ID=1660 ; Src=12 ; Dest=6 ; Path=12 --> 13 --> 14 --> 10 --> 6
+Flit_ID=1666 ; Src=10 ; Dest=7 ; Path=10 --> 11 --> 7
+*** FLIT_ID=1672 AT ROUTER 5 ***
+Flit_ID=1673 ; Src=9 ; Dest=9 ; Path=9
+*** FLIT_ID=1674 AT ROUTER 11 ***
+[flit:: Flit_ID=1685 PacketId=318 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=8 Src Router=8 Dest NI=30 Dest Router=14 Set Time=388500 Width=16 ][flit:: Flit_ID=1686 PacketId=319 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=19 Dest Router=3 Set Time=388500 Width=16 ]Flit_ID=1672 ; Src=1 ; Dest=5 ; Path=1 --> 5
+*** FLIT_ID=1674 AT ROUTER 7 ***
+*** FLIT_ID=1685 AT ROUTER 8 ***
+*** FLIT_ID=1686 AT ROUTER 10 ***
+[flit:: Flit_ID=1691 PacketId=320 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=18 Dest Router=2 Set Time=389500 Width=16 ]*** FLIT_ID=1674 AT ROUTER 3 ***
+*** FLIT_ID=1685 AT ROUTER 9 ***
+*** FLIT_ID=1686 AT ROUTER 11 ***
+*** FLIT_ID=1691 AT ROUTER 13 ***
+[flit:: Flit_ID=1696 PacketId=321 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=5 Src Router=5 Dest NI=29 Dest Router=13 Set Time=390500 Width=16 ]Flit_ID=1674 ; Src=15 ; Dest=3 ; Path=15 --> 11 --> 7 --> 3
+*** FLIT_ID=1685 AT ROUTER 10 ***
+*** FLIT_ID=1686 AT ROUTER 7 ***
+*** FLIT_ID=1691 AT ROUTER 14 ***
+*** FLIT_ID=1696 AT ROUTER 5 ***
+[flit:: Flit_ID=1702 PacketId=322 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=16 Dest Router=0 Set Time=391500 Width=16 ]*** FLIT_ID=1685 AT ROUTER 14 ***
+*** FLIT_ID=1686 AT ROUTER 3 ***
+*** FLIT_ID=1691 AT ROUTER 10 ***
+*** FLIT_ID=1696 AT ROUTER 9 ***
+*** FLIT_ID=1702 AT ROUTER 13 ***
+Flit_ID=1685 ; Src=8 ; Dest=14 ; Path=8 --> 9 --> 10 --> 14
+Flit_ID=1686 ; Src=10 ; Dest=3 ; Path=10 --> 11 --> 7 --> 3
+*** FLIT_ID=1691 AT ROUTER 6 ***
+*** FLIT_ID=1696 AT ROUTER 13 ***
+*** FLIT_ID=1702 AT ROUTER 12 ***
+[flit:: Flit_ID=1713 PacketId=323 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=25 Dest Router=9 Set Time=393500 Width=16 ]*** FLIT_ID=1691 AT ROUTER 2 ***
+Flit_ID=1696 ; Src=5 ; Dest=13 ; Path=5 --> 9 --> 13
+*** FLIT_ID=1702 AT ROUTER 8 ***
+*** FLIT_ID=1713 AT ROUTER 4 ***
+[flit:: Flit_ID=1718 PacketId=324 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=1 Src Router=1 Dest NI=17 Dest Router=1 Set Time=394500 Width=16 ]Flit_ID=1691 ; Src=13 ; Dest=2 ; Path=13 --> 14 --> 10 --> 6 --> 2
+*** FLIT_ID=1702 AT ROUTER 4 ***
+*** FLIT_ID=1713 AT ROUTER 5 ***
+*** FLIT_ID=1718 AT ROUTER 1 ***
+*** FLIT_ID=1702 AT ROUTER 0 ***
+*** FLIT_ID=1713 AT ROUTER 9 ***
+Flit_ID=1718 ; Src=1 ; Dest=1 ; Path=1
+[flit:: Flit_ID=1726 PacketId=325 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=26 Dest Router=10 Set Time=396500 Width=16 ]Flit_ID=1702 ; Src=13 ; Dest=0 ; Path=13 --> 12 --> 8 --> 4 --> 0
+Flit_ID=1713 ; Src=4 ; Dest=9 ; Path=4 --> 5 --> 9
+*** FLIT_ID=1726 AT ROUTER 4 ***
+[flit:: Flit_ID=1730 PacketId=326 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=8 Src Router=8 Dest NI=29 Dest Router=13 Set Time=397500 Width=16 ]*** FLIT_ID=1726 AT ROUTER 5 ***
+*** FLIT_ID=1730 AT ROUTER 8 ***
+[flit:: Flit_ID=1733 PacketId=327 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=18 Dest Router=2 Set Time=398500 Width=16 ]*** FLIT_ID=1726 AT ROUTER 6 ***
+*** FLIT_ID=1730 AT ROUTER 9 ***
+*** FLIT_ID=1733 AT ROUTER 11 ***
+[flit:: Flit_ID=1737 PacketId=328 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=4 Src Router=4 Dest NI=20 Dest Router=4 Set Time=399500 Width=16 ]*** FLIT_ID=1730 AT ROUTER 13 ***
+*** FLIT_ID=1726 AT ROUTER 10 ***
+*** FLIT_ID=1733 AT ROUTER 10 ***
+*** FLIT_ID=1737 AT ROUTER 4 ***
+[flit:: Flit_ID=1742 PacketId=329 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=3 Src Router=3 Dest NI=24 Dest Router=8 Set Time=400500 Width=16 ]Flit_ID=1730 ; Src=8 ; Dest=13 ; Path=8 --> 9 --> 13
+Flit_ID=1726 ; Src=4 ; Dest=10 ; Path=4 --> 5 --> 6 --> 10
+*** FLIT_ID=1733 AT ROUTER 6 ***
+Flit_ID=1737 ; Src=4 ; Dest=4 ; Path=4
+*** FLIT_ID=1742 AT ROUTER 3 ***
+[flit:: Flit_ID=1748 PacketId=330 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=0 Src Router=0 Dest NI=30 Dest Router=14 Set Time=401500 Width=16 ]*** FLIT_ID=1742 AT ROUTER 2 ***
+*** FLIT_ID=1733 AT ROUTER 2 ***
+*** FLIT_ID=1748 AT ROUTER 0 ***
+[flit:: Flit_ID=1752 PacketId=331 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=4 Src Router=4 Dest NI=28 Dest Router=12 Set Time=402500 Width=16 ]Flit_ID=1733 ; Src=11 ; Dest=2 ; Path=11 --> 10 --> 6 --> 2
+*** FLIT_ID=1748 AT ROUTER 1 ***
+*** FLIT_ID=1742 AT ROUTER 1 ***
+*** FLIT_ID=1752 AT ROUTER 4 ***
+[flit:: Flit_ID=1757 PacketId=332 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=20 Dest Router=4 Set Time=403500 Width=16 ]*** FLIT_ID=1748 AT ROUTER 2 ***
+*** FLIT_ID=1742 AT ROUTER 0 ***
+*** FLIT_ID=1752 AT ROUTER 8 ***
+*** FLIT_ID=1757 AT ROUTER 9 ***
+[flit:: Flit_ID=1762 PacketId=333 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=9 Src Router=9 Dest NI=29 Dest Router=13 Set Time=404500 Width=16 ][flit:: Flit_ID=1763 PacketId=334 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=1 Src Router=1 Dest NI=26 Dest Router=10 Set Time=404500 Width=16 ][flit:: Flit_ID=1764 PacketId=335 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=23 Dest Router=7 Set Time=404500 Width=16 ][flit:: Flit_ID=1765 PacketId=336 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=7 Src Router=7 Dest NI=18 Dest Router=2 Set Time=404500 Width=16 ]*** FLIT_ID=1748 AT ROUTER 6 ***
+*** FLIT_ID=1752 AT ROUTER 12 ***
+*** FLIT_ID=1757 AT ROUTER 8 ***
+*** FLIT_ID=1762 AT ROUTER 9 ***
+*** FLIT_ID=1763 AT ROUTER 1 ***
+*** FLIT_ID=1764 AT ROUTER 4 ***
+*** FLIT_ID=1742 AT ROUTER 4 ***
+*** FLIT_ID=1765 AT ROUTER 7 ***
+[flit:: Flit_ID=1774 PacketId=337 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=22 Dest Router=6 Set Time=405500 Width=16 ]*** FLIT_ID=1748 AT ROUTER 10 ***
+Flit_ID=1752 ; Src=4 ; Dest=12 ; Path=4 --> 8 --> 12
+*** FLIT_ID=1757 AT ROUTER 4 ***
+*** FLIT_ID=1763 AT ROUTER 2 ***
+*** FLIT_ID=1764 AT ROUTER 5 ***
+*** FLIT_ID=1742 AT ROUTER 8 ***
+*** FLIT_ID=1765 AT ROUTER 6 ***
+*** FLIT_ID=1774 AT ROUTER 13 ***
+*** FLIT_ID=1762 AT ROUTER 13 ***
+[flit:: Flit_ID=1784 PacketId=338 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=17 Dest Router=1 Set Time=406500 Width=16 ]Flit_ID=1757 ; Src=9 ; Dest=4 ; Path=9 --> 8 --> 4
+*** FLIT_ID=1763 AT ROUTER 6 ***
+*** FLIT_ID=1764 AT ROUTER 6 ***
+Flit_ID=1742 ; Src=3 ; Dest=8 ; Path=3 --> 2 --> 1 --> 0 --> 4 --> 8
+*** FLIT_ID=1765 AT ROUTER 2 ***
+*** FLIT_ID=1748 AT ROUTER 14 ***
+*** FLIT_ID=1774 AT ROUTER 14 ***
+Flit_ID=1762 ; Src=9 ; Dest=13 ; Path=9 --> 13
+*** FLIT_ID=1784 AT ROUTER 13 ***
+[flit:: Flit_ID=1794 PacketId=339 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=20 Dest Router=4 Set Time=407500 Width=16 ]*** FLIT_ID=1764 AT ROUTER 7 ***
+Flit_ID=1765 ; Src=7 ; Dest=2 ; Path=7 --> 6 --> 2
+Flit_ID=1748 ; Src=0 ; Dest=14 ; Path=0 --> 1 --> 2 --> 6 --> 10 --> 14
+*** FLIT_ID=1784 AT ROUTER 9 ***
+*** FLIT_ID=1794 AT ROUTER 10 ***
+*** FLIT_ID=1763 AT ROUTER 10 ***
+*** FLIT_ID=1774 AT ROUTER 10 ***
+[flit:: Flit_ID=1802 PacketId=340 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=9 Src Router=9 Dest NI=17 Dest Router=1 Set Time=408500 Width=16 ][flit:: Flit_ID=1803 PacketId=341 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=12 Src Router=12 Dest NI=30 Dest Router=14 Set Time=408500 Width=16 ]Flit_ID=1764 ; Src=4 ; Dest=7 ; Path=4 --> 5 --> 6 --> 7
+*** FLIT_ID=1784 AT ROUTER 5 ***
+Flit_ID=1763 ; Src=1 ; Dest=10 ; Path=1 --> 2 --> 6 --> 10
+*** FLIT_ID=1774 AT ROUTER 6 ***
+*** FLIT_ID=1802 AT ROUTER 9 ***
+*** FLIT_ID=1794 AT ROUTER 9 ***
+*** FLIT_ID=1803 AT ROUTER 12 ***
+*** FLIT_ID=1784 AT ROUTER 1 ***
+Flit_ID=1774 ; Src=13 ; Dest=6 ; Path=13 --> 14 --> 10 --> 6
+*** FLIT_ID=1802 AT ROUTER 5 ***
+*** FLIT_ID=1794 AT ROUTER 8 ***
+*** FLIT_ID=1803 AT ROUTER 13 ***
+Flit_ID=1784 ; Src=13 ; Dest=1 ; Path=13 --> 9 --> 5 --> 1
+*** FLIT_ID=1802 AT ROUTER 1 ***
+*** FLIT_ID=1794 AT ROUTER 4 ***
+*** FLIT_ID=1803 AT ROUTER 14 ***
+Flit_ID=1802 ; Src=9 ; Dest=1 ; Path=9 --> 5 --> 1
+Flit_ID=1794 ; Src=10 ; Dest=4 ; Path=10 --> 9 --> 8 --> 4
+Flit_ID=1803 ; Src=12 ; Dest=14 ; Path=12 --> 13 --> 14
+[flit:: Flit_ID=1823 PacketId=342 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=22 Dest Router=6 Set Time=416500 Width=16 ]*** FLIT_ID=1823 AT ROUTER 13 ***
+[flit:: Flit_ID=1825 PacketId=343 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=15 Src Router=15 Dest NI=28 Dest Router=12 Set Time=417500 Width=16 ]*** FLIT_ID=1823 AT ROUTER 14 ***
+*** FLIT_ID=1825 AT ROUTER 15 ***
+*** FLIT_ID=1823 AT ROUTER 10 ***
+*** FLIT_ID=1825 AT ROUTER 14 ***
+*** FLIT_ID=1823 AT ROUTER 6 ***
+*** FLIT_ID=1825 AT ROUTER 13 ***
+Flit_ID=1823 ; Src=13 ; Dest=6 ; Path=13 --> 14 --> 10 --> 6
+*** FLIT_ID=1825 AT ROUTER 12 ***
+[flit:: Flit_ID=1834 PacketId=344 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=8 Src Router=8 Dest NI=16 Dest Router=0 Set Time=421500 Width=16 ][flit:: Flit_ID=1835 PacketId=345 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=19 Dest Router=3 Set Time=421500 Width=16 ]Flit_ID=1825 ; Src=15 ; Dest=12 ; Path=15 --> 14 --> 13 --> 12
+*** FLIT_ID=1834 AT ROUTER 8 ***
+*** FLIT_ID=1835 AT ROUTER 2 ***
+*** FLIT_ID=1834 AT ROUTER 4 ***
+*** FLIT_ID=1835 AT ROUTER 3 ***
+*** FLIT_ID=1834 AT ROUTER 0 ***
+Flit_ID=1835 ; Src=2 ; Dest=3 ; Path=2 --> 3
+Flit_ID=1834 ; Src=8 ; Dest=0 ; Path=8 --> 4 --> 0
+[flit:: Flit_ID=1844 PacketId=346 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=27 Dest Router=11 Set Time=425500 Width=16 ]*** FLIT_ID=1844 AT ROUTER 11 ***
+[flit:: Flit_ID=1846 PacketId=347 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=5 Src Router=5 Dest NI=29 Dest Router=13 Set Time=426500 Width=16 ]Flit_ID=1844 ; Src=11 ; Dest=11 ; Path=11
+*** FLIT_ID=1846 AT ROUTER 5 ***
+[flit:: Flit_ID=1849 PacketId=348 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=9 Src Router=9 Dest NI=26 Dest Router=10 Set Time=427500 Width=16 ]*** FLIT_ID=1849 AT ROUTER 9 ***
+*** FLIT_ID=1846 AT ROUTER 9 ***
+*** FLIT_ID=1849 AT ROUTER 10 ***
+*** FLIT_ID=1846 AT ROUTER 13 ***
+Flit_ID=1849 ; Src=9 ; Dest=10 ; Path=9 --> 10
+Flit_ID=1846 ; Src=5 ; Dest=13 ; Path=5 --> 9 --> 13
+[flit:: Flit_ID=1856 PacketId=349 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=1 Src Router=1 Dest NI=28 Dest Router=12 Set Time=430500 Width=16 ][flit:: Flit_ID=1857 PacketId=350 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=6 Src Router=6 Dest NI=30 Dest Router=14 Set Time=430500 Width=16 ]*** FLIT_ID=1856 AT ROUTER 1 ***
+*** FLIT_ID=1857 AT ROUTER 6 ***
+*** FLIT_ID=1856 AT ROUTER 0 ***
+*** FLIT_ID=1857 AT ROUTER 10 ***
+*** FLIT_ID=1856 AT ROUTER 4 ***
+*** FLIT_ID=1857 AT ROUTER 14 ***
+*** FLIT_ID=1856 AT ROUTER 8 ***
+Flit_ID=1857 ; Src=6 ; Dest=14 ; Path=6 --> 10 --> 14
+[flit:: Flit_ID=1866 PacketId=351 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=26 Dest Router=10 Set Time=434500 Width=16 ][flit:: Flit_ID=1867 PacketId=352 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=13 Src Router=13 Dest NI=23 Dest Router=7 Set Time=434500 Width=16 ]*** FLIT_ID=1856 AT ROUTER 12 ***
+*** FLIT_ID=1866 AT ROUTER 11 ***
+*** FLIT_ID=1867 AT ROUTER 13 ***
+[flit:: Flit_ID=1871 PacketId=353 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=25 Dest Router=9 Set Time=435500 Width=16 ]Flit_ID=1856 ; Src=1 ; Dest=12 ; Path=1 --> 0 --> 4 --> 8 --> 12
+*** FLIT_ID=1866 AT ROUTER 10 ***
+*** FLIT_ID=1867 AT ROUTER 14 ***
+*** FLIT_ID=1871 AT ROUTER 4 ***
+Flit_ID=1866 ; Src=11 ; Dest=10 ; Path=11 --> 10
+*** FLIT_ID=1867 AT ROUTER 15 ***
+*** FLIT_ID=1871 AT ROUTER 5 ***
+[flit:: Flit_ID=1879 PacketId=354 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=16 Dest Router=0 Set Time=437500 Width=16 ]*** FLIT_ID=1867 AT ROUTER 11 ***
+*** FLIT_ID=1871 AT ROUTER 9 ***
+*** FLIT_ID=1879 AT ROUTER 2 ***
+[flit:: Flit_ID=1883 PacketId=355 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=4 Src Router=4 Dest NI=16 Dest Router=0 Set Time=438500 Width=16 ][flit:: Flit_ID=1884 PacketId=356 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=6 Src Router=6 Dest NI=20 Dest Router=4 Set Time=438500 Width=16 ]*** FLIT_ID=1867 AT ROUTER 7 ***
+Flit_ID=1871 ; Src=4 ; Dest=9 ; Path=4 --> 5 --> 9
+*** FLIT_ID=1879 AT ROUTER 1 ***
+*** FLIT_ID=1883 AT ROUTER 4 ***
+*** FLIT_ID=1884 AT ROUTER 6 ***
+[flit:: Flit_ID=1890 PacketId=357 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=3 Src Router=3 Dest NI=20 Dest Router=4 Set Time=439500 Width=16 ]Flit_ID=1867 ; Src=13 ; Dest=7 ; Path=13 --> 14 --> 15 --> 11 --> 7
+*** FLIT_ID=1879 AT ROUTER 0 ***
+*** FLIT_ID=1883 AT ROUTER 0 ***
+*** FLIT_ID=1884 AT ROUTER 5 ***
+*** FLIT_ID=1890 AT ROUTER 3 ***
+Flit_ID=1879 ; Src=2 ; Dest=0 ; Path=2 --> 1 --> 0
+*** FLIT_ID=1884 AT ROUTER 4 ***
+*** FLIT_ID=1890 AT ROUTER 2 ***
+[flit:: Flit_ID=1899 PacketId=358 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=9 Src Router=9 Dest NI=31 Dest Router=15 Set Time=441500 Width=16 ]Flit_ID=1883 ; Src=4 ; Dest=0 ; Path=4 --> 0
+Flit_ID=1884 ; Src=6 ; Dest=4 ; Path=6 --> 5 --> 4
+*** FLIT_ID=1890 AT ROUTER 1 ***
+*** FLIT_ID=1899 AT ROUTER 9 ***
+*** FLIT_ID=1890 AT ROUTER 0 ***
+*** FLIT_ID=1899 AT ROUTER 10 ***
+*** FLIT_ID=1890 AT ROUTER 4 ***
+*** FLIT_ID=1899 AT ROUTER 11 ***
+[flit:: Flit_ID=1908 PacketId=359 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=11 Src Router=11 Dest NI=24 Dest Router=8 Set Time=444500 Width=16 ]Flit_ID=1890 ; Src=3 ; Dest=4 ; Path=3 --> 2 --> 1 --> 0 --> 4
+*** FLIT_ID=1899 AT ROUTER 15 ***
+*** FLIT_ID=1908 AT ROUTER 11 ***
+[flit:: Flit_ID=1912 PacketId=360 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=10 Src Router=10 Dest NI=27 Dest Router=11 Set Time=445500 Width=16 ][flit:: Flit_ID=1913 PacketId=361 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=6 Src Router=6 Dest NI=31 Dest Router=15 Set Time=445500 Width=16 ]Flit_ID=1899 ; Src=9 ; Dest=15 ; Path=9 --> 10 --> 11 --> 15
+*** FLIT_ID=1912 AT ROUTER 10 ***
+*** FLIT_ID=1908 AT ROUTER 10 ***
+*** FLIT_ID=1913 AT ROUTER 6 ***
+[flit:: Flit_ID=1918 PacketId=362 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=14 Src Router=14 Dest NI=23 Dest Router=7 Set Time=446500 Width=16 ]*** FLIT_ID=1912 AT ROUTER 11 ***
+*** FLIT_ID=1908 AT ROUTER 9 ***
+*** FLIT_ID=1913 AT ROUTER 7 ***
+*** FLIT_ID=1918 AT ROUTER 14 ***
+[flit:: Flit_ID=1923 PacketId=363 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=13 Src Router=13 Dest NI=19 Dest Router=3 Set Time=447500 Width=16 ][flit:: Flit_ID=1924 PacketId=364 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=10 Src Router=10 Dest NI=22 Dest Router=6 Set Time=447500 Width=16 ][flit:: Flit_ID=1925 PacketId=365 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=0 Src Router=0 Dest NI=23 Dest Router=7 Set Time=447500 Width=16 ]Flit_ID=1912 ; Src=10 ; Dest=11 ; Path=10 --> 11
+*** FLIT_ID=1908 AT ROUTER 8 ***
+*** FLIT_ID=1913 AT ROUTER 11 ***
+*** FLIT_ID=1918 AT ROUTER 15 ***
+*** FLIT_ID=1923 AT ROUTER 13 ***
+*** FLIT_ID=1924 AT ROUTER 10 ***
+*** FLIT_ID=1925 AT ROUTER 0 ***
+[flit:: Flit_ID=1933 PacketId=366 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=1 Src Router=1 Dest NI=21 Dest Router=5 Set Time=448500 Width=16 ]Flit_ID=1908 ; Src=11 ; Dest=8 ; Path=11 --> 10 --> 9 --> 8
+*** FLIT_ID=1913 AT ROUTER 15 ***
+*** FLIT_ID=1918 AT ROUTER 11 ***
+*** FLIT_ID=1923 AT ROUTER 14 ***
+*** FLIT_ID=1924 AT ROUTER 6 ***
+*** FLIT_ID=1933 AT ROUTER 1 ***
+*** FLIT_ID=1925 AT ROUTER 1 ***
+Flit_ID=1913 ; Src=6 ; Dest=15 ; Path=6 --> 7 --> 11 --> 15
+*** FLIT_ID=1918 AT ROUTER 7 ***
+*** FLIT_ID=1923 AT ROUTER 15 ***
+Flit_ID=1924 ; Src=10 ; Dest=6 ; Path=10 --> 6
+*** FLIT_ID=1933 AT ROUTER 5 ***
+*** FLIT_ID=1925 AT ROUTER 2 ***
+[flit:: Flit_ID=1947 PacketId=367 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=15 Src Router=15 Dest NI=18 Dest Router=2 Set Time=450500 Width=16 ]Flit_ID=1918 ; Src=14 ; Dest=7 ; Path=14 --> 15 --> 11 --> 7
+*** FLIT_ID=1923 AT ROUTER 11 ***
+Flit_ID=1933 ; Src=1 ; Dest=5 ; Path=1 --> 5
+*** FLIT_ID=1925 AT ROUTER 3 ***
+*** FLIT_ID=1947 AT ROUTER 15 ***
+[flit:: Flit_ID=1953 PacketId=368 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=24 Dest Router=8 Set Time=451500 Width=16 ]*** FLIT_ID=1925 AT ROUTER 7 ***
+*** FLIT_ID=1923 AT ROUTER 7 ***
+*** FLIT_ID=1947 AT ROUTER 14 ***
+*** FLIT_ID=1953 AT ROUTER 2 ***
+[flit:: Flit_ID=1958 PacketId=369 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=7 Src Router=7 Dest NI=21 Dest Router=5 Set Time=452500 Width=16 ]Flit_ID=1925 ; Src=0 ; Dest=7 ; Path=0 --> 1 --> 2 --> 3 --> 7
+*** FLIT_ID=1923 AT ROUTER 3 ***
+*** FLIT_ID=1947 AT ROUTER 10 ***
+*** FLIT_ID=1953 AT ROUTER 1 ***
+*** FLIT_ID=1958 AT ROUTER 7 ***
+Flit_ID=1923 ; Src=13 ; Dest=3 ; Path=13 --> 14 --> 15 --> 11 --> 7 --> 3
+*** FLIT_ID=1953 AT ROUTER 0 ***
+*** FLIT_ID=1958 AT ROUTER 6 ***
+*** FLIT_ID=1947 AT ROUTER 6 ***
+[flit:: Flit_ID=1968 PacketId=370 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=13 Src Router=13 Dest NI=22 Dest Router=6 Set Time=454500 Width=16 ]*** FLIT_ID=1953 AT ROUTER 4 ***
+*** FLIT_ID=1958 AT ROUTER 5 ***
+*** FLIT_ID=1947 AT ROUTER 2 ***
+*** FLIT_ID=1968 AT ROUTER 13 ***
+[flit:: Flit_ID=1973 PacketId=371 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=2 Src Router=2 Dest NI=16 Dest Router=0 Set Time=455500 Width=16 ]*** FLIT_ID=1953 AT ROUTER 8 ***
+Flit_ID=1958 ; Src=7 ; Dest=5 ; Path=7 --> 6 --> 5
+Flit_ID=1947 ; Src=15 ; Dest=2 ; Path=15 --> 14 --> 10 --> 6 --> 2
+*** FLIT_ID=1968 AT ROUTER 14 ***
+*** FLIT_ID=1973 AT ROUTER 2 ***
+[flit:: Flit_ID=1979 PacketId=372 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=5 Src Router=5 Dest NI=18 Dest Router=2 Set Time=456500 Width=16 ]Flit_ID=1953 ; Src=2 ; Dest=8 ; Path=2 --> 1 --> 0 --> 4 --> 8
+*** FLIT_ID=1968 AT ROUTER 10 ***
+*** FLIT_ID=1973 AT ROUTER 1 ***
+*** FLIT_ID=1979 AT ROUTER 5 ***
+[flit:: Flit_ID=1984 PacketId=373 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=11 Src Router=11 Dest NI=22 Dest Router=6 Set Time=457500 Width=16 ]*** FLIT_ID=1973 AT ROUTER 0 ***
+*** FLIT_ID=1979 AT ROUTER 6 ***
+*** FLIT_ID=1968 AT ROUTER 6 ***
+*** FLIT_ID=1984 AT ROUTER 11 ***
+[flit:: Flit_ID=1989 PacketId=374 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=4 Src Router=4 Dest NI=29 Dest Router=13 Set Time=458500 Width=16 ]Flit_ID=1973 ; Src=2 ; Dest=0 ; Path=2 --> 1 --> 0
+*** FLIT_ID=1979 AT ROUTER 2 ***
+Flit_ID=1968 ; Src=13 ; Dest=6 ; Path=13 --> 14 --> 10 --> 6
+*** FLIT_ID=1984 AT ROUTER 10 ***
+*** FLIT_ID=1989 AT ROUTER 4 ***
+Flit_ID=1979 ; Src=5 ; Dest=2 ; Path=5 --> 6 --> 2
+*** FLIT_ID=1984 AT ROUTER 6 ***
+*** FLIT_ID=1989 AT ROUTER 5 ***
+Flit_ID=1984 ; Src=11 ; Dest=6 ; Path=11 --> 10 --> 6
+*** FLIT_ID=1989 AT ROUTER 9 ***
+*** FLIT_ID=1989 AT ROUTER 13 ***
+[flit:: Flit_ID=2001 PacketId=375 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=2 Src Router=2 Dest NI=31 Dest Router=15 Set Time=462500 Width=16 ]Flit_ID=1989 ; Src=4 ; Dest=13 ; Path=4 --> 5 --> 9 --> 13
+*** FLIT_ID=2001 AT ROUTER 2 ***
+[flit:: Flit_ID=2004 PacketId=376 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=10 Src Router=10 Dest NI=27 Dest Router=11 Set Time=463500 Width=16 ]*** FLIT_ID=2001 AT ROUTER 3 ***
+*** FLIT_ID=2004 AT ROUTER 10 ***
+*** FLIT_ID=2001 AT ROUTER 7 ***
+*** FLIT_ID=2004 AT ROUTER 11 ***
+[flit:: Flit_ID=2009 PacketId=377 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=11 Src Router=11 Dest NI=17 Dest Router=1 Set Time=465500 Width=16 ]Flit_ID=2004 ; Src=10 ; Dest=11 ; Path=10 --> 11
+*** FLIT_ID=2009 AT ROUTER 11 ***
+*** FLIT_ID=2001 AT ROUTER 11 ***
+*** FLIT_ID=2009 AT ROUTER 10 ***
+*** FLIT_ID=2001 AT ROUTER 15 ***
+[flit:: Flit_ID=2015 PacketId=378 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=7 Src Router=7 Dest NI=29 Dest Router=13 Set Time=467500 Width=16 ]*** FLIT_ID=2009 AT ROUTER 9 ***
+Flit_ID=2001 ; Src=2 ; Dest=15 ; Path=2 --> 3 --> 7 --> 11 --> 15
+*** FLIT_ID=2015 AT ROUTER 7 ***
+[flit:: Flit_ID=2019 PacketId=379 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=2 Src Router=2 Dest NI=22 Dest Router=6 Set Time=468500 Width=16 ]*** FLIT_ID=2009 AT ROUTER 5 ***
+*** FLIT_ID=2015 AT ROUTER 6 ***
+*** FLIT_ID=2019 AT ROUTER 2 ***
+[flit:: Flit_ID=2023 PacketId=380 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=12 Src Router=12 Dest NI=16 Dest Router=0 Set Time=469500 Width=16 ]*** FLIT_ID=2009 AT ROUTER 1 ***
+*** FLIT_ID=2015 AT ROUTER 5 ***
+*** FLIT_ID=2019 AT ROUTER 6 ***
+*** FLIT_ID=2023 AT ROUTER 12 ***
+[flit:: Flit_ID=2028 PacketId=381 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=0 Src Router=0 Dest NI=16 Dest Router=0 Set Time=470500 Width=16 ]Flit_ID=2009 ; Src=11 ; Dest=1 ; Path=11 --> 10 --> 9 --> 5 --> 1
+*** FLIT_ID=2015 AT ROUTER 9 ***
+Flit_ID=2019 ; Src=2 ; Dest=6 ; Path=2 --> 6
+*** FLIT_ID=2023 AT ROUTER 8 ***
+*** FLIT_ID=2028 AT ROUTER 0 ***
+*** FLIT_ID=2015 AT ROUTER 13 ***
+*** FLIT_ID=2023 AT ROUTER 4 ***
+Flit_ID=2028 ; Src=0 ; Dest=0 ; Path=0
+[flit:: Flit_ID=2037 PacketId=382 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=3 Src Router=3 Dest NI=17 Dest Router=1 Set Time=472500 Width=16 ]Flit_ID=2015 ; Src=7 ; Dest=13 ; Path=7 --> 6 --> 5 --> 9 --> 13
+*** FLIT_ID=2023 AT ROUTER 0 ***
+*** FLIT_ID=2037 AT ROUTER 3 ***
+Flit_ID=2023 ; Src=12 ; Dest=0 ; Path=12 --> 8 --> 4 --> 0
+*** FLIT_ID=2037 AT ROUTER 2 ***
+*** FLIT_ID=2037 AT ROUTER 1 ***
+Flit_ID=2037 ; Src=3 ; Dest=1 ; Path=3 --> 2 --> 1
+[flit:: Flit_ID=2045 PacketId=383 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=5 Src Router=5 Dest NI=23 Dest Router=7 Set Time=476500 Width=16 ]*** FLIT_ID=2045 AT ROUTER 5 ***
+*** FLIT_ID=2045 AT ROUTER 6 ***
+*** FLIT_ID=2045 AT ROUTER 7 ***
+Flit_ID=2045 ; Src=5 ; Dest=7 ; Path=5 --> 6 --> 7
+[flit:: Flit_ID=2050 PacketId=384 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=2 Src Router=2 Dest NI=20 Dest Router=4 Set Time=480500 Width=16 ]*** FLIT_ID=2050 AT ROUTER 2 ***
+*** FLIT_ID=2050 AT ROUTER 1 ***
+[flit:: Flit_ID=2053 PacketId=385 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=13 Src Router=13 Dest NI=28 Dest Router=12 Set Time=482500 Width=16 ]*** FLIT_ID=2050 AT ROUTER 0 ***
+*** FLIT_ID=2053 AT ROUTER 13 ***
+[flit:: Flit_ID=2056 PacketId=386 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=15 Src Router=15 Dest NI=31 Dest Router=15 Set Time=483500 Width=16 ]*** FLIT_ID=2050 AT ROUTER 4 ***
+*** FLIT_ID=2053 AT ROUTER 12 ***
+*** FLIT_ID=2056 AT ROUTER 15 ***
+Flit_ID=2050 ; Src=2 ; Dest=4 ; Path=2 --> 1 --> 0 --> 4
+Flit_ID=2053 ; Src=13 ; Dest=12 ; Path=13 --> 12
+Flit_ID=2056 ; Src=15 ; Dest=15 ; Path=15
+[flit:: Flit_ID=2063 PacketId=387 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=10 Src Router=10 Dest NI=18 Dest Router=2 Set Time=488500 Width=16 ]*** FLIT_ID=2063 AT ROUTER 10 ***
+*** FLIT_ID=2063 AT ROUTER 6 ***
+[flit:: Flit_ID=2066 PacketId=388 Id=0 Type=3 Size=1 Vnet=0 VC=2 Src NI=8 Src Router=8 Dest NI=22 Dest Router=6 Set Time=490500 Width=16 ]*** FLIT_ID=2063 AT ROUTER 2 ***
+*** FLIT_ID=2066 AT ROUTER 8 ***
+[flit:: Flit_ID=2069 PacketId=389 Id=0 Type=3 Size=1 Vnet=0 VC=3 Src NI=8 Src Router=8 Dest NI=16 Dest Router=0 Set Time=491500 Width=16 ][flit:: Flit_ID=2070 PacketId=390 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=11 Src Router=11 Dest NI=17 Dest Router=1 Set Time=491500 Width=16 ][flit:: Flit_ID=2071 PacketId=391 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=3 Src Router=3 Dest NI=29 Dest Router=13 Set Time=491500 Width=16 ]Flit_ID=2063 ; Src=10 ; Dest=2 ; Path=10 --> 6 --> 2
+*** FLIT_ID=2066 AT ROUTER 9 ***
+*** FLIT_ID=2069 AT ROUTER 8 ***
+*** FLIT_ID=2070 AT ROUTER 11 ***
+*** FLIT_ID=2071 AT ROUTER 3 ***
+[flit:: Flit_ID=2077 PacketId=392 Id=0 Type=3 Size=1 Vnet=0 VC=0 Src NI=4 Src Router=4 Dest NI=20 Dest Router=4 Set Time=492500 Width=16 ]*** FLIT_ID=2066 AT ROUTER 10 ***
+*** FLIT_ID=2070 AT ROUTER 10 ***
+*** FLIT_ID=2071 AT ROUTER 2 ***
+*** FLIT_ID=2077 AT ROUTER 4 ***
+*** FLIT_ID=2069 AT ROUTER 4 ***
+*** FLIT_ID=2066 AT ROUTER 6 ***
+*** FLIT_ID=2070 AT ROUTER 9 ***
+*** FLIT_ID=2071 AT ROUTER 1 ***
+Flit_ID=2077 ; Src=4 ; Dest=4 ; Path=4
+*** FLIT_ID=2069 AT ROUTER 0 ***
+Flit_ID=2066 ; Src=8 ; Dest=6 ; Path=8 --> 9 --> 10 --> 6
+*** FLIT_ID=2071 AT ROUTER 5 ***
+*** FLIT_ID=2070 AT ROUTER 5 ***
+Flit_ID=2069 ; Src=8 ; Dest=0 ; Path=8 --> 4 --> 0
+*** FLIT_ID=2071 AT ROUTER 9 ***
+*** FLIT_ID=2070 AT ROUTER 1 ***
+*** FLIT_ID=2071 AT ROUTER 13 ***
+Flit_ID=2070 ; Src=11 ; Dest=1 ; Path=11 --> 10 --> 9 --> 5 --> 1
+Flit_ID=2071 ; Src=3 ; Dest=13 ; Path=3 --> 2 --> 1 --> 5 --> 9 --> 13
+[flit:: Flit_ID=2097 PacketId=393 Id=0 Type=3 Size=1 Vnet=0 VC=1 Src NI=4 Src Router=4 Dest NI=16 Dest Router=0 Set Time=498500 Width=16 ]*** FLIT_ID=2097 AT ROUTER 4 ***
+Exiting @ tick 500000 because Network Tester completed simCycles
